@@ -1,0 +1,6357 @@
+[
+  {
+    "name": "WaveICA",
+    "description": "Removal of batch effects for large-scale untargeted metabolomics data based on wavelet transform.",
+    "homepage": "https://github.com/RECETOX/WaveICA",
+    "biotoolsID": "waveica",
+    "biotoolsCURIE": "biotools:waveica",
+    "version": [
+      "0.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1270",
+              "term": "Feature table"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_2333",
+                "term": "Binary format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3113",
+              "term": "Sample annotation"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_2333",
+                "term": "Binary format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2603",
+              "term": "Expression data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3751",
+                "term": "DSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_2333",
+                "term": "Binary format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library",
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Czech Republic"
+    ],
+    "elixirCommunity": [
+      "Galaxy",
+      "Metabolomics"
+    ],
+    "link": [
+      {
+        "url": "https://github.com/RECETOX/WaveICA",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://umsa.cerit-sc.cz/root?tool_id=toolshed.g2.bx.psu.edu/repos/recetox/waveica/waveica/0.2.0+galaxy2",
+        "type": [
+          "Galaxy service"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/RECETOX/WaveICA",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://bioconda.github.io/recipes/r-recetox-waveica/README.html",
+        "type": "Software package",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://github.com/RECETOX/galaxytools/tree/master/tools/waveica",
+        "type": "Tool wrapper (Galaxy)",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1016/j.aca.2019.02.010",
+        "pmid": "30926040",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.1007/s11306-021-01839-7",
+        "pmid": "34542717",
+        "pmcid": null,
+        "type": [
+          "Method"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "recetox-specdatri",
+    "additionDate": "2023-06-22T12:55:11.415428Z",
+    "lastUpdate": "2024-11-05T10:10:02.898815Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "repeatexplorer2",
+    "description": "RepeatExplorer2 includes utilities for Graph-based clustering and characterization of repetitive sequences in next-generation sequencing data and tools for the detection of transposable element protein coding domains.",
+    "homepage": "http://repeatexplorer.org/?page_id=818",
+    "biotoolsID": "repeatexplorer2",
+    "biotoolsCURIE": "biotools:repeatexplorer2",
+    "version": [
+      "2.3.8"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0157",
+        "term": "Sequence composition, complexity and repeats"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://bitbucket.org/petrnovak/repex_tarean/src/devel/",
+        "type": [
+          "Repository"
+        ],
+        "note": "Source code for local installation of RepeatExplorer2."
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://repeatexplorer.org/?page_id=125",
+        "type": [
+          "Training material"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/s41596-020-0400-y",
+        "pmid": "33097925",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Petr Novak",
+        "email": null,
+        "url": "http://w3lamc.umbr.cas.cz/lamc",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": "Affiliation: Laboratory of Molecular Cytogenetics\\nLocation: Institute of Plant Molecular Biology, Biology Centre CAS, Branisovska 31, Ceske Budejoice, Czech Republic"
+      },
+      {
+        "name": "Tom Harrop",
+        "email": null,
+        "url": "https://site.usegalaxy.org.au",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": "Affiliation: Galaxy Australia"
+      }
+    ],
+    "owner": "george_he",
+    "additionDate": "2024-11-05T09:05:41.680624Z",
+    "lastUpdate": "2024-11-05T09:05:41.683493Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "sr_bowtie",
+    "description": "Bowtie_ is a short read aligner designed to be ultrafast and memory-efficient. It is developed by Ben Langmead and Cole Trapnell. Please cite: Langmead B, Trapnell C, Pop M, Salzberg SL. Ultrafast and memory-efficient alignment of short DNA sequences to the human genome. Genome Biology 10:R25... _Bowtie: http://bowtie-bio.sourceforge.net/index.shtml\nA generic \"Map with Bowtie for Illumina\" Galaxy tool is available in the main Galaxy distribution.\n\nHowever, this Bowtie wrapper tool only takes FASTQ files as inputs.\n\nThe sRbowtie wrapper works with short (-v bowtie mode) reads inputs, in fasta or fastq format, and proposes a simplified set of configurations suited to small RNA analysis.",
+    "homepage": "https://github.com/ARTbio/tools-artbio/tree/main/tools/sr_bowtie",
+    "biotoolsID": "sr_bowtie",
+    "biotoolsCURIE": "biotools:sr_bowtie",
+    "version": [
+      "2.3.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3301",
+        "term": "Microbiology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/ARTbio/tools-artbio/tree/main/tools/sr_bowtie",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://toolshed.g2.bx.psu.edu/view/artbio/sr_bowtie/3d5bd42097d7",
+        "type": [
+          "Galaxy service"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.artbio.fr/",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "gareth_galaxyaus",
+    "additionDate": "2024-11-05T06:52:42.764732Z",
+    "lastUpdate": "2024-11-05T06:52:42.767872Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ChiRA",
+    "description": "ChiRA is a tool suite to analyze RNA-RNA interactome experimental data such as CLASH, CLEAR-CLIP, PARIS, SPLASH, etc.",
+    "homepage": "https://github.com/pavanvidem/chira",
+    "biotoolsID": "chira",
+    "biotoolsCURIE": "biotools:chira",
+    "version": [
+      "1.4.3"
+    ],
+    "otherID": [
+      {
+        "value": "RRID:SCR_019219",
+        "type": "rrid",
+        "version": null
+      }
+    ],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0099",
+        "term": "RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0659",
+        "term": "Functional, regulatory and non-coding RNA"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://github.com/pavanvidem/chira/releases/download/1.4.3/chira-1.4.3.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": "1.4.3"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/rna-interactome/tutorial.html",
+        "type": [
+          "Training material"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Pavankumar Videm",
+        "email": "videmp@informatik.uni-freiburg.de",
+        "url": "https://github.com/pavanvidem",
+        "orcidid": "https://orcid.org/0000-0002-5192-126X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Bj\u00f6rn Gr\u00fcning",
+        "email": "gruening@informatik.uni-freiburg.de",
+        "url": "https://github.com/bgruening",
+        "orcidid": "https://orcid.org/0000-0002-3079-6586",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Rolf Backofen",
+        "email": "backofen@informatik.uni-freiburg.de",
+        "url": "http://www.bioinf.uni-freiburg.de/~backofen/",
+        "orcidid": "https://orcid.org/0000-0001-8231-3323",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "pavanvidem",
+    "additionDate": "2020-11-24T20:37:25Z",
+    "lastUpdate": "2024-11-04T15:42:41.489005Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "RBPBench",
+    "description": "Evaluate CLIP-seq and other genomic region data using a comprehensive collection of RBP binding motifs",
+    "homepage": "https://github.com/michauhl/RBPBench",
+    "biotoolsID": "rbpbench",
+    "biotoolsCURIE": "biotools:rbpbench",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0099",
+        "term": "RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3794",
+        "term": "RNA immunoprecipitation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://github.com/michauhl/RBPBench",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/michauhl/RBPBench#readme",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [],
+    "owner": "pavanvidem",
+    "additionDate": "2023-12-01T11:34:32.789395Z",
+    "lastUpdate": "2024-11-04T15:41:54.807004Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PlasGO",
+    "description": "PlasGO: a Python library (Linux or Ubuntu only) for predicting cluster-level Gene Ontology (GO) terms of plasmid-encoded proteins.",
+    "homepage": "https://github.com/Orin-beep/PlasGO",
+    "biotoolsID": "plasgo",
+    "biotoolsCURIE": "biotools:plasgo",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://github.com/Orin-beep/PlasGO",
+        "type": "Software package",
+        "note": null,
+        "version": "1.0"
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "yongxinji2",
+    "additionDate": "2024-10-24T04:20:54.023066Z",
+    "lastUpdate": "2024-10-24T04:20:54.026192Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MiModD",
+    "description": "Comprehensive software package for mapping-by-sequencing, i.e. for the mapping, identification and annotation of phenotypic mutations in model organisms from whole-genome sequencing (WGS) data.",
+    "homepage": "https://mimodd.readthedocs.io/en/latest/",
+    "biotoolsID": "mimodd",
+    "biotoolsCURIE": "biotools:mimodd",
+    "version": [
+      "0.1.9"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Suite",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://mimodd.readthedocs.io/en/latest/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://gxy.io/GTN:T00312",
+        "type": [
+          "Training material"
+        ],
+        "note": "Training on using the tool through the Galaxy platform"
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.5281/zenodo.1189838",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "wm75",
+    "additionDate": "2024-10-23T08:40:17.437522Z",
+    "lastUpdate": "2024-10-23T08:40:17.440848Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "IRMA",
+    "description": "Iterative Refinement Meta-Assembler for robust assembly, variant calling, and phasing of highly variable RNA virus sequencing data",
+    "homepage": "https://wonder.cdc.gov/amd/flu/irma/",
+    "biotoolsID": "irma-virus",
+    "biotoolsCURIE": "biotools:irma-virus",
+    "version": [
+      "1.1.4",
+      "1.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0523",
+            "term": "Mapping assembly"
+          }
+        ],
+        "input": [],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0925",
+              "term": "Sequence assembly"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "wm75",
+    "additionDate": "2024-10-21T14:32:04.194809Z",
+    "lastUpdate": "2024-10-21T14:32:04.198830Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "get_MNV",
+    "description": "get_MNV is a tool designed to identify Multi-Nucleotide Variants (MNVs) within the same codon in genomic sequences. MNVs occur when multiple Single Nucleotide Variants (SNVs) are present within the same codon, leading to the translation of a different amino acid. This tool addresses limitations in current annotation programs like ANNOVAR or SnpEff, which are primarily designed to work with individual SNVs and might overlook the actual amino acid changes resulting from MNVs.",
+    "homepage": "https://github.com/PathoGenOmics-Lab/get_mnv",
+    "biotoolsID": "get_mnv",
+    "biotoolsCURIE": "biotools:get_mnv",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0361",
+            "term": "Sequence annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3661",
+            "term": "SNP annotation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1279",
+              "term": "Sequence map"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3016",
+                "term": "VCF"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3002",
+              "term": "Annotation track"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": "get_mnv [OPTIONS] --vcf <VCF_FILE> --fasta <FASTA_FILE> --genes <GENES_FILE>"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0077",
+        "term": "Nucleic acids"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Other"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/PathoGenOmics-Lab/get_mnv",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/PathoGenOmics-Lab/get_MNV/releases/download/1.0.0/get_mnv",
+        "type": "Binaries",
+        "note": null,
+        "version": "1.0"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/PathoGenOmics-Lab/get_MNV/wiki",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [],
+    "owner": "paururo",
+    "additionDate": "2024-10-19T08:26:31.153400Z",
+    "lastUpdate": "2024-10-19T08:26:31.156201Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GALA_protein_function_prediction",
+    "description": "Software tool for protein function prediction. Extracts information from both protein sequences and structures, facilitating unified learning of protein structural representations. GALA incorporates domain discriminator conditioned on both representations and predicted probabilities, which undergoes adversarial training to ensure representation invariance across diverse environments.",
+    "homepage": "https://github.com/fuyw-aisw/GALA",
+    "biotoolsID": "gala_protein_function_prediction",
+    "biotoolsCURIE": "biotools:gala_protein_function_prediction",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "eve",
+    "additionDate": "2024-10-18T06:15:27.023303Z",
+    "lastUpdate": "2024-10-18T06:15:27.025973Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MUMmer4",
+    "description": "System for rapidly aligning large DNA sequences to one another.",
+    "homepage": "https://mummer4.github.io/",
+    "biotoolsID": "mummer4",
+    "biotoolsCURIE": "biotools:mummer4",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0492",
+            "term": "Multiple sequence alignment"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3574",
+        "term": "Human genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Shell",
+      "C++",
+      "Perl"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://mummer4.github.io/manual/manual.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://mummer4.github.io/install/install.html",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://mummer4.github.io/tutorial/tutorial.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1371/journal.pcbi.1005944",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Guillaume Mar\u00e7ais",
+        "email": "gmarcais@cs.cmu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Aleksey Zimin",
+        "email": "alekseyz@ipst.umd.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "hmenager",
+    "additionDate": "2024-10-17T07:51:12.081906Z",
+    "lastUpdate": "2024-10-17T07:51:12.101536Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "migle_sur",
+        "hmenager"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "biotrainer",
+    "description": "Biotrainer is an open-source tool to simplify the training process of machine-learning models for biological applications.",
+    "homepage": "https://github.com/sacdallago/biotrainer",
+    "biotoolsID": "biotrainer",
+    "biotoolsCURIE": "biotools:biotrainer",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3760",
+            "term": "Service management"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2044",
+              "term": "Sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0950",
+              "term": "Mathematical model"
+            },
+            "format": []
+          }
+        ],
+        "note": "Train models on protein embeddings.",
+        "cmd": "python3 run-biotrainer.py examples/residue_to_class/config.yml"
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3307",
+        "term": "Computational biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3316",
+        "term": "Computer science"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "AFL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/sacdallago/biotrainer",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://biocentral.cloud",
+        "type": [
+          "Service"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/sacdallago/biotrainer/releases/latest",
+        "type": "Source code",
+        "note": null,
+        "version": "latest"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://biocentral.cloud/docs/biotrainer/first_steps",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Rostlab",
+        "email": null,
+        "url": "https://rostlab.org/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "SebieF",
+    "additionDate": "2024-10-15T14:04:06.722975Z",
+    "lastUpdate": "2024-10-15T14:04:06.725596Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Adaptivesplit",
+    "description": "External validation of machine learning models with adaptive sample splitting",
+    "homepage": "https://github.com/pni-lab/adaptivesplit",
+    "biotoolsID": "adaptivesplit",
+    "biotoolsCURIE": "biotools:adaptivesplit",
+    "version": [
+      "0.1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3359",
+            "term": "Splitting"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0006",
+              "term": "Data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0006",
+              "term": "Data"
+            },
+            "format": []
+          }
+        ],
+        "note": "Adaptive splitting of the data for model discovery and pre-registration purposes. The program takes tabular data and a scikit-learn compatible estimator as input and returns the data splitted in training and external validation, the learning curve and power curve.",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/pni-lab/adaptivesplit",
+        "type": [
+          "Repository"
+        ],
+        "note": "Repository for the maintained version of the Adaptivesplit python package. Contains also the link to the documentation."
+      },
+      {
+        "url": "https://github.com/pni-lab/AdaptiveSplitAnalysis",
+        "type": [
+          "Repository"
+        ],
+        "note": "Repository containing all the code to reproduce the analysis related to the adaptivesplit manuscript. It also contains the link to the pre-print version of the manuscript."
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/pni-lab/adaptivesplit",
+        "type": "Source code",
+        "note": "Download by cloning the main repository and installing it with pip. For advance use, installing with pip is not recommended. Please clone the repo and change directory inside it.",
+        "version": "0.1.0"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://pni-lab.github.io/adaptivesplit/",
+        "type": [
+          "API documentation"
+        ],
+        "note": "Documentation for the maintained version of the Adaptivesplit package"
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2023.12.01.569626",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": "0.1.0",
+        "note": "Pre-print version of the manuscript.",
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Giuseppe Gallitto",
+        "email": "giuseppe.gallitto@uk-essen.de",
+        "url": "https://pni-lab.github.io/giuseppe-gallitto",
+        "orcidid": "https://orcid.org/0000-0001-5185-0206",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": "Medical scientist and PhD Student at the University Hospital Essen (Germany)."
+      },
+      {
+        "name": "Robert Englert",
+        "email": "robert.englert@uk-essen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": "Medical scientist and PhD Student at the University Hospital Essen (Germany)."
+      },
+      {
+        "name": "Balint Kincses",
+        "email": "balint.kincses@uk-essen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": "Medical scientist and Post-doc at the University Hospital Essen (Germany)."
+      },
+      {
+        "name": "Raviteja Kotikalapudi",
+        "email": "raviteja.kotikalapudi@uk-essen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": "Medical scientist and Post-doc at the University Hospital Essen (Germany)."
+      },
+      {
+        "name": "Jialin Li",
+        "email": "jialin.li@uk-essen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": "Medical scientist and PhD Student at the University Hospital Essen (Germany)."
+      },
+      {
+        "name": "Ulrike Bingel",
+        "email": "ulrike.bingel@uk-essen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": "Prof. Dr. at the Department of Neurology, University Hospital Essen (Germany)"
+      },
+      {
+        "name": "Tamas Spisak",
+        "email": "tamas.spisak@uk-essen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": "Prof. Dr. at the Department of Radiology, University Hospital Essen (Germany)"
+      }
+    ],
+    "owner": "ggallitto",
+    "additionDate": "2024-10-15T12:52:12.643490Z",
+    "lastUpdate": "2024-10-15T12:52:12.646337Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MSMetaEnhancer",
+    "description": "Tool for mass spectra metadata annotation.",
+    "homepage": "https://github.com/RECETOX/MSMetaEnhancer",
+    "biotoolsID": "msmetaenhancer",
+    "biotoolsCURIE": "biotools:msmetaenhancer",
+    "version": [
+      "v0.2.0",
+      "v0.2.1",
+      "v0.2.2",
+      "v0.2.3",
+      "v0.2.4",
+      "v0.2.5",
+      "v0.3.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0226",
+            "term": "Annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3651",
+                "term": "MGF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              },
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3620",
+                "term": "xlsx"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1086",
+              "term": "Compound identifier"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1196",
+                "term": "SMILES"
+              },
+              {
+                "uri": "http://edamontology.org/format_1197",
+                "term": "InChI"
+              },
+              {
+                "uri": "http://edamontology.org/format_1199",
+                "term": "InChIKey"
+              },
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3651",
+                "term": "MGF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              },
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3620",
+                "term": "xlsx"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3113",
+              "term": "Sample annotation"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3035",
+              "term": "Structure identifier"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1197",
+                "term": "InChI"
+              },
+              {
+                "uri": "http://edamontology.org/format_1196",
+                "term": "SMILES"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1048",
+              "term": "Database ID"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2639",
+              "term": "PubChem ID"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0998",
+              "term": "Chemical name (IUPAC)"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1002",
+              "term": "CAS number"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1174",
+              "term": "ChEBI ID"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3343",
+        "term": "Compound libraries and screening"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0219",
+        "term": "Data submission, annotation and curation"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [
+      "Galaxy"
+    ],
+    "link": [
+      {
+        "url": "https://github.com/RECETOX/MSMetaEnhancer",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://umsa.cerit-sc.cz/root?tool_id=toolshed.g2.bx.psu.edu/repos/recetox/msmetaenhancer/msmetaenhancer/",
+        "type": [
+          "Galaxy service"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://msmetaenhancer.readthedocs.io/",
+        "type": [
+          "Command-line options",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.21105/joss.04494",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": "v0.2.3",
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "recetox-specdatri",
+    "additionDate": "2023-06-22T12:54:35.899069Z",
+    "lastUpdate": "2024-10-14T15:13:38.364270Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Matchms",
+    "description": "Tool to import, process, clean, and compare mass spectrometry data.",
+    "homepage": "https://github.com/matchms/matchms",
+    "biotoolsID": "matchms",
+    "biotoolsCURIE": "biotools:matchms",
+    "version": [
+      "0.9.2",
+      "0.20.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3801",
+            "term": "Spectral library search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0336",
+            "term": "Format validation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3651",
+                "term": "MGF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2855",
+              "term": "Distance matrix"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0888",
+              "term": "Structure similarity score"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3245",
+                "term": "Mass spectrometry data format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/matchms/matchms",
+        "type": [
+          "Repository"
+        ],
+        "note": "GitHub Repository"
+      },
+      {
+        "url": "https://umsa.cerit-sc.cz/root?tool_id=toolshed.g2.bx.psu.edu/repos/recetox/matchms/matchms/0.17.0+galaxy0",
+        "type": [
+          "Galaxy service"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "marten",
+    "additionDate": "2021-09-22T08:45:50.276676Z",
+    "lastUpdate": "2024-10-14T14:31:25.937014Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "recetox-specdatri"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "word_cloud",
+    "description": "Converts a file from textual format into a word cloud image",
+    "homepage": "https://github.com/amueller/word_cloud",
+    "biotoolsID": "word_cloud",
+    "biotoolsCURIE": "biotools:word_cloud",
+    "version": [
+      "1.9.3"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2526",
+              "term": "Text data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": "wordcloud_cli --text mytext.txt --imagefile wordcloud.png"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0003",
+        "term": "Topic"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/amueller/word_cloud",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/amueller/word_cloud/releases",
+        "type": "Downloads page",
+        "note": null,
+        "version": "1.9.3"
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "robm",
+    "additionDate": "2024-10-04T08:08:39.567830Z",
+    "lastUpdate": "2024-10-10T11:25:48.097530Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "rustims",
+    "description": "rustims is a framework for processing raw ion mobility spectrometry (IMS) data in ion mobility-mass spectrometry datasets.",
+    "homepage": "https://github.com/theGreatHerrLebert/rustims",
+    "biotoolsID": "rustims",
+    "biotoolsCURIE": "biotools:rustims",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2409",
+            "term": "Data handling"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2333",
+                "term": "Binary format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": null,
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/theGreatHerrLebert/rustims",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://pypi.org/project/imspy/",
+        "type": "Software package",
+        "note": null,
+        "version": "0.2.33"
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "herrlebert",
+    "additionDate": "2024-06-12T12:27:50.749994Z",
+    "lastUpdate": "2024-10-09T16:10:20.193740Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "BiotXplorer",
+    "description": "BiotXplorer is a service dedicated to highlight biotic interactions between species in literature.",
+    "homepage": "https://biotxplorer.sibils.org/",
+    "biotoolsID": "biotxplorer",
+    "biotoolsCURIE": "biotools:biotxplorer",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "sibils",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3778",
+            "term": "Text annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3625",
+            "term": "Relation extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3280",
+            "term": "Named-entity and concept recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0305",
+            "term": "Literature search"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3050",
+        "term": "Biodiversity"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Emilie Pasche",
+        "email": "emilie.pasche@hesge.ch",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9118-5762",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "D\u00e9borah Caucheteur",
+        "email": "deborah.caucheteur@hesge.ch",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-0800-544X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Patrick Ruch",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-3374-2962",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Deborahc10",
+    "additionDate": "2024-10-07T07:06:53.481238Z",
+    "lastUpdate": "2024-10-07T07:11:27.057346Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "patrick.ruch@unige.ch"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "stMMR",
+    "description": "stMMR is a multi-modal feature representation approach based on similarity contrastive learning, specifically designed for spatial transcriptomics. stMMR can effectively integrates gene expression, spatial location, and histological imaging information.\n\nstMMR uses self-attention module for deep embedding of features within unimodal and incorporates similarity contrastive learning for integrating features across modalities. It demonstrates superior performances in multiple analyses using datasets generated by different platforms, including domain identification, developmental trajectory inference as well as enhancement of gene expression.",
+    "homepage": "https://github.com/nayu0419/stMMR",
+    "biotoolsID": "stmmr",
+    "biotoolsCURIE": "biotools:stmmr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "admin",
+    "additionDate": "2024-10-01T14:55:25.840737Z",
+    "lastUpdate": "2024-10-01T14:56:07.565547Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MZmine",
+    "description": "Toolbox for visualization and analysis of LC-MS data in netCDF or mzXML.",
+    "homepage": "http://mzmine.sourceforge.net",
+    "biotoolsID": "mzmine",
+    "biotoolsCURIE": "biotools:mzmine",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3803",
+            "term": "Natural product identification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3646",
+            "term": "Peptide database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3629",
+            "term": "Deisotoping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3628",
+            "term": "Chromatographic alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3215",
+            "term": "Peak detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3631",
+            "term": "Peptide identification"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrometry spectra"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3650",
+                "term": "netCDF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3244",
+                "term": "mzML"
+              },
+              {
+                "uri": "http://edamontology.org/format_3712",
+                "term": "Thermo RAW"
+              },
+              {
+                "uri": "http://edamontology.org/format_3654",
+                "term": "mzXML"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0944",
+              "term": "Peptide mass fingerprint"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_2332",
+                "term": "XML"
+              },
+              {
+                "uri": "http://edamontology.org/format_3788",
+                "term": "SQL"
+              },
+              {
+                "uri": "http://edamontology.org/format_3681",
+                "term": "mzTab"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3203",
+            "term": "Chromatogram visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3694",
+            "term": "Mass spectrum visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0570",
+            "term": "Structure visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3441",
+            "term": "Plotting"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0531",
+            "term": "Heat map generation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrometry spectra"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3650",
+                "term": "netCDF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3244",
+                "term": "mzML"
+              },
+              {
+                "uri": "http://edamontology.org/format_3712",
+                "term": "Thermo RAW"
+              },
+              {
+                "uri": "http://edamontology.org/format_3654",
+                "term": "mzXML"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1636",
+              "term": "Heat map"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "png"
+              },
+              {
+                "uri": "http://edamontology.org/format_3604",
+                "term": "svg"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2884",
+              "term": "Plot"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "png"
+              },
+              {
+                "uri": "http://edamontology.org/format_3604",
+                "term": "svg"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "png"
+              },
+              {
+                "uri": "http://edamontology.org/format_3604",
+                "term": "svg"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Java"
+    ],
+    "license": null,
+    "collectionID": [
+      "ms-utils",
+      "Proteomics"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://ms-utils.org",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://mzmine.sourceforge.net/download.shtml",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://github.com/mzmine/mzmine2",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://mzmine.github.io/documentation.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "16026613",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Processing methods for differential analysis of LC/MS profile data",
+          "abstract": "Background: Liquid chromatography coupled to mass spectrometry (LC/MS) has been widely used in proteomics and metabolomics research. In this context, the technology has been increasingly used for differential profiling, i.e. broad screening of biomolecular components across multiple samples in order to elucidate the observed phenotypes and discover biomarkers. One of the major challenges in this domain remains development of better solutions for processing of LC/MS data. Results: We present a software package MZmine that enables differential LC/MS analysis of metabolomics data. This software is a toolbox containing methods for all data processing stages preceding differential analysis: spectral filtering, peak detection, alignment and normalization. Specifically, we developed and implemented a new recursive peak search algorithm and a secondary peak picking method for improving already aligned results, as well as a normalization tool that uses multiple internal standards. Visualization tools enable comparative viewing of data across multiple samples. Peak lists can be exported into other data analysis programs. The toolbox has already been utilized in a wide range of applications. We demonstrate its utility on an example of metabolic profiling of Catharanthus roseus cell cultures. Conclusion: The software is freely available under the GNU General Public License and it can be obtained from the project web page at: http://mzmine.sourceforge.net/. \u00a9 2005 Katajamaa and Ore\u0161i\u010d; licensee BioMed Central Ltd.",
+          "date": "2005-07-18T00:00:00Z",
+          "citationCount": 303,
+          "authors": [
+            {
+              "name": "Katajamaa M."
+            },
+            {
+              "name": "Oresic M."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Tom\u00e1\u0161 Pluskal",
+        "email": "pluskal@wi.mit.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Mikko Katajamaa",
+        "email": "mikko.katajamaa@btk.fi",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "webmaster@ms-utils.org",
+        "url": "http://ms-utils.org",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Documentor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "plusik",
+    "additionDate": "2017-01-17T14:50:38Z",
+    "lastUpdate": "2024-09-23T13:43:44.065129Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "proteomics.bio.tools",
+        "plusik",
+        "sizhengZhao"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Tiberius",
+    "description": "End-to-End Deep Learning with an HMM for Gene Prediction",
+    "homepage": "https://github.com/Gaius-Augustus/Tiberius",
+    "biotoolsID": "tiberius",
+    "biotoolsCURIE": "biotools:tiberius",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0362",
+            "term": "Genome annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "rlibouban",
+    "additionDate": "2024-09-20T15:00:34.224134Z",
+    "lastUpdate": "2024-09-20T15:00:38.770590Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "TSTA",
+    "description": "Thread and SIMD-Based Trapezoidal Pairwise/Multiple Sequence Alignment Method.",
+    "homepage": "https://github.com/bxskdh/TSTA",
+    "biotoolsID": "tsta",
+    "biotoolsCURIE": "biotools:tsta",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "pyzong",
+    "additionDate": "2024-09-18T13:15:07.930308Z",
+    "lastUpdate": "2024-09-18T13:15:07.934838Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MSIQuickView",
+    "description": "MSI QuickView is a tool for real-time visualization and analysis of mass spectrometry imaging (MSI) data, supporting ion images, peak selection, and PCA.",
+    "homepage": "https://github.com/thom991/MSIQuickView",
+    "biotoolsID": "msiquickview",
+    "biotoolsCURIE": "biotools:msiquickview",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3960",
+            "term": "Principal component analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "sizhengZhao",
+    "additionDate": "2024-09-16T12:05:50.013246Z",
+    "lastUpdate": "2024-09-16T12:05:50.019810Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "qcxms",
+    "description": "This Galaxy tool is based on the quantum chemical code QCxMS for calculating mass spectra using Born-Oppenheimer Molecular Dynamics. This version supports only Electron Ionization and uses the GFN2-xTB and GFN1-xTB quantum chemistry methods for the simulations. The mass spectrum is generated in three steps: neutral run, production run, and result extraction.",
+    "homepage": "https://github.com/qcxms/QCxMS",
+    "biotoolsID": "qcxms",
+    "biotoolsCURIE": "biotools:qcxms",
+    "version": [
+      "v.5.2.1"
+    ],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "xtb_molecular_optimization",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3860",
+            "term": "Spectrum calculation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1743",
+              "term": "Atomic coordinate"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3877",
+                "term": "XYZ"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1915",
+                "term": "Format"
+              }
+            ]
+          }
+        ],
+        "note": "The output is in the Mass Spectrum Peak list format.",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3332",
+        "term": "Computational chemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0176",
+        "term": "Molecular dynamics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Fortran"
+    ],
+    "license": "LGPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/qcxms/QCxMS",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/recetox/qcxms_neutral_run/qcxms_neutral_run/5.2.1+galaxy4",
+        "type": [
+          "Service"
+        ],
+        "note": "Link to  QCxMS neutral run tool"
+      },
+      {
+        "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/recetox/qcxms_production_run/qcxms_production_run/5.2.1+galaxy3",
+        "type": [
+          "Service"
+        ],
+        "note": "Link to QCxMS production run tool"
+      },
+      {
+        "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/recetox/qcxms_getres/qcxms_getres/5.2.1+galaxy2",
+        "type": [
+          "Service"
+        ],
+        "note": "Link to QCxMS get results tool"
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/RECETOX/galaxytools/tree/master/tools/qcxms",
+        "type": "Tool wrapper (Galaxy)",
+        "note": null,
+        "version": "v.5.2.1"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://xtb-docs.readthedocs.io/en/latest/qcxms_doc/qcxms.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "RECETOX SpecDatRI",
+        "email": null,
+        "url": "https://www.recetox.muni.cz",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "recetox-specdatri",
+    "additionDate": "2024-09-12T11:50:04.251369Z",
+    "lastUpdate": "2024-09-12T14:26:29.006812Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "xtb",
+    "description": "The xTB molecular optimization tool, based on the Semiempirical Tight Binding method (GFNn-xTB), is implemented in the xtb (extended tight binding) program package. This tool handles molecular .XYZ input format and provides various levels of optimization to suit different computational needs. The xTB method offers an efficient approach for molecular structure optimization, making it valuable for large-scale quantum chemical simulations.",
+    "homepage": "https://github.com/grimme-lab/xtb",
+    "biotoolsID": "xtb_molecular_optimization",
+    "biotoolsCURIE": "biotools:xtb_molecular_optimization",
+    "version": [
+      "v6.6.1"
+    ],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "xtb_molecular_optimization",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0297",
+            "term": "3D profile generation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1743",
+              "term": "Atomic coordinate"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3877",
+                "term": "XYZ"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1743",
+              "term": "Atomic coordinate"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3877",
+                "term": "XYZ"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3332",
+        "term": "Computational chemistry"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Fortran"
+    ],
+    "license": "LGPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/grimme-lab/xtb",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://usegalaxy.eu/root?tool_id=toolshed.g2.bx.psu.edu/repos/recetox/xtb_molecular_optimization/xtb_molecular_optimization/6.6.1+galaxy3",
+        "type": [
+          "Service"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/RECETOX/galaxytools/tree/master/tools/xtb",
+        "type": "Tool wrapper (Galaxy)",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://xtb-docs.readthedocs.io/en/latest/optimization.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "RECETOX SpecDatRI",
+        "email": null,
+        "url": "https://www.recetox.muni.cz",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "recetox-specdatri",
+    "additionDate": "2024-09-11T23:08:11.893849Z",
+    "lastUpdate": "2024-09-12T14:11:11.694619Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "scGraph2Vec",
+    "description": "a deep generative model for gene embedding augmented by Graph Neural Network and single-cell omics data",
+    "homepage": "https://github.com/LPH-BIG/scGraph2Vec",
+    "biotoolsID": "scGraph2Vec",
+    "biotoolsCURIE": "biotools:scGraph2Vec",
+    "version": [
+      "1.1"
+    ],
+    "otherID": [
+      {
+        "value": "RRID: SCR_025322",
+        "type": "rrid",
+        "version": null
+      }
+    ],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3937",
+            "term": "Feature extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2437",
+            "term": "Gene regulatory network prediction"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3112",
+              "term": "Gene expression matrix"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3033",
+                "term": "Matrix format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2600",
+              "term": "Pathway or network"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3626",
+                "term": "MAT"
+              }
+            ]
+          }
+        ],
+        "output": [],
+        "note": "The input of scGraph2Vec is an adjacency matrix from the gene interaction network and a feature matrix from single-cell data. The core function of the scGraph2Vec method provided in train3d.py, and the detailed structure of the model has been given in the model.py. In model training, we provided a three-layer neural network (default: 256-64-16) encoder and a two-layer neural network (default: 64-16) encoder. The Adam optimizer strategy and learning rate = 1\u00d710^(-4) were adopted. After a hyperparameter sweep, we recommended using \u03b2=10,\u03bb=1,\u03b3=0.1,s=10 as the hyperparameter combination.",
+        "cmd": "python3.7 train3d.py --dataset=brain_lake --features=True --output=./test --task=task_2 --model=gcn_vae3d --iterations=10 --learning_rate=0.0001 --hidden2=256 --hidden=64 --dimension=16 --beta=10 --lamb=0.1 --gamma=0.1 --s_reg=10 --nb_run=2 --simple=False --validation=True"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0085",
+        "term": "Functional genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0204",
+        "term": "Gene regulation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3574",
+        "term": "Human genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://github.com/LPH-BIG/scGraph2Vec",
+        "type": "Source code",
+        "note": null,
+        "version": "1.1"
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Peilin Jia",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-4523-4153",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Shiqi Lin",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-9518-2027",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "ShiqiLin",
+    "additionDate": "2024-09-12T12:29:17.740903Z",
+    "lastUpdate": "2024-09-12T12:35:26.267629Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "ECTI Atopic Dermatitis",
+    "description": "This repository presents an objective, quantifiable method for assessing atopic dermatitis (AD) severity.",
+    "homepage": "https://github.com/JenHungWang/ECTI_Atopic_Dermatitis",
+    "biotoolsID": "ecti_atopic_dermatitis",
+    "biotoolsCURIE": "biotools:ecti_atopic_dermatitis",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "jenhungwang",
+    "additionDate": "2024-09-10T11:04:03.039606Z",
+    "lastUpdate": "2024-09-11T11:46:50.560623Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "demuxSNP",
+    "description": "R/Bioconductor package for demultiplexing scRNAseq data",
+    "homepage": "https://bioconductor.org/packages/release/bioc/html/demuxSNP.html",
+    "biotoolsID": "demuxSNP",
+    "biotoolsCURIE": "biotools:demuxSNP",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "mlynch",
+    "additionDate": "2024-09-09T13:51:12.162502Z",
+    "lastUpdate": "2024-09-09T13:51:12.166120Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Maggot",
+    "description": "Sharing descriptive metadata is the first essential step towards the \u201cOpen Data\u201d approach. With this in mind, the Maggot tool was specially designed to allow users to easily add descriptive metadata to datasets produced within a collective (research unit, platform, multi-partner project, etc.), thus promoting the sharing of metadata within this same collective and beyond.",
+    "homepage": "https://inrae.github.io/pgd-mmdt/",
+    "biotoolsID": "maggot",
+    "biotoolsCURIE": "biotools:maggot",
+    "version": [
+      "2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Deposition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2429",
+            "term": "Mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Web API"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3366",
+        "term": "Data integration and warehousing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3345",
+        "term": "Data identity and mapping"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://pmb-bordeaux.fr/maggot/",
+        "type": [
+          "Repository"
+        ],
+        "note": "Metadata management - INRAE UMR 1332 BFP / Bordeaux Metabolome"
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/inrae/pgd-mmdt/",
+        "type": "Source code",
+        "note": "New version completely revised and corrected with numerous extensions.",
+        "version": "2.0"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://inrae.github.io/pgd-mmdt/",
+        "type": [
+          "General"
+        ],
+        "note": "Documentation includes Installation, configuration, API documentation, User manual"
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Daniel Jacob",
+        "email": "daniel.jacob@inrae.fr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-6687-7169",
+        "gridid": null,
+        "rorid": "00ccpdp17",
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Maintainer"
+        ],
+        "note": "Research Engineer at INRAE https://www.inrae.fr/en"
+      },
+      {
+        "name": "Francois Ehrenmann",
+        "email": "francois.ehrenmann@inrae.fr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-2727-0070",
+        "gridid": null,
+        "rorid": "033ebya06",
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer",
+          "Maintainer"
+        ],
+        "note": "Design engineer at INRAE https://www.inrae.fr/en"
+      }
+    ],
+    "owner": "djacob65",
+    "additionDate": "2023-10-24T14:07:51.793545Z",
+    "lastUpdate": "2024-09-09T07:24:41.018793Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "djacob"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MultiMolecule",
+    "description": "MultiMolecule is a library of code modules and a collection of pre-trained models for machine learning with nucleotide and amino acid sequences.",
+    "homepage": "https://multimolecule.danling.org/",
+    "biotoolsID": "multimolecule",
+    "biotoolsCURIE": "biotools:multimolecule",
+    "version": [
+      "0.0.4"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0262",
+            "term": "Nucleic acid property calculation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0250",
+            "term": "Protein property calculation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2976",
+              "term": "Protein sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2333",
+                "term": "Binary format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2977",
+              "term": "Nucleic acid sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2333",
+                "term": "Binary format"
+              }
+            ]
+          }
+        ],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "AGPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "ZhiyuanChen",
+    "additionDate": "2024-09-06T13:05:42.077181Z",
+    "lastUpdate": "2024-09-09T07:24:39.388635Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SouthGreen platform",
+    "description": "The South Green platform is a local network of scientists gathering Bioinformatics skills based on the Agropolis campus that hosts research institutes such as CIRAD, IRD, INRA, SupAgro, Alliance of Bioversity international and CIAT.\n\nBased on this strong local community in the field of agriculture, food, biodiversity and environment, this network of national and international scope, develops bioinformatics applications and resources dedicated to genetics and genomics of tropical and Mediterranean plants. South Green relies on the computer technical platforms of its partner institutes.",
+    "homepage": "https://southgreen.fr/",
+    "biotoolsID": "SouthGreen",
+    "biotoolsCURIE": "biotools:SouthGreen",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "southgreen_galaxy",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "banana_genome_hub",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "gigwa",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "coffee_genome_hub",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "toggle",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "greenphyldb",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "cocoa_genome_hub",
+        "type": "includes"
+      }
+    ],
+    "function": [],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3810",
+        "term": "Agricultural science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0780",
+        "term": "Plant biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Data management"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://itrop-galaxy.ird.fr",
+        "type": [
+          "Galaxy service"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://twitter.com/green_bioinfo",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/SouthGreenPlatform",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://southgreen.fr/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://southgreenplatform.github.io/trainings/",
+        "type": [
+          "Training material"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.southgreen.fr/content/governance",
+        "type": [
+          "Governance"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1016/j.cpb.2016.12.002",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "The South Green portal: a comprehensive resource for tropical and Mediterranean crop genomics",
+          "abstract": "The South Green Web portal (http://www.southgreen.fr/) provides access to a large panel of public databases, analytical workflows and bioinformatics resources dedicated to the genomics of tropical and Mediterranean crops. The portal contains currently about 20 information systems and tools and targets a broad range of crops such as Banana, Cacao, Cassava, Coconut, Coffee, Grape, Rice and Sugarcane.",
+          "date": "2016-11-01T00:00:00Z",
+          "citationCount": 17,
+          "authors": [],
+          "journal": "Current Plant Biology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Alliance Bioversity CIAT",
+        "email": null,
+        "url": "https://www.bioversityinternational.org/alliance/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "CIRAD",
+        "email": null,
+        "url": "https://www.cirad.fr/en/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "INRA",
+        "email": null,
+        "url": "http://www.inra.fr/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "IRD",
+        "email": null,
+        "url": "https://en.ird.fr/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "jison",
+    "additionDate": "2019-11-05T11:50:34Z",
+    "lastUpdate": "2024-09-06T14:11:30.544759Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "mrouard",
+        "gdroc"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "treesimulator",
+    "description": "Treesimulator is a python package for simulation of transmission trees under a given Multitype Birth\u2013Death (MTBD) model, with or without partner notification (PN).",
+    "homepage": "https://github.com/evolbioinfo/treesimulator",
+    "biotoolsID": "treesimulator",
+    "biotoolsCURIE": "biotools:treesimulator",
+    "version": [
+      "0.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3429",
+            "term": "Generation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0968",
+              "term": "Keyword"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1915",
+                "term": "Format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0872",
+              "term": "Phylogenetic tree"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1910",
+                "term": "newick"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/evolbioinfo/treesimulator",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://pypi.org/project/treesimulator/",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://pypi.org/project/treesimulator/",
+        "type": "Software package",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://hub.docker.com/r/evolbioinfo/treesimulator",
+        "type": "Container file",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Anna Zhukova",
+        "email": "anna.zhukova@pasteur.fr",
+        "url": "https://research.pasteur.fr/en/member/anna-zhukova/",
+        "orcidid": "http://orcid.org/0000-0003-2200-7935",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "azhukova",
+    "additionDate": "2024-09-06T14:03:02.178820Z",
+    "lastUpdate": "2024-09-06T14:03:02.184237Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "esimsa",
+    "description": "Simple deconvolution of electrospray ionization peak lists.",
+    "homepage": "http://www.ms-utils.org/esimsa.html",
+    "biotoolsID": "esimsa",
+    "biotoolsCURIE": "biotools:esimsa",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3629",
+            "term": "Deisotoping"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0844",
+              "term": "Molecular mass"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrometry spectra"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0944",
+              "term": "Peptide mass fingerprint"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0844",
+              "term": "Molecular mass"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3521",
+        "term": "2D PAGE experiment"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "C"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "ms-utils",
+      "Proteomics"
+    ],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://ms-utils.org",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://www.ms-utils.org/esimsa.c",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "http://www.ms-utils.org/esimsa.c",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://www.ms-utils.org/esimsa.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "10861983",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Analysis of enzymatically digested proteins and protein mixtures using a 9.4 Tesla fourier transform ion cyclotron mass spectrometer",
+          "abstract": "A commercially available 9.4 Tesla Fourier transform ion cyclotron resonance (FTICR) mass spectrometer was applied in the analysis of tryptic digests of protein mixtures without any separation. First, the method was demonstrated on a mixture of tryptic digests of equine cytochrome c, equine myoglobin and bovine serum albumin. The same method was then applied to human plasma from a healthy blood donor. Computer programs were employed to simplify analysis of the complex spectra. The 2745 peaks in the human plasma electrospray ionization FTICR spectrum could be reduced to 1165 isotopic clusters and 669 unique masses. Out of these, 82 masses matched tryptic fragments of serum albumin with mass measurement errors less than 10 ppm, covering 93% of the sequence. Another 16 masses were assigned to tryptic fragments of transferrin, covering 41% of the sequence on the 10 ppm mass measurement error level (14 within 2 ppm). The mass measurement errors were approximately normal distributed with a standard deviation of 1.7 ppm. This demonstrates the feasibility of combining the ultra-high mass resolving power and accuracy of FTICR mass spectrometry with automated computer analysis for investigating complex biological matrices. Copyright (C) 2000 John Wiley and Sons, Ltd.",
+          "date": "2000-01-01T00:00:00Z",
+          "citationCount": 33,
+          "authors": [
+            {
+              "name": "Palmblad M."
+            },
+            {
+              "name": "Wetterhall M."
+            },
+            {
+              "name": "Markides K."
+            },
+            {
+              "name": "Hakansson P."
+            },
+            {
+              "name": "Bergquist J."
+            }
+          ],
+          "journal": "Rapid Communications in Mass Spectrometry"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Magnus Palmblad",
+        "email": "magnus.palmblad@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "webmaster@ms-utils.org",
+        "url": "http://ms-utils.org",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Documentor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "n.m.palmblad@lumc.nl",
+    "additionDate": "2017-01-17T14:50:58Z",
+    "lastUpdate": "2024-09-06T13:41:15.176784Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "proteomics.bio.tools"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "ImageMagick",
+    "description": "ImageMagick is a free, open-source software suite, used for editing and manipulating digital images. It can be used to create, edit, compose, or convert bitmap images, and supports a wide range of file formats.",
+    "homepage": "https://imagemagick.org/",
+    "biotoolsID": "imagemagick",
+    "biotoolsCURIE": "biotools:imagemagick",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3434",
+            "term": "Conversion"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3727",
+                "term": "OME-TIFF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3591",
+                "term": "tiff"
+              },
+              {
+                "uri": "http://edamontology.org/format_3467",
+                "term": "GIF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3594",
+                "term": "pcd"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3591",
+                "term": "tiff"
+              },
+              {
+                "uri": "http://edamontology.org/format_3727",
+                "term": "OME-TIFF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3467",
+                "term": "GIF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3594",
+                "term": "pcd"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "C"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "sizhengZhao",
+    "additionDate": "2024-09-05T11:46:25.931892Z",
+    "lastUpdate": "2024-09-05T11:46:25.938444Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SCiLS Lab",
+    "description": "SCiLS Lab is a professional mass spectrometry imaging data analysis software designed for processing and visualizing mass spectrometry imaging data. The tool provides powerful data processing functions including data normalization, statistical analysis, feature extraction, region of interest analysis and 3D visualization.",
+    "homepage": "https://www.bruker.com/en/products-and-solutions/mass-spectrometry/ms-software/scils-lab.html",
+    "biotoolsID": "scils_lab",
+    "biotoolsCURIE": "biotools:scils_lab",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3591",
+                "term": "tiff"
+              },
+              {
+                "uri": "http://edamontology.org/format_3727",
+                "term": "OME-TIFF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3214",
+            "term": "Spectral analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2884",
+              "term": "Plot"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3508",
+                "term": "PDF"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3508",
+                "term": "PDF"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Commercial",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "sizhengZhao",
+    "additionDate": "2024-09-04T13:01:59.137140Z",
+    "lastUpdate": "2024-09-04T13:01:59.142844Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "BioMap",
+    "description": "BIoMap is a powerful image processing and display software that now supports a wide range of imaging techniques such as MRI, optical imaging, PET, CT, NIRF and MSI. It provides a unified visualization and storage platform and supports the reconstruction of multidimensional data and the display of ROIs.",
+    "homepage": "https://www.ms-imaging.org/biomap/",
+    "biotoolsID": "biomap",
+    "biotoolsCURIE": "biotools:biomap",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3591",
+                "term": "tiff"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2884",
+              "term": "Plot"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3508",
+                "term": "PDF"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3383",
+        "term": "Bioimaging"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Other"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Commercial",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "sizhengZhao",
+    "additionDate": "2024-09-04T10:35:29.734608Z",
+    "lastUpdate": "2024-09-04T10:35:29.740228Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "BioDeep Database",
+    "description": "The BioDeep database is a comprehensive database of metabolite information in living organisms: by aggregating metabolite information from multiple public databases and large-scale natural language text mining work, we have built a large scale knowledge network for biological knowledge interpretation. By using the BioDeep database, it is possible to query such large scale metabolic knowledge network.",
+    "homepage": "https://query.biodeep.cn/?lang=en",
+    "biotoolsID": "biodeep",
+    "biotoolsCURIE": "biotools:biodeep",
+    "version": [
+      "v3.3.0-release"
+    ],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "mzkit",
+        "type": "usedBy"
+      },
+      {
+        "biotoolsID": "gcmodeller",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3561",
+            "term": "Database comparison"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2091",
+              "term": "Accession"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1964",
+                "term": "plain text format (unformatted)"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0990",
+              "term": "Compound name"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1964",
+                "term": "plain text format (unformatted)"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3779",
+              "term": "Annotated text"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1964",
+                "term": "plain text format (unformatted)"
+              }
+            ]
+          }
+        ],
+        "note": "https://query.biodeep.cn/mapping  search database with identifier list\nhttps://query.biodeep.cn/ms1_search search database with MS1 mass spectrum matrix",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "PHP"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [
+      "Data"
+    ],
+    "elixirNode": [
+      "EMBL"
+    ],
+    "elixirCommunity": [
+      "Metabolomics"
+    ],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "xieguigang",
+    "additionDate": "2024-09-04T08:03:14.500061Z",
+    "lastUpdate": "2024-09-04T08:03:14.507996Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "macroMS",
+    "description": "macroMS is a image-guided analysis of random objects by matrix-assisted laser desorption/ionization time-of-flight mass spectrometry.",
+    "homepage": "https://macroms.scs.illinois.edu",
+    "biotoolsID": "macroms",
+    "biotoolsCURIE": "biotools:macroms",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0335",
+            "term": "Formatting"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              },
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3508",
+                "term": "PDF"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0821",
+        "term": "Enzymes"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3343",
+        "term": "Compound libraries and screening"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://kisurbc2.gitbook.io/macroms/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1021/JASMS.1C00013",
+        "pmid": "33822609",
+        "pmcid": "PMC8102432",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MacroMS: Image-Guided Analysis of Random Objects by Matrix-Assisted Laser Desorption/Ionization Time-of-Flight Mass Spectrometry",
+          "abstract": "Mass spectrometry imaging is well-suited to characterizing sample surfaces for their chemical content in a spatially resolved manner. However, when the surface contains small objects with significant empty spaces between them, more efficient approaches to sample acquisition are possible. Image-guided mass spectrometry (MS) enables high-throughput analysis of a diverse range of sample types, such as microbial colonies, liquid microdroplets, and others, by recognizing and analyzing selected location targets in an image. Here, we describe an imaging protocol and macroMS, an online software suite that can be used to enhance MS measurements of macroscopic samples that are imaged by a camera or a flatbed scanner. The web-based tool enables users to find and filter targets from the optical images, correct optical distortion issues for improved spatial location of selected targets, input the custom geometry files into an MS device to acquire spectra at the selected locations, and finally, perform limited data analysis and use visualization tools to aid locating samples containing compounds of interest. Using the macroMS suite, an enzyme mutant library of Saccharomyces cerevisiae and nL droplet arrays of Escherichia coli and Pseudomonas fluorescens have been assayed at a rate of \u03bc2 s/sample.",
+          "date": "2021-05-05T00:00:00Z",
+          "citationCount": 10,
+          "authors": [
+            {
+              "name": "Choe K."
+            },
+            {
+              "name": "Xue P."
+            },
+            {
+              "name": "Zhao H."
+            },
+            {
+              "name": "Sweedler J.V."
+            }
+          ],
+          "journal": "Journal of the American Society for Mass Spectrometry"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jonathan V. Sweedler",
+        "email": "jsweedle@illinois.edu",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-3107-9922",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-10-04T13:01:14.473848Z",
+    "lastUpdate": "2024-09-03T15:05:02.757671Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "sizhengZhao"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Pyxis MSI",
+    "description": "Vendor-neutral software for multi-purpose mass spectrometry imaging data analysis.",
+    "homepage": "https://mass-analytica.com/products/pyxis-msi/",
+    "biotoolsID": "pyxis_msi",
+    "biotoolsCURIE": "biotools:pyxis_msi",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3215",
+            "term": "Peak detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0226",
+            "term": "Annotation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              },
+              {
+                "uri": "http://edamontology.org/format_3712",
+                "term": "Thermo RAW"
+              },
+              {
+                "uri": "http://edamontology.org/format_3858",
+                "term": "Waters RAW"
+              },
+              {
+                "uri": "http://edamontology.org/format_3245",
+                "term": "Mass spectrometry data format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3508",
+                "term": "PDF"
+              },
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": "Proprietary",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Commercial",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "n.m.palmblad@lumc.nl",
+    "additionDate": "2024-08-21T01:45:53.554473Z",
+    "lastUpdate": "2024-09-03T14:38:41.080067Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "sizhengZhao"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SpaceM",
+    "description": "A method for in situ single-cell metabolomics of cultured cells that integrates microscopy with MALDI-imaging mass spectrometry.",
+    "homepage": "https://metaspace2020.eu/project/Rappez_2021_SpaceM",
+    "biotoolsID": "spacem",
+    "biotoolsCURIE": "biotools:spacem",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3860",
+            "term": "Spectrum calculation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3283",
+            "term": "Anonymisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3424",
+              "term": "Raw image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3591",
+                "term": "tiff"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3727",
+                "term": "OME-TIFF"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              },
+              {
+                "uri": "http://edamontology.org/format_3508",
+                "term": "PDF"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3591",
+                "term": "tiff"
+              },
+              {
+                "uri": "http://edamontology.org/format_3727",
+                "term": "OME-TIFF"
+              }
+            ]
+          }
+        ],
+        "note": "The Image analysis in the operation represent \"Image segmentation\". \"http://edamontology.org/operation_Image_segmentation\"",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3407",
+        "term": "Endocrinology and metabolism"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/alexandrovteam/SpaceM",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1038/S41592-021-01198-0",
+        "pmid": "34226721",
+        "pmcid": "PMC7611214",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SpaceM reveals metabolic states of single cells",
+          "abstract": "A growing appreciation of the importance of cellular metabolism and revelations concerning the extent of cell\u2013cell heterogeneity demand metabolic characterization of individual cells. We present SpaceM, an open-source method for in situ single-cell metabolomics that detects >100 metabolites from >1,000 individual cells per hour, together with a fluorescence-based readout and retention of morpho-spatial features. We validated SpaceM by predicting the cell types of cocultured human epithelial cells and mouse fibroblasts. We used SpaceM to show that stimulating human hepatocytes with fatty acids leads to the emergence of two coexisting subpopulations outlined by distinct cellular metabolic states. Inducing inflammation with the cytokine interleukin-17A perturbs the balance of these states in a process dependent on NF-\u03baB signaling. The metabolic state markers were reproduced in a murine model of nonalcoholic steatohepatitis. We anticipate SpaceM to be broadly applicable for investigations of diverse cellular models and to democratize single-cell metabolomics.",
+          "date": "2021-07-01T00:00:00Z",
+          "citationCount": 167,
+          "authors": [
+            {
+              "name": "Rappez L."
+            },
+            {
+              "name": "Stadler M."
+            },
+            {
+              "name": "Triana S."
+            },
+            {
+              "name": "Gathungu R.M."
+            },
+            {
+              "name": "Ovchinnikova K."
+            },
+            {
+              "name": "Phapale P."
+            },
+            {
+              "name": "Heikenwalder M."
+            },
+            {
+              "name": "Alexandrov T."
+            }
+          ],
+          "journal": "Nature Methods"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Mathias Heikenwalder",
+        "email": "m.heikenwaelder@dkfz-heidelberg.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Theodore Alexandrov",
+        "email": "theodore.alexandrov@embl.de",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-9464-6125",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Prasad Phapale",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9487-597X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Jennifer",
+    "additionDate": "2021-11-20T18:38:56.875636Z",
+    "lastUpdate": "2024-09-03T09:20:10.636926Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "sizhengZhao"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "lcmsWorld",
+    "description": "High-Performance 3D Visualization Software for Mass Spectrometry.",
+    "homepage": "https://github.com/PGB-LIV/lcmsWorld",
+    "biotoolsID": "lcmsworld",
+    "biotoolsCURIE": "biotools:lcmsworld",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3704",
+            "term": "Ion counting"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1812",
+            "term": "Parsing"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3244",
+                "term": "mzML"
+              },
+              {
+                "uri": "http://edamontology.org/format_3712",
+                "term": "Thermo RAW"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrum"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3244",
+                "term": "mzML"
+              },
+              {
+                "uri": "http://edamontology.org/format_3712",
+                "term": "Thermo RAW"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [],
+    "license": "Other",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1021/ACS.JPROTEOME.0C00618",
+        "pmid": "33710902",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "LcmsWorld: High-Performance 3D Visualization Software for Mass Spectrometry",
+          "abstract": "Complex biological samples, in particular, in proteomics and metabolomics research, are often analyzed using mass spectrometry paired with liquid chromatography or gas chromatography. The chromatography stage adds a third dimension (retention time) to the usual 2D mass spectrometry output (mass/charge, detected ion counts). Experimental results are often discovered by complex computational analysis, but it is not always possible to know if the data has been correctly interpreted. To perform quality-control checks, it can often be helpful to verify the results by manually examining the raw data, and it is typically easier to understand the data in a graphical, rather than numerical, form. 3D graphics hardware is present in most modern computers but is rarely utilized by bioinformatics software, even when the data to be viewed are naturally 3D. lcmsWorld is new software that uses graphics hardware to quickly and smoothly examine and compare LC-MS data. A preprocessing step allows the software to subsequently access any area of the data instantly at multiple levels of detail. The data can then be freely navigated while the software automatically selects, loads, and displays the most appropriate detail. lcmsWorld is open source. Releases, source code, and example data files are available via https://github.com/PGB-LIV/lcmsWorld.",
+          "date": "2021-04-02T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "McCabe A."
+            },
+            {
+              "name": "Jones A.R."
+            }
+          ],
+          "journal": "Journal of Proteome Research"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "Niclaskn",
+    "additionDate": "2021-05-28T06:15:23Z",
+    "lastUpdate": "2024-09-03T09:17:30.616873Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "sizhengZhao"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SPUTNIK",
+    "description": "R package for filtering of spatially related peaks in mass spectrometry imaging data.",
+    "homepage": "https://github.com/paoloinglese/SPUTNIK",
+    "biotoolsID": "SPUTNIK",
+    "biotoolsCURIE": "biotools:SPUTNIK",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "R",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3215",
+            "term": "Peak detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3591",
+                "term": "tiff"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3592",
+                "term": "bmp"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3682",
+                "term": "imzML metadata file"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/bty622",
+        "pmid": "30010780",
+        "pmcid": "PMC6298046",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SPUTNIK: An R package for filtering of spatially related peaks in mass spectrometry imaging data",
+          "abstract": "SPUTNIK is an R package consisting of a series of tools to filter mass spectrometry imaging peaks characterized by a noisy or unlikely spatial distribution. SPUTNIK can produce mass spectrometry imaging datasets characterized by a smaller but more informative set of peaks, reduce the complexity of subsequent multi-variate analysis and increase the interpretability of the statistical results. Availability and implementation SPUTNIK is freely available online from CRAN repository and at https://github.com/paoloinglese/SPUTNIK. The package is distributed under the GNU General Public License version 3 and is accompanied by example files and data.",
+          "date": "2019-01-01T00:00:00Z",
+          "citationCount": 18,
+          "authors": [
+            {
+              "name": "Inglese P."
+            },
+            {
+              "name": "Correia G."
+            },
+            {
+              "name": "Takats Z."
+            },
+            {
+              "name": "Nicholson J.K."
+            },
+            {
+              "name": "Glen R.C."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Paolo Inglese",
+        "email": "p.inglese14@imperial.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Ruta",
+    "additionDate": "2019-06-01T13:57:47Z",
+    "lastUpdate": "2024-09-03T09:13:25.245145Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "sizhengZhao"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "FAIDARE",
+    "description": "FAIDARE: FAIR Data-finder for Agronomic Research. \nThe purpose of this portal is to facilitate the discoverability of public data on plant biology from a federation of established data repositories.\n\nIt is based on the Breeding API (BrAPI) specifications and facilitates the access to genotype and phenotype datasets for crop and forest plants through an easy to use web interface. It also provides a standard interface that can be accessed programatically through web services.\n\nIt is an extension of the generic DataDiscovery portal, a web portal that allows finding any type of data across several databases through a lightweight keyword based search. FAIDARE offers more detailed search and data retrieval capabilities and it takes advantage of the growing adoption of the BrAPI.",
+    "homepage": "https://urgi.versailles.inrae.fr/faidare/",
+    "biotoolsID": "faidare",
+    "biotoolsCURIE": "biotools:faidare",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "gnpis",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2421",
+            "term": "Database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3559",
+            "term": "Ontology visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3625",
+            "term": "Relation extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0227",
+            "term": "Indexing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3908",
+            "term": "Information retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0968",
+              "term": "Keyword"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2353",
+              "term": "Ontology data"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0842",
+              "term": "Identifier"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1188",
+              "term": "DOI"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3720",
+              "term": "Geographic location"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0842",
+              "term": "Identifier"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2080",
+              "term": "Database search results"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3620",
+                "term": "xlsx"
+              },
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2093",
+              "term": "Data reference"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web API",
+      "Web application",
+      "Database portal",
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0780",
+        "term": "Plant biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3810",
+        "term": "Agricultural science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0610",
+        "term": "Ecology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Biological databases"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "JavaScript",
+      "Java",
+      "Bash"
+    ],
+    "license": "BSD-3-Clause",
+    "collectionID": [
+      "URGI",
+      "elixir-fr-sdp-2019"
+    ],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [
+      "Tools",
+      "Data",
+      "Interoperability"
+    ],
+    "elixirNode": [
+      "France"
+    ],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://forgemia.inra.fr/urgi-is/faidare",
+        "type": [
+          "Repository"
+        ],
+        "note": "GitLab code repository for  FAIDARE"
+      },
+      {
+        "url": "https://github.com/elixir-europe/plant-faidare",
+        "type": [
+          "Mirror"
+        ],
+        "note": "Code repository mirror link for FAIDARE"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://urgi.versailles.inrae.fr/faidare/swagger-ui.html",
+        "type": [
+          "API documentation"
+        ],
+        "note": "Description of the API to access FAIDARE webservice following BRAPI API"
+      },
+      {
+        "url": "https://forgemia.inra.fr/urgi-is/faidare/blob/master/CONTRIBUTING.md",
+        "type": [
+          "Contributions policy"
+        ],
+        "note": "How to contribute to FAIDARE software development"
+      },
+      {
+        "url": "https://urgi.versailles.inrae.fr/faidare/help",
+        "type": [
+          "User manual"
+        ],
+        "note": "Tips to use the application"
+      },
+      {
+        "url": "https://urgi.versailles.inrae.fr/faidare/legal",
+        "type": [
+          "Terms of use"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://forgemia.inra.fr/urgi-is/faidare/blob/master/README.md",
+        "type": [
+          "Installation instructions"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://urgi.versailles.inrae.fr/faidare/join",
+        "type": [
+          "Contributions policy"
+        ],
+        "note": "How to join the FAIDARE federation"
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "URGI support",
+        "email": "urgi-support@inrae.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Support"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "nfrancillon",
+    "additionDate": "2020-01-20T16:46:02Z",
+    "lastUpdate": "2024-09-02T05:04:34.812991Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "cpommier",
+        "urgi-contact",
+        "cmichotey",
+        "raphael.flores"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ssMutPA",
+    "description": "ssMutPA is an R-based bioinformatics tool designed for single-sample mutation-based pathway analysis by integrating somatic mutation data with protein-protein interaction (PPI) networks.",
+    "homepage": "https://CRAN.R-project.org/package=ssMutPA",
+    "biotoolsID": "ssMutPA",
+    "biotoolsCURIE": "biotools:ssMutPA",
+    "version": [
+      "0.1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://CRAN.R-project.org/package=ssMutPA",
+        "type": "Software package",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "YalanHe",
+    "additionDate": "2024-08-23T01:31:12.247756Z",
+    "lastUpdate": "2024-09-02T00:48:04.459311Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MeSS",
+    "description": "Snakemake pipeline for simulating shotgun metagenomic samples",
+    "homepage": "https://github.com/metagenlab/MeSS",
+    "biotoolsID": "mess",
+    "biotoolsCURIE": "biotools:mess",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "assembly_finder",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3494",
+              "term": "DNA sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3028",
+              "term": "Taxonomy"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3494",
+              "term": "DNA sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1930",
+                "term": "FASTQ"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1383",
+              "term": "Nucleic acid sequence alignment"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2572",
+                "term": "BAM"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3028",
+              "term": "Taxonomy"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          }
+        ],
+        "note": "Simulate sequencing reads from taxonomic profile abundances and fasta files",
+        "cmd": "`mess simulate -i taxonomic_profile.tsv --fasta fastas/  -o output/ `"
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3697",
+        "term": "Microbial ecology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3837",
+        "term": "Metagenomic sequencing"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/metagenlab/MeSS",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/metagenlab/MeSS/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/metagenlab/MeSS/releases",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://bioconda.github.io/recipes/mess/README.html",
+        "type": "Software package",
+        "note": "Bioconda package",
+        "version": null
+      },
+      {
+        "url": "https://github.com/metagenlab/MeSS/pkgs/container/mess",
+        "type": "Container file",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://metagenlab.github.io/MeSS/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://metagenlab.github.io/MeSS/install/",
+        "type": [
+          "Installation instructions"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://metagenlab.github.io/MeSS/commands/",
+        "type": [
+          "Command-line options"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Farid Chaabane",
+        "email": "farid.chaabane@chuv.ch",
+        "url": null,
+        "orcidid": "https://orcid.org/0009-0007-9322-1281",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "farchaab",
+    "additionDate": "2024-08-08T09:43:23.658886Z",
+    "lastUpdate": "2024-08-30T13:01:30.910222Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GADES",
+    "description": "The program is designed to calculate pairwise distances between objects that can be represented as an \"object-feature\" matrix. The program accepts a dense matrix in CSV (Comma Separated Value) format or a sparse matrix in MEX (Market EXchange) format as input and calculates a distance matrix for one of the metrics selected by the user. The result of the program is a matrix of pairwise distances that can be used for practical tasks of bioinformatics data analysis at the level of individual cells. The program supports the use of graphic processors with CUDA architecture to accelerate calculations over large matrices.",
+    "homepage": "https://github.com/lab-medvedeva/GADES-main",
+    "biotoolsID": "gades",
+    "biotoolsCURIE": "biotools:gades",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "akhtyamovpavel",
+    "additionDate": "2024-08-30T08:34:31.650917Z",
+    "lastUpdate": "2024-08-30T08:34:31.654801Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "FIT Computer institute",
+    "description": "FIT Computer institute is the one of best the computer institute in rawalpindi and islamabad. FIT Computer institute providing computer short courses in rawalpindi islamabad from 2012. why we say FIT is one of the best computer institute in rawalpindi and islamabad beacuse our student get higher postion in different departments. our students reviews explain what i provide the student. student also say's FIT is one of the best computer institute in rawalpindi islamabad. FIT institute also providing web development course in rawalpindi , Mobile App development course in rawalpindi , Graphic Designing course in rawalpindi and Best MS Office course in rawalpindi.\nAddress: 2nd Floor, FIT Computer institute, Al-Mustafa Plaza, near Chandni Chowk, C Block Block C Satellite Town, Rawalpindi, Punjab 46000\nPhone: 0344 5701828",
+    "homepage": "https://futureittechnology.com/",
+    "biotoolsID": "fit_computer_institute",
+    "biotoolsCURIE": "biotools:fit_computer_institute",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://futureittechnology.com/",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": "https://futureittechnology.com/"
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "fitcomputerinstitute",
+    "additionDate": "2024-08-30T06:23:22.109823Z",
+    "lastUpdate": "2024-08-30T06:23:36.913850Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Workflomics",
+    "description": "Workflomics is a platform to help bioinformaticians to automatically generate and benchmark computational workflows.",
+    "homepage": "https://workflomics.org",
+    "biotoolsID": "workflomics",
+    "biotoolsCURIE": "biotools:workflomics",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3429",
+            "term": "Generation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0949",
+              "term": "Workflow metadata"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0949",
+              "term": "Workflow metadata"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3857",
+                "term": "CWL"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "VKasalica",
+    "additionDate": "2024-06-12T09:09:27.930556Z",
+    "lastUpdate": "2024-08-28T11:20:30.215145Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GraphRBF",
+    "description": "Protein-protein and protein-nucleic acid binding site prediction via interpretable hierarchical geometric deep learning",
+    "homepage": "http://www.liulab.top/GraphRBF",
+    "biotoolsID": "graphrbf-protein-binding-site-prediction",
+    "biotoolsCURIE": "biotools:graphrbf-protein-binding-site-prediction",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Bioinformatics portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3534",
+        "term": "Protein binding sites"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://github.com/Wssduer/GraphRBF",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "Wssduer",
+    "additionDate": "2024-08-23T02:34:17.043591Z",
+    "lastUpdate": "2024-08-23T02:41:14.043593Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GraphRBF",
+    "description": "Protein-protein and protein-nucleic acid binding site prediction via interpretable hierarchical geometric deep learning.",
+    "homepage": "http://www.liulab.top/GraphRBF",
+    "biotoolsID": "graphrbf",
+    "biotoolsCURIE": "biotools:graphrbf",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "admin",
+    "additionDate": "2024-08-23T02:30:06.906340Z",
+    "lastUpdate": "2024-08-23T02:32:37.853752Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  }
+]

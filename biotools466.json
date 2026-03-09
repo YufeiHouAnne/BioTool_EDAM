@@ -1,0 +1,5827 @@
+[
+  {
+    "name": "SDN2GO",
+    "description": "An Integrated Deep Learning Model for Protein Function Prediction.\n\nA Deep Learning Model for Protein Function Prediction.\n\nSDNGO is a deep learning model for predicting protein functions using protein sequences, protein domains, and protein-protein interaction (PPI) networks.",
+    "homepage": "https://github.com/Charrick/SDN2GO",
+    "biotoolsID": "sdn2go",
+    "biotoolsCURIE": "biotools:sdn2go",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0303",
+            "term": "Fold recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1777",
+            "term": "Protein function prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0477",
+            "term": "Protein modelling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3935",
+            "term": "Dimensionality reduction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3398",
+        "term": "Bioengineering"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0218",
+        "term": "Natural language processing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0736",
+        "term": "Protein folds and structural domains"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://github.com/Charrick/SDN2GO/tree/master/data",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.3389/FBIOE.2020.00391",
+        "pmid": "32411695",
+        "pmcid": "PMC7201018",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SDN2GO: An integrated deep learning model for protein function prediction",
+          "abstract": "\u00a9 2020 Cai, Wang and Deng.The assignment of function to proteins at a large scale is essential for understanding the molecular mechanism of life. However, only a very small percentage of the more than 179 million proteins in UniProtKB have Gene Ontology (GO) annotations supported by experimental evidence. In this paper, we proposed an integrated deep-learning-based classification model, named SDN2GO, to predict protein functions. SDN2GO applies convolutional neural networks to learn and extract features from sequences, protein domains, and known PPI networks, and then utilizes a weight classifier to integrate these features and achieve accurate predictions of GO terms. We constructed the training set and the independent test set according to the time-delayed principle of the Critical Assessment of Function Annotation (CAFA) and compared it with two highly competitive methods and the classic BLAST method on the independent test set. The results show that our method outperforms others on each sub-ontology of GO. We also investigated the performance of using protein domain information. We learned from the Natural Language Processing (NLP) to process domain information and pre-trained a deep learning sub-model to extract the comprehensive features of domains. The experimental results demonstrate that the domain features we obtained are much improved the performance of our model. Our deep learning models together with the data pre-processing scripts are publicly available as an open source software at https://github.com/Charrick/SDN2GO.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 5,
+          "authors": [
+            {
+              "name": "Cai Y."
+            },
+            {
+              "name": "Wang J."
+            },
+            {
+              "name": "Deng L."
+            }
+          ],
+          "journal": "Frontiers in Bioengineering and Biotechnology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Lei Deng",
+        "email": "leideng@csu.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:05:42Z",
+    "lastUpdate": "2021-02-13T17:09:10Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SDMtune",
+    "description": "An R package to tune and evaluate species distribution models.\n\nSpecies Distribution Model Selection.\n\nSDMtune provides a user-friendly framework that enables the training and the evaluation of species distribution models (SDMs). The package implements functions for data driven variable selection and model tuning and includes numerous utilities to display the results. All the functions used to select variables or to tune model hyperparameters have an interactive real-time chart displayed in the RStudio viewer pane during their execution. Visit the package website and learn how to use SDMtune starting from the first article Prepare data for the analysis.\n\nUser-friendly framework that enables the training and the evaluation of species distribution models (SDMs).",
+    "homepage": "https://consbiol-unibern.github.io/SDMtune/",
+    "biotoolsID": "sdmtune",
+    "biotoolsCURIE": "biotools:sdmtune",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3936",
+            "term": "Feature selection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3946",
+            "term": "Ecological modelling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0610",
+        "term": "Ecology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://CRAN.R-project.org/package=SDMtune",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/ConsBiol-unibern/SDMtune",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1002/ECE3.6786",
+        "pmid": "33144979",
+        "pmcid": "PMC7593178",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SDMtune: An R package to tune and evaluate species distribution models",
+          "abstract": "\u00a9 2020 The Authors. Ecology and Evolution published by John Wiley & Sons LtdBalancing model complexity is a key challenge of modern computational ecology, particularly so since the spread of machine learning algorithms. Species distribution models are often implemented using a wide variety of machine learning algorithms that can be fine-tuned to achieve the best model prediction while avoiding overfitting. We have released SDMtune, a new R package that aims to facilitate training, tuning, and evaluation of species distribution models in a unified framework. The main innovations of this package are its functions to perform data-driven variable selection, and a novel genetic algorithm to tune model hyperparameters. Real-time and interactive charts are displayed during the execution of several functions to help users understand the effect of removing a variable or varying model hyperparameters on model performance. SDMtune supports three different metrics to evaluate model performance: the area under the receiver operating characteristic curve, the true skill statistic, and Akaike's information criterion corrected for small sample sizes. It implements four statistical methods: artificial neural networks, boosted regression trees, maximum entropy modeling, and random forest. Moreover, it includes functions to display the outputs and create a final report. SDMtune therefore represents a new, unified and user-friendly framework for the still-growing field of species distribution modeling.",
+          "date": "2020-10-01T00:00:00Z",
+          "citationCount": 6,
+          "authors": [
+            {
+              "name": "Vignali S."
+            },
+            {
+              "name": "Barras A.G."
+            },
+            {
+              "name": "Arlettaz R."
+            },
+            {
+              "name": "Braunisch V."
+            }
+          ],
+          "journal": "Ecology and Evolution"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Sergio Vignali",
+        "email": "sergio.vignali@iee.unibe.ch",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-3390-5442",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T11:53:40Z",
+    "lastUpdate": "2021-02-13T17:06:29Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SDLDA",
+    "description": "lncRNA-disease association prediction based on singular value decomposition and deep learning.\n\nPredicting lncRNA\u2013disease associations based on singular value decomposition and deep learning techniques.\n\nIn this GitHub project, we give a demo to show how SDLDA works. In data_processing folder, we give following datasets we used in our study.",
+    "homepage": "https://github.com/CSUBioGroup/SDLDA",
+    "biotoolsID": "sdlda",
+    "biotoolsCURIE": "biotools:sdlda",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0306",
+            "term": "Text mining"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0659",
+        "term": "Functional, regulatory and non-coding RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1016/J.YMETH.2020.05.002",
+        "pmid": "32387314",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SDLDA: lncRNA-disease association prediction based on singular value decomposition and deep learning",
+          "abstract": "\u00a9 2020 Elsevier Inc.In recent years, accumulating studies have shown that long non-coding RNAs (lncRNAs) not only play an important role in the regulation of various biological processes but also are the foundation for understanding mechanisms of human diseases. Due to the high cost of traditional biological experiments, the number of experimentally verified lncRNA-disease associations is very limited. Thus, many computational approaches have been proposed to discover the underlying associations between lncRNAs and diseases. However, the associations between lncRNAs and diseases are too complicated to model by using only traditional matrix factorization-based methods. In this study, we propose a hybrid computational framework (SDLDA) for the lncRNA-disease association prediction. In our computational framework, we use singular value decomposition and deep learning to extract linear and non-linear features of lncRNAs and diseases, respectively. Then we train SDLDA by combing the linear and non-linear features. Compared to previous computational methods, the combination of linear and non-linear features reinforces each other, which is better than using only either matrix factorization or deep learning. The computational results show that SDLDA has a better performance over existing methods in the leave-one-out cross-validation. Furthermore, the case studies show that 28 out of 30 cancer-related lncRNAs (10 for gastric cancer, 10 for colon cancer and 8 for renal cancer) are verified by mining recent biomedical literature. Code and data can be accessed at https://github.com/CSUBioGroup/SDLDA.",
+          "date": "2020-07-01T00:00:00Z",
+          "citationCount": 5,
+          "authors": [
+            {
+              "name": "Zeng M."
+            },
+            {
+              "name": "Lu C."
+            },
+            {
+              "name": "Zhang F."
+            },
+            {
+              "name": "Li Y."
+            },
+            {
+              "name": "Wu F.-X."
+            },
+            {
+              "name": "Li Y."
+            },
+            {
+              "name": "Li M."
+            }
+          ],
+          "journal": "Methods"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:13:56Z",
+    "lastUpdate": "2021-02-13T16:58:55Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SDI",
+    "description": "Quantifying Gene Essentiality Based on the Context of Cellular Components.\n\nSDI Database for the subcellular diversity index.\n\nDatabase for the subcellular diversity index.",
+    "homepage": "http://www.cuilab.cn/sdi",
+    "biotoolsID": "sdi",
+    "biotoolsCURIE": "biotools:sdi",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2489",
+            "term": "Subcellular localisation prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3463",
+            "term": "Expression correlation analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0140",
+        "term": "Protein targeting and localisation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Biological databases"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0202",
+        "term": "Pharmacology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.3389/FGENE.2019.01342",
+        "pmid": "32038710",
+        "pmcid": "PMC6985572",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Quantifying Gene Essentiality Based on the Context of Cellular Components",
+          "abstract": "\u00a9 Copyright \u00a9 2020 Jia, Zhou and Cui.Different genes have their protein products localized in various subcellular compartments. The diversity in protein localization may serve as a gene characteristic, revealing gene essentiality from a subcellular perspective. To measure this diversity, we introduced a Subcellular Diversity Index (SDI) based on the Gene Ontology-Cellular Component Ontology (GO-CCO) and a semantic similarity measure of GO terms. Analyses revealed that SDI of human genes was well correlated with some known measures of gene essentiality, including protein\u2013protein interaction (PPI) network topology measurements, dN/dS ratio, homologous gene number, expression level and tissue specificity. In addition, SDI had a good performance in predicting human essential genes (AUC = 0.702) and drug target genes (AUC = 0.704), and drug targets with higher SDI scores tended to cause more side-effects. The results suggest that SDI could be used to identify novel drug targets and to guide the filtering of drug targets with fewer potential side effects. Finally, we developed a user-friendly online database for querying SDI score for genes across eight species, and the predicted probabilities of human drug target based on SDI. The online database of SDI is available at: http://www.cuilab.cn/sdi.",
+          "date": "2020-01-21T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Jia K."
+            },
+            {
+              "name": "Zhou Y."
+            },
+            {
+              "name": "Cui Q."
+            }
+          ],
+          "journal": "Frontiers in Genetics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Qinghua Cui",
+        "email": "cuiqinghua@hsc.pku.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:38:55Z",
+    "lastUpdate": "2021-02-13T16:55:23Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCYN",
+    "description": "Single cell CNV profiling method using dynamic programming.\n\nTo install R package SCOPE, please refer to the README of SCOPE. SCYN integrates the SCOPE to get the cell-by-bin reads depth matrix and perform the normalization. SCYN mainly focuses on finding the optimal CNV segmentation profiling using dynamic programming.\n\nPlatform for Single Cell DNA Visualization.\n\nThe recent advance of single-cell copy number variation analysis plays an essential role in addressing intratumor heterogeneity, identifying tumor subgroups, and restoring tumor evolving trajectories at single-cell resolution.",
+    "homepage": "https://sc.deepomics.org/",
+    "biotoolsID": "scyn",
+    "biotoolsCURIE": "biotools:scyn",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3933",
+            "term": "Demultiplexing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0084",
+        "term": "Phylogeny"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0160",
+        "term": "Sequence sites, features and motifs"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/xikanfeng2/SCYN",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.03.27.011353",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Shuai Cheng Li",
+        "email": "shuaicli@cityu.edu.hk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:58:03Z",
+    "lastUpdate": "2021-02-13T16:53:11Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scVAE",
+    "description": "scVAE: Single-cell variational auto-encoders variational auto-encoders for single-cell gene expression data.\nscVAE is a command-line tool for modelling single-cell transcript counts using variational auto-encoders.",
+    "homepage": "https://github.com/scvae/scvae",
+    "biotoolsID": "scvae",
+    "biotoolsCURIE": "biotools:scvae",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA293",
+        "pmid": "32415966",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "ScVAE: Variational auto-encoders for single-cell gene expression data",
+          "abstract": "\u00a9 2020 The Author(s) 2020. Published by Oxford University Press. All rights reserved.Motivation: Models for analysing and making relevant biological inferences from massive amounts of complex single-cell transcriptomic data typically require several individual data-processing steps, each with their own set of hyperparameter choices. With deep generative models one can work directly with count data, make likelihood-based model comparison, learn a latent representation of the cells and capture more of the variability in different cell populations. Results: We propose a novel method based on variational auto-encoders (VAEs) for analysis of single-cell RNA sequencing (scRNA-seq) data. It avoids data preprocessing by using raw count data as input and can robustly estimate the expected gene expression levels and a latent representation for each cell. We tested several count likelihood functions and a variant of the VAE that has a priori clustering in the latent space. We show for several scRNA-seq datasets that our method outperforms recently proposed scRNA-seq methods in clustering cells and that the resulting clusters reflect cell types.",
+          "date": "2020-08-15T00:00:00Z",
+          "citationCount": 19,
+          "authors": [
+            {
+              "name": "Gronbech C.H."
+            },
+            {
+              "name": "Vording M.F."
+            },
+            {
+              "name": "Timshel P.N."
+            },
+            {
+              "name": "Sonderby C.K."
+            },
+            {
+              "name": "Pers T.H."
+            },
+            {
+              "name": "Winther O."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Christopher Heje Gr\u00f8nbech",
+        "email": "christopher.gronbech@bio.ku.dk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:02:57Z",
+    "lastUpdate": "2021-02-13T16:51:50Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scTyper",
+    "description": "a comprehensive pipeline for the cell typing analysis of single-cell RNA-seq data.\n\nscTyper is a comprehensive pipeline for the cell typing and scRNA-Seq data analysis.",
+    "homepage": "https://github.com/omicsCore/scTyper",
+    "biotoolsID": "sctyper",
+    "biotoolsCURIE": "biotools:sctyper",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3680",
+            "term": "RNA-Seq analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3233",
+            "term": "Copy number estimation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3068",
+        "term": "Literature and language"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/S12859-020-03700-5",
+        "pmid": "32753029",
+        "pmcid": "PMC7430822",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "ScTyper: A comprehensive pipeline for the cell typing analysis of single-cell RNA-seq data",
+          "abstract": "\u00a9 2020 The Author(s).Background: Recent advances in single-cell RNA sequencing (scRNA-seq) technology have enabled the identification of individual cell types, such as epithelial cells, immune cells, and fibroblasts, in tissue samples containing complex cell populations. Cell typing is one of the key challenges in scRNA-seq data analysis that is usually achieved by estimating the expression of cell marker genes. However, there is no standard practice for cell typing, often resulting in variable and inaccurate outcomes. Results: We have developed a comprehensive and user-friendly R-based scRNA-seq analysis and cell typing package, scTyper. scTyper also provides a database of cell type markers, scTyper.db, which contains 213 cell marker sets collected from literature. These marker sets include but are not limited to markers for malignant cells, cancer-associated fibroblasts, and tumor-infiltrating T cells. Additionally, scTyper provides three customized methods for estimating cell-type marker expression, including nearest template prediction (NTP), gene set enrichment analysis (GSEA), and average expression values. DNA copy number inference method (inferCNV) has been implemented with an improved modification that can be used for malignant cell typing. The package also supports the data preprocessing pipelines by Cell Ranger from 10X Genomics and the Seurat package. A summary reporting system is also implemented, which may facilitate users to perform reproducible analyses. Conclusions: scTyper provides a comprehensive and user-friendly analysis pipeline for cell typing of scRNA-seq data with a curated cell marker database, scTyper.db.",
+          "date": "2020-08-04T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Choi J.-H."
+            },
+            {
+              "name": "In Kim H."
+            },
+            {
+              "name": "Woo H.G."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Hyun Goo Woo",
+        "email": "hg@ajou.ac.kr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-0916-893X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:17:14Z",
+    "lastUpdate": "2021-02-13T16:48:00Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scTSSR",
+    "description": "gene expression recovery for single-cell RNA sequencing using two-side sparse self-representation.\n\nREADME file for R package supporting the paper \"scTSSR: gene expression recovery for single-cell RNA sequencing using two-side sparse self-representation\".\n\nThe scTSSR package has the following R-package dependencies: SAVER, keras, tensorflow. The dependent packages will be automatically installed along with scTSSR. You can use the following commands to install scTSSR from GitHub.",
+    "homepage": "https://github.com/Zhangxf-ccnu/scTSSR",
+    "biotoolsID": "sctssr",
+    "biotoolsCURIE": "biotools:sctssr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3557",
+            "term": "Imputation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0244",
+            "term": "Simulation analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0099",
+        "term": "RNA"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA108",
+        "pmid": "32073600",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "ScTSSR: Gene expression recovery for single-cell RNA sequencing using two-side sparse self-representation",
+          "abstract": "\u00a9 2020 The Author(s). Published by Oxford University Press. All rights reserved.Motivation: Single-cell RNA sequencing (scRNA-seq) methods make it possible to reveal gene expression patterns at single-cell resolution. Due to technical defects, dropout events in scRNA-seq will add noise to the gene-cell expression matrix and hinder downstream analysis. Therefore, it is important for recovering the true gene expression levels before carrying out downstream analysis. Results: In this article, we develop an imputation method, called scTSSR, to recover gene expression for scRNA-seq. Unlike most existing methods that impute dropout events by borrowing information across only genes or cells, scTSSR simultaneously leverages information from both similar genes and similar cells using a two-side sparse self-representation model. We demonstrate that scTSSR can effectively capture the Gini coefficients of genes and gene-to-gene correlations observed in single-molecule RNA fluorescence in situ hybridization (smRNA FISH). Downsampling experiments indicate that scTSSR performs better than existing methods in recovering the true gene expression levels. We also show that scTSSR has a competitive performance in differential expression analysis, cell clustering and cell trajectory inference.",
+          "date": "2020-05-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Jin K."
+            },
+            {
+              "name": "Ou-Yang L."
+            },
+            {
+              "name": "Zhao X.-M."
+            },
+            {
+              "name": "Yan H."
+            },
+            {
+              "name": "Zhang X.-F."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Xiao-Fei Zhang",
+        "email": "zhangxf@mail.ccnu.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:30:03Z",
+    "lastUpdate": "2021-02-13T16:46:28Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scTree",
+    "description": "An R package to generate antibody-compatible classifiers from single-cell sequencing data.\n\nsctree: a package to connect single cell rna-seq to biology using trees.\n\nThe goal of scTree is to provide allow biologists to identify a minimal set of genes from single-cell RNA-seq (scRNA-seq) data that can be used in downstream experiments. While there are already methods available to identify differentially expressed genes and markers that differ between subpopulations in scRNA-seqdata, there are generally too many genes in these lists to use in follow-up experiments.\n\nTree based analysis of single rna-seq clusters.",
+    "homepage": "http://github.com/jspaezp/sctree",
+    "biotoolsID": "sctree-clusters",
+    "biotoolsCURIE": "biotools:sctree-clusters",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3935",
+            "term": "Dimensionality reduction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3680",
+            "term": "RNA-Seq analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3934",
+        "term": "Cytometry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://jspaezp.github.io/sctree/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.21105/JOSS.02061",
+        "pmid": "32954206",
+        "pmcid": "PMC7500689",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:50:02Z",
+    "lastUpdate": "2021-02-13T16:44:11Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scTenifoldNet",
+    "description": "a machine learning workflow for constructing and comparing transcriptome-wide gene regulatory networks from single-cell data.\n\nConstruct and Compare scGRN from Single-Cell Transcriptomic Data.\n\nA R/MATLAB package to construct and compare single-cell gene regulatory networks (scGRNs) using single-cell RNA-seq (scRNA-seq) data collected from different conditions based on machine learning methods. scTenifoldNet uses principal component regression, tensor decomposition, and manifold alignment, to accurately identify even subtly shifted gene expression programs.\n\nA workflow based on machine learning methods to construct and compare single-cell gene regulatory networks (scGRN) using single-cell RNA-seq (scRNA-seq) data collected from different conditions.",
+    "homepage": "https://github.com/cailab-tamu/scTenifoldNet",
+    "biotoolsID": "sctenifoldnet",
+    "biotoolsCURIE": "biotools:sctenifoldnet",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1781",
+            "term": "Gene regulatory network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0204",
+        "term": "Gene regulation"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R",
+      "Python",
+      "MATLAB"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://cran.r-project.org/web/packages/scTenifoldNet/",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.02.12.931469",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jianhua Z. Huang",
+        "email": "jianhua@stat.tamu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "James J. Cai",
+        "email": "jcai@tamu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:28:50Z",
+    "lastUpdate": "2021-02-13T16:40:53Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCTCwhatateam",
+    "description": "The winning methods for predicting cellular position in the DREAM single cell transcriptomics challenge.\n\nSCTCwhatateam: Predicting cell locations based on location-marker genes.",
+    "homepage": "https://github.com/thanhbuu04/SCTCwhatateam",
+    "biotoolsID": "sctcwhatateam",
+    "biotoolsCURIE": "biotools:sctcwhatateam",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2454",
+            "term": "Gene prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R",
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/pvvhoang/SCTCwhatateam-ShinyApp",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.05.09.086397",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:12:22Z",
+    "lastUpdate": "2021-02-13T16:39:38Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCSIM",
+    "description": "Jointly simulating correlated single-cell and bulk next-generation DNA sequencing data.\n\nSCSIM: Jointly Simulating Correlated single-cell and bulk next-generation sequencing data.\n\nThis is a tool for simulating next-generation sequencing data from a hierarchical sampling arrangement with single-cell and bulk samples.",
+    "homepage": "https://github.com/flahertylab/scsim",
+    "biotoolsID": "scsim",
+    "biotoolsCURIE": "biotools:scsim",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0244",
+            "term": "Simulation analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.02.03.930354",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Patrick Flaherty",
+        "email": "flaherty@math.umass.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:45:46Z",
+    "lastUpdate": "2021-02-13T16:37:25Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scSemiCluster",
+    "description": "Single-cell RNA-seq data semi-supervised clustering and annotation via structural regularized domain adaptation.\n\nThe identification of cell types plays an essential role in the analysis of scRNA-seq data, which, in turn, influences the discovery of regulatory genes that induce heterogeneity. Here, we propose a flexible single cell semi-supervised clustering and annotation framework, scSemiCluster. Notably, without explicit feature alignment and batch effect correction, scSemiCluster outperforms other state-of-the-art, single-cell supervised classification and semi-supervised clustering annotation algorithms in both simulation and real data. In addition, scSemiCluster is suitable for cell annotation on single data and cross-data.",
+    "homepage": "https://github.com/xuebaliang/scSemiCluster",
+    "biotoolsID": "scsemicluster",
+    "biotoolsCURIE": "biotools:scsemicluster",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA908",
+        "pmid": "33098418",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Single-cell RNA-seq data semi-supervised clustering and annotation via structural regularized domain adaptation",
+          "abstract": "\u00a9 2021 Oxford University Press. All rights reserved.Motivation: The rapid development of single-cell RNA sequencing (scRNA-seq) technologies allows us to explore tissue heterogeneity at the cellular level. The identification of cell types plays an essential role in the analysis of scRNA-seq data, which, in turn, influences the discovery of regulatory genes that induce heterogeneity. As the scale of sequencing data increases, the classical method of combining clustering and differential expression analysis to annotate cells becomes more costly in terms of both labor and resources. Existing scRNA-seq supervised classification method can alleviate this issue through learning a classifier trained on the labeled reference data and then making a prediction based on the unlabeled target data. However, such label transference strategy carries with risks, such as susceptibility to batch effect and further compromise of inherent discrimination of target data. Results: In this article, inspired by unsupervised domain adaptation, we propose a flexible single cell semisupervised clustering and annotation framework, scSemiCluster, which integrates the reference data and target data for training. We utilize structure similarity regularization on the reference domain to restrict the clustering solutions of the target domain. We also incorporates pairwise constraints in the feature learning process such that cells belonging to the same cluster are close to each other, and cells belonging to different clusters are far from each other in the latent space. Notably, without explicit domain alignment and batch effect correction, scSemiCluster outperforms other state-of-the-art, single-cell supervised classification and semi-supervised clustering annotation algorithms in both simulation and real data. To the best of our knowledge, we are the first to use both deep discriminative clustering and deep generative clustering techniques in the single-cell field.",
+          "date": "2021-03-15T00:00:00Z",
+          "citationCount": 2,
+          "authors": [
+            {
+              "name": "Chen L."
+            },
+            {
+              "name": "He Q."
+            },
+            {
+              "name": "Zhai Y."
+            },
+            {
+              "name": "Deng M."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Minghua Deng",
+        "email": "dengmh@pku.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T11:29:37Z",
+    "lastUpdate": "2021-02-13T16:34:59Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scRMD",
+    "description": "imputation for single cell RNA-seq data via robust matrix decomposition.\n\nscRMD: Imputation for single cell RNA-seq data via restricted robust matrix decomposition.\n\nChong Chen, Changjing Wu 2017-9-14.\n\nscRMD is developed to impute single cell RNA data with dropouts. scRMD assumes the the underlying expression profile of genes is low rank and the dropout events are rare compared with true zero expression.",
+    "homepage": "https://github.com/XiDsLab/scRMD",
+    "biotoolsID": "scrmd",
+    "biotoolsCURIE": "biotools:scrmd",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3557",
+            "term": "Imputation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA139",
+        "pmid": "32119079",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "ScRMD: Imputation for single cell RNA-seq data via robust matrix decomposition",
+          "abstract": "\u00a9 2020 The Author(s). Published by Oxford University Press. All rights reserved.Motivation: Single cell RNA-sequencing (scRNA-seq) technology enables whole transcriptome profiling at single cell resolution and holds great promises in many biological and medical applications. Nevertheless, scRNA-seq often fails to capture expressed genes, leading to the prominent dropout problem. These dropouts cause many problems in down-stream analysis, such as significant increase of noises, power loss in differential expression analysis and obscuring of gene-to-gene or cell-to-cell relationship. Imputation of these dropout values can be beneficial in scRNA-seq data analysis. Results: In this article, we model the dropout imputation problem as robust matrix decomposition. This model has minimal assumptions and allows us to develop a computational efficient imputation method called scRMD. Extensive data analysis shows that scRMD can accurately recover the dropout values and help to improve downstream analysis such as differential expression analysis and clustering analysis.",
+          "date": "2020-05-01T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Chen C."
+            },
+            {
+              "name": "Wu C."
+            },
+            {
+              "name": "Wu L."
+            },
+            {
+              "name": "Wang X."
+            },
+            {
+              "name": "Deng M."
+            },
+            {
+              "name": "Xi R."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Ruibin Xi",
+        "email": "ruibinxi@math.pku.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T08:02:06Z",
+    "lastUpdate": "2021-02-13T16:25:28Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scRFE",
+    "description": "Single-cell identity definition using random forests and recursive feature elimination.\n\nscRFE (single-cell identity definition using random forests and recursive feature elimination) is a Python package that uses a one versus all random forest classifier with recursive feature elimination to identify the set of genes necessary and sufficient to describe the different features of your single-cell RNA sequencing data.\n\nSingle-cell identity definition using one vs all random forest classification and recursive feature elimination.\n\nscRFE (single-cell identity definition using random forests and recursive feature elimination) \u2014 scRFE scRFE1.4.2 documentation.",
+    "homepage": "https://github.com/czbiohub/scRFE",
+    "biotoolsID": "scrfe",
+    "biotoolsCURIE": "biotools:scrfe",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0452",
+            "term": "Indel detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0451",
+            "term": "Recombination detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3501",
+            "term": "Enrichment analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://pypi.org/project/scRFE/",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://scRFE.readthedocs.io/en/latest/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2020.08.03.233650",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Angela Oliveira Pisco",
+        "email": "angela.oliveira.pisco@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:28:23Z",
+    "lastUpdate": "2021-02-13T16:24:12Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scRepertoire",
+    "description": "An R-based toolkit for single-cell immune receptor analysis.\n\nA toolkit for single-cell immune profiling.\n\nSingle-cell sequencing is an emerging technology in the field of immunology and oncology that allows researchers to couple RNA quantification and other modalities, like immune cell receptor profiling at the level of an individual cell.",
+    "homepage": "https://github.com/ncborcherding/scRepertoire",
+    "biotoolsID": "screpertoire",
+    "biotoolsCURIE": "biotools:screpertoire",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3935",
+            "term": "Dimensionality reduction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0804",
+        "term": "Immunology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.12688/F1000RESEARCH.22139.2",
+        "pmid": "32789006",
+        "pmcid": "PMC7400693",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "scRepertoire: An R-based toolkit for single-cell immune receptor analysis",
+          "abstract": "\u00a9 2020 Borcherding N et al.Single-cell sequencing is an emerging technology in the field of immunology and oncology that allows researchers to couple RNA quantification and other modalities, like immune cell receptor profiling at the level of an individual cell. A number of workflows and software packages have been created to process and analyze single-cell transcriptomic data. These packages allow users to take the vast dimensionality of the data generated in single-cell-based experiments and distill the data into novel insights. Unlike the transcriptomic field, there is a lack of options for software that allow for single-cell immune receptor profiling. Enabling users to easily combine mRNA and immune profiling, scRepertoire was built to process data derived from 10x Genomics Chromium Immune Profiling for both T-cell receptor (TCR) and immunoglobulin (Ig) enrichment workflows and subsequently interacts with a number of popular R packages for single-cell expression, such as Seurat. The scRepertoire R package and processed data are open source and available on GitHub and provides in-depth tutorials on the capability of the package.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 10,
+          "authors": [
+            {
+              "name": "Borcherding N."
+            },
+            {
+              "name": "Bormann N.L."
+            },
+            {
+              "name": "Kraus G."
+            }
+          ],
+          "journal": "F1000Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Nicholas Borcherding",
+        "email": "nicholas-borcherding@uiowa.edu",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-1427-6342",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:36:02Z",
+    "lastUpdate": "2021-02-13T16:20:22Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCReadCounts",
+    "description": "Estimation of cell-level SNVs from scRNA-seq data.\n\nSCReadCounts is a computational tool for a cell-level assessment of the read counts bearing a particular nucleotide at genomic positions of interest from single cell RNA sequencing (scRNA-seq) data.\n\nSCReadCounts is available as a self-contained binary package for 64-bit Linux systems, as Python source, and MacOS (Darwin). The self-contained binary package is appropriate for most Linux and MacOS users. The pythonic version requires pysam, numpy and scipy along with other packages (See the install instructions for more details).",
+    "homepage": "https://github.com/HorvathLab/NGS/tree/master/SCReadCounts",
+    "biotoolsID": "screadcounts",
+    "biotoolsCURIE": "biotools:screadcounts",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3933",
+            "term": "Demultiplexing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0487",
+            "term": "Haplotype mapping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.11.23.394569",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Anelia Horvath",
+        "email": "horvatha@gwu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T11:57:28Z",
+    "lastUpdate": "2021-02-13T16:13:05Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scPrognosis",
+    "description": "A novel single-cell based method for breast cancer prognosis.",
+    "homepage": "https://github.com/XiaomeiLi1/scPrognosis",
+    "biotoolsID": "scprognosis",
+    "biotoolsCURIE": "biotools:scprognosis",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3501",
+            "term": "Enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1371/JOURNAL.PCBI.1008133",
+        "pmid": "32833968",
+        "pmcid": "PMC7470419",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "A novel single-cell based method for breast cancer prognosis",
+          "abstract": "Copyright: \u00a9 2020 Li et al.Breast cancer prognosis is challenging due to the heterogeneity of the disease. Various computational methods using bulk RNA-seq data have been proposed for breast cancer prognosis. However, these methods suffer from limited performances or ambiguous biological relevance, as a result of the neglect of intra-tumor heterogeneity. Recently, single cell RNA-sequencing (scRNA-seq) has emerged for studying tumor heterogeneity at cellular levels. In this paper, we propose a novel method, scPrognosis, to improve breast cancer prognosis with scRNA-seq data. scPrognosis uses the scRNA-seq data of the biological process Epithelial-to-Mesenchymal Transition (EMT). It firstly infers the EMT pseudotime and a dynamic gene co-expression network, then uses an integrative model to select genes important in EMT based on their expression variation and differentiation in different stages of EMT, and their roles in the dynamic gene co-expression network. To validate and apply the selected signatures to breast cancer prognosis, we use them as the features to build a prediction model with bulk RNA-seq data. The experimental results show that scPrognosis outperforms other benchmark breast cancer prognosis methods that use bulk RNA-seq data. Moreover, the dynamic changes in the expression of the selected signature genes in EMT may provide clues to the link between EMT and clinical outcomes of breast cancer. scPrognosis will also be useful when applied to scRNA-seq datasets of different biological processes other than EMT.",
+          "date": "2020-08-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Li X."
+            },
+            {
+              "name": "Liu L."
+            },
+            {
+              "name": "Goodall G.J."
+            },
+            {
+              "name": "Schreiber A."
+            },
+            {
+              "name": "Xu T."
+            },
+            {
+              "name": "Li J."
+            },
+            {
+              "name": "Le T.D."
+            }
+          ],
+          "journal": "PLoS Computational Biology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Thuc D. Le",
+        "email": "Thuc.Le@unisa.edu.au",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9732-4313",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:32:57Z",
+    "lastUpdate": "2021-02-13T16:09:02Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scPretrain",
+    "description": "Multi-task self-supervised learning for cell type classification.\n\nRapidly generated scRNA-seq datasets enable us to understand cellular differences and the function of each individual cell at single-cell resolution.",
+    "homepage": "https://github.com/ruiyi-zhang/scPretrain",
+    "biotoolsID": "scpretrain",
+    "biotoolsCURIE": "biotools:scpretrain",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3937",
+            "term": "Feature extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.11.18.386102",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Ming Zhang",
+        "email": "mzhang@net.pku.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Sheng Wang",
+        "email": "swang@cs.washington.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T11:53:24Z",
+    "lastUpdate": "2021-02-13T15:31:07Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCOUT",
+    "description": "Single-cell outlier analysis in cancer.\n\nSCOUTS - Single Cell Outlier Selector.\n\nSCOUTS \u2014 SCOUTS 2019 documentation.\n\nSCOUTS is a tool that quickly finds OUTLIERS in single-cell datasets, especially those obtained by mass cytometry (CyToF) and single-cell RNA sequencing (scRNA-Seq) platforms.",
+    "homepage": "http://www.ufrgs.br/labsinal/scouts",
+    "biotoolsID": "scout",
+    "biotoolsCURIE": "biotools:scout",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Deposition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3907",
+            "term": "Information extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3934",
+        "term": "Cytometry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/jfaccioni/scouts",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://scouts.readthedocs.io/en/master/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2020.03.25.007518",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Harley I. Kornblum",
+        "email": "HKornblum@mednet.ucla.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Guido Lenz",
+        "email": "lenz@ufrgs.br",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T08:09:17Z",
+    "lastUpdate": "2021-02-13T15:29:09Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCOT",
+    "description": "Gromov-Wasserstein optimal transport to align single-cell multi-omics data.\n\nSingle-Cell alignment using Optimal Transport (SCOT).\n\nSCOT is a python tool for performing unsupervised alignment of single-cell multi-omics datasets. Its methodology is detailed in the pre-print \"Gromov-Wasserstein based optimal transport for aligning single-cell multi-omics data\".",
+    "homepage": "https://github.com/rsinghlab/SCOT",
+    "biotoolsID": "scot-sc",
+    "biotoolsCURIE": "biotools:scot-sc",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0303",
+            "term": "Fold recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0496",
+            "term": "Global alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3940",
+        "term": "Chromosome conformation capture"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.04.28.066787",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Ritambhara Singh",
+        "email": "ritambhara@brown.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:17:11Z",
+    "lastUpdate": "2021-02-13T15:28:01Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Scorepochs",
+    "description": "a computer-aided scoring tool for resting-state M/EEG epochs.\n\nscorEpochs: a computer aided scoring tool for resting-state M/EEG epochs.\n\nScorepochs aims to represent a simple tool for automatic scoring of resting-state M/EEG epochs to provide an accurate yet objective method to aid M/EEG experts during epoch selection procedure.",
+    "homepage": "https://github.com/matteogithub/scorepochs",
+    "biotoolsID": "scorepochs",
+    "biotoolsCURIE": "biotools:scorepochs",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3361",
+        "term": "Laboratory techniques"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "MATLAB"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.05.26.116434",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Matteo Fraschini",
+        "email": "fraschin@unica.it",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:14:13Z",
+    "lastUpdate": "2021-02-13T15:25:18Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCORE",
+    "description": "a consensus tool for detecting differentially expressed genes in bacteria.\n\nSmart Consensus Of RNA Expression pipelines.",
+    "homepage": "https://github.com/SiWolf/SCORE",
+    "biotoolsID": "score-gene",
+    "biotoolsCURIE": "biotools:score-gene",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3501",
+            "term": "Enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3680",
+            "term": "RNA-Seq analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3800",
+            "term": "RNA-Seq quantification"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R",
+      "Python",
+      "Shell"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA681",
+        "pmid": "32717040",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SCORE: Smart Consensus Of RNA Expression-a consensus tool for detecting differentially expressed genes in bacteria",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press. All rights reserved. For permissions, please e-mail: journals.permissions@oup.com.SUMMARY: RNA-sequencing (RNA-Seq) is the current method of choice for studying bacterial transcriptomes. To date, many computational pipelines have been developed to predict differentially expressed genes from RNA-Seq data, but no gold-standard has been widely accepted. We present the Snakemake-based tool Smart Consensus Of RNA Expression (SCORE) which uses a consensus approach founded on a selection of well-established tools for differential gene expression analysis. This allows SCORE to increase the overall prediction accuracy and to merge varying results into a single, human-readable output. SCORE performs all steps for the analysis of bacterial RNA-Seq data, from read preprocessing to the overrepresentation analysis of significantly associated ontologies. Development of consensus approaches like SCORE will help to streamline future RNA-Seq workflows and will fundamentally contribute to the creation of new gold-standards for the analysis of these types of data. AVAILABILITY AND IMPLEMENTATION: https://github.com/SiWolf/SCORE. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+          "date": "2021-04-20T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Wolf S.A."
+            },
+            {
+              "name": "Epping L."
+            },
+            {
+              "name": "Andreotti S."
+            },
+            {
+              "name": "Reinert K."
+            },
+            {
+              "name": "Semmler T."
+            }
+          ],
+          "journal": "Bioinformatics (Oxford, England)"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Torsten Semmler",
+        "email": "semmlert@rki.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:56:22Z",
+    "lastUpdate": "2021-02-13T15:21:53Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Scopy",
+    "description": "an integrated negative design python library for desirable HTS/VS database design.\n\nScopy (Screnning COmpounds in PYthon), an integrated negative design python library designed for screening out undesirable compounds in the early drug discovery. Scopy includes six modules, covering data preparation, screening filters, the calculation of scaffolds and descriptors, and the visualization analysis.",
+    "homepage": "https://github.com/kotori-y/Scopy",
+    "biotoolsID": "scopy",
+    "biotoolsCURIE": "biotools:scopy",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3938",
+            "term": "Virtual screening"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3216",
+            "term": "Scaffolding"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3343",
+        "term": "Compound libraries and screening"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0209",
+        "term": "Medicinal chemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "Java"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://scopy.iamkotori.com/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIB/BBAA194",
+        "pmid": "32892221",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Scopy: an integrated negative design python library for desirable HTS/VS database design",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press. All rights reserved. For Permissions, please email: journals.permissions@oup.com.BACKGROUND: High-throughput screening (HTS) and virtual screening (VS) have been widely used to identify potential hits from large chemical libraries. However, the frequent occurrence of 'noisy compounds' in the screened libraries, such as compounds with poor drug-likeness, poor selectivity or potential toxicity, has greatly weakened the enrichment capability of HTS and VS campaigns. Therefore, the development of comprehensive and credible tools to detect noisy compounds from chemical libraries is urgently needed in early stages of drug discovery. RESULTS: In this study, we developed a freely available integrated python library for negative design, called Scopy, which supports the functions of data preparation, calculation of descriptors, scaffolds and screening filters, and data visualization. The current version of Scopy can calculate 39 basic molecular properties, 3 comprehensive molecular evaluation scores, 2 types of molecular scaffolds, 6 types of substructure descriptors and 2 types of fingerprints. A number of important screening rules are also provided by Scopy, including 15 drug-likeness rules (13 drug-likeness rules and 2 building block rules), 8 frequent hitter rules (four assay interference substructure filters and four promiscuous compound substructure filters), and 11 toxicophore filters (five human-related toxicity substructure filters, three environment-related toxicity substructure filters and three comprehensive toxicity substructure filters). Moreover, this library supports four different visualization functions to help users to gain a better understanding of the screened data, including basic feature radar chart, feature-feature-related scatter diagram, functional group marker gram and cloud gram. CONCLUSION: Scopy provides a comprehensive Python package to filter out compounds with undesirable properties or substructures, which will benefit the design of high-quality chemical libraries for drug design and discovery. It is freely available at https://github.com/kotori-y/Scopy.",
+          "date": "2021-05-20T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Yang Z.-Y."
+            },
+            {
+              "name": "Yang Z.-J."
+            },
+            {
+              "name": "Lu A.-P."
+            },
+            {
+              "name": "Hou T.-J."
+            },
+            {
+              "name": "Cao D.-S."
+            }
+          ],
+          "journal": "Briefings in bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Ting-Jun Hou",
+        "email": "tingjunhou@zju.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Dong-Sheng Cao",
+        "email": "oriental-cds@163.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:44:02Z",
+    "lastUpdate": "2021-02-13T15:17:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCOPE",
+    "description": "a cheminformatics toolbox for investigating lipidomic changes in complex systems.\n\n.\n\nTo run any of the r scripts provided, clone the repository and open the SCOPE_Lipid_Analysis.Rproj file in Rstudio. Run the scripts within the project, so that they can find the relevant paths on your machine. Example data files for dual Case vs. Control comparison are included for building biological-structure relationships.",
+    "homepage": "https://github.com/BakerLabNCSU/SCOPE",
+    "biotoolsID": "scope-cheminformatics",
+    "biotoolsCURIE": "biotools:scope-cheminformatics",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1812",
+            "term": "Parsing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0153",
+        "term": "Lipids"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2258",
+        "term": "Cheminformatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2840",
+        "term": "Toxicology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1039/D0AN01638A",
+        "pmid": "33094747",
+        "pmcid": "PMC7695036",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Structural-based connectivity and omic phenotype evaluations (SCOPE): A cheminformatics toolbox for investigating lipidomic changes in complex systems",
+          "abstract": "\u00a9 2020 The Royal Society of Chemistry.Since its inception, the main goal of the lipidomics field has been to characterize lipid species and their respective biological roles. However, difficulties in both full speciation and biological interpretation have rendered these objectives extremely challenging and as a result, limited our understanding of lipid mechanisms and dysregulation. While mass spectrometry-based advancements have significantly increased the ability to identify lipid species, less progress has been made surrounding biological interpretations. We have therefore developed a Structural-based Connectivity and Omic Phenotype Evaluations (SCOPE) cheminformatics toolbox to aid in these evaluations. SCOPE enables the assessment and visualization of two main lipidomic associations: structure/biological connections and metadata linkages either separately or in tandem. To assess structure and biological relationships, SCOPE utilizes key lipid structural moieties such as head group and fatty acyl composition and links them to their respective biological relationships through hierarchical clustering and grouped heatmaps. Metadata arising from phenotypic and environmental factors such as age and diet is then correlated with the lipid structures and/or biological relationships, utilizing Toxicological Prioritization Index (ToxPi) software. Here, SCOPE is demonstrated for various applications from environmental studies to clinical assessments to showcase new biological connections not previously observed with other techniques.",
+          "date": "2020-11-21T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Odenkirk M.T."
+            },
+            {
+              "name": "Zin P.P.K."
+            },
+            {
+              "name": "Ash J.R."
+            },
+            {
+              "name": "Reif D.M."
+            },
+            {
+              "name": "Fourches D."
+            },
+            {
+              "name": "Baker E.S."
+            }
+          ],
+          "journal": "Analyst"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "ebaker@ncsu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "dmreif@ncsu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T11:24:15Z",
+    "lastUpdate": "2021-02-13T15:16:11Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "high"
+  },
+  {
+    "name": "scool",
+    "description": "a new data storage format for single-cell Hi-C data.\n\nSingle-cell Hi-C research currently lacks an efficient, easy to use and shareable data storage format. Recent studies have used a variety of sub-optimal solutions: publishing raw data only, text based interaction matrices, or reusing established Hi-C storage formats for single interaction matrices. These approaches are storage and pre-processing intensive, require long labour time and are often error-prone. RESULTS:The single-cell cooler file format (scool) provides an efficient, user-friendly and storage-saving approach for single-cell Hi-C data. It is a flavour of the established cooler format and guarantees stable API support. AVAILABILITY:The single-cell cooler format is part of the cooler file format as of API version 0.8.9. It is available via pip, conda and github.\n\n\n\n||| CORRECT NAME OF TOOL COULD ALSO BE 'cooler'",
+    "homepage": "https://github.com/open2c/cooler",
+    "biotoolsID": "scool",
+    "biotoolsCURIE": "biotools:scool",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0335",
+            "term": "Formatting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA924",
+        "pmid": "33135074",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Scool: A new data storage format for single-cell Hi-C data",
+          "abstract": "\u00a9 2020 The Author(s) 2020. Published by Oxford University Press.Motivation: Single-cell Hi-C research currently lacks an efficient, easy to use and shareable data storage format. Recent studies have used a variety of sub-optimal solutions: publishing raw data only, text-based interaction matrices, or reusing established Hi-C storage formats for single interaction matrices. These approaches are storage and pre-processing intensive, require long labour time and are often error-prone. Results: The single-cell cooler file format (scool) provides an efficient, user-friendly and storage-saving approach for single-cell Hi-C data. It is a flavour of the established cooler format and guarantees stable API support.",
+          "date": "2021-07-15T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Wolff J."
+            },
+            {
+              "name": "Abdennur N."
+            },
+            {
+              "name": "Backofen R."
+            },
+            {
+              "name": "Gruning B."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Joachim Wolff",
+        "email": "wolffj@informatik.uni-freiburg.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T12:04:05Z",
+    "lastUpdate": "2021-02-13T14:41:01Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCNET",
+    "description": "A Novel UGI Cancer Screening Framework Based on Semantic-Level Multimodal Data Fusion.",
+    "homepage": "https://github.com/netflymachine/SCNET",
+    "biotoolsID": "scnet",
+    "biotoolsCURIE": "biotools:scnet",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3063",
+        "term": "Medical informatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1109/JBHI.2020.2983126",
+        "pmid": "32224471",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SCNET: A Novel UGI Cancer Screening Framework Based on Semantic-Level Multimodal Data Fusion",
+          "abstract": "\u00a9 2013 IEEE.Upper gastrointestinal (UGI) cancer has been identified as one of the ten most common causes of cancer deaths globally. UGI cancer screening is critical to improving the survival rate of UGI cancer patients. While many approaches to UGI cancer screening rely on single-modality data such as gastroscope imaging, limited studies have been dedicated to UGI cancer screening exploiting multisource and multimodal medical data, which could potentially lead to improved screening results. In this paper, we propose semantic-level cancer-screening network (SCNET), a framework for UGI cancer screening based on semantic-level multimodal upper gastrointestinal data fusion. Specifically, the proposed SCNET consists of a gastrointestinal image recognition flow and a textual medical record processing flow. High-level features of upper gastrointestinal data are extracted by identifying effective feature channels according to the correlation between the textual features and the spatial structure of the image features. The final screening results are obtained after the data fusion step. The experimental results show that the improvement of our approach over the state-of-the-art ones reached 4.01% in average. The source code of SCNET is available at https://github.com/netflymachine/SCNET.",
+          "date": "2021-01-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Ding S."
+            },
+            {
+              "name": "Huang H."
+            },
+            {
+              "name": "Li Z."
+            },
+            {
+              "name": "Liu X."
+            },
+            {
+              "name": "Yang S."
+            }
+          ],
+          "journal": "IEEE Journal of Biomedical and Health Informatics"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T08:42:54Z",
+    "lastUpdate": "2021-02-13T14:39:22Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scMontage",
+    "description": "Fast and Robust Gene Expression Similarity Search for Massive Single-cell Data.\n\nscMontage is a system for searching gene expression databases for similar cells to the query gene expression profile. Please enter your profile in the blank space or try sample queries.",
+    "homepage": "https://scmontage.stemcellinformatics.org",
+    "biotoolsID": "scmontage",
+    "biotoolsCURIE": "biotools:scmontage",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2421",
+            "term": "Database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.08.30.271395",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Wataru Fujibuchi",
+        "email": "fujibuchi-g@cira.kyoto-u.ac.jp",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:55:59Z",
+    "lastUpdate": "2021-02-13T14:37:34Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scMomentum",
+    "description": "Inference of Cell-Type-Specific Regulatory Networks and Energy Landscapes.\n\nA method to infer Gene Regulatory Networks (GRNs) and reconstruct developmental energy landscapes directly from single-cell RNA-seq data.",
+    "homepage": "https://github.com/larisa-msoto/scMomentum.git",
+    "biotoolsID": "scmomentum",
+    "biotoolsCURIE": "biotools:scmomentum",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2437",
+            "term": "Gene regulatory network prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0279",
+            "term": "Nucleic acid folding analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Deposition"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.12.30.424887",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jesper Tegner",
+        "email": "jesper.tegner@kaust.edu.sa",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T12:18:36Z",
+    "lastUpdate": "2021-02-13T14:36:31Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scMET",
+    "description": "Bayesian modelling of DNA methylation heterogeneity at single-cell resolution.\n\nHere we introduce scMET, a Bayesian framework for the analysis of single cell DNA methylation data. This modelling approach combines a hierarchical beta-binomial specification with a generalised linear model framework with the aim of capturing biological overdispersion and overcome data sparsity by sharing information across cells and genomic features.",
+    "homepage": "https://github.com/andreaskapou/scMET",
+    "biotoolsID": "scmet",
+    "biotoolsCURIE": "biotools:scmet",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3204",
+            "term": "Methylation analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3674",
+        "term": "Methylated DNA immunoprecipitation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R",
+      "C++"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/andreaskapou/scMET-analysis",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.07.10.196816",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Guido Sanguinetti",
+        "email": "catalina.vallejos@igmm.ed.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Catalina A. Vallejos",
+        "email": "gsanguin@sissa.it",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:49:39Z",
+    "lastUpdate": "2021-02-13T14:33:54Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scMappR",
+    "description": "using scRNA-seq to infer cell-type specificities of differentially expressed genes.\n\nDescription of scMappR R package adapted from pre-print.\n\nsingle-cell mapper (scMappR) data repository.",
+    "homepage": "https://cran.r-project.org/web/packages/scMappR/index.html",
+    "biotoolsID": "scmappr",
+    "biotoolsCURIE": "biotools:scmappr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3629",
+            "term": "Deisotoping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3517",
+        "term": "GWAS study"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/wilsonlabgroup/scMappR_Data",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.08.24.265298",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Dustin J. Sokolowski",
+        "email": "dustin.sokolowski@sickkids.ca",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Michael D. Wilson",
+        "email": "michael.wilson@sickkids.ca",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:20:09Z",
+    "lastUpdate": "2021-02-13T14:31:58Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCLpred-EMS",
+    "description": "subcellular localization prediction of endomembrane system and secretory pathway proteins by Deep N-to-1 Convolutional Neural Networks.\n\nSCLpred-EMS: Prediction of protein subcellular localization.",
+    "homepage": "http://distilldeep.ucd.ie/SCLpred2/",
+    "biotoolsID": "sclpred-ems",
+    "biotoolsCURIE": "biotools:sclpred-ems",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2489",
+            "term": "Subcellular localisation prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0418",
+            "term": "Protein signal peptide detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3928",
+            "term": "Pathway analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0140",
+        "term": "Protein targeting and localisation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://distilldeep.ucd.ie/SCLpred2/data/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA156",
+        "pmid": "32142105",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SCLpred-EMS: Subcellular localization prediction of endomembrane system and secretory pathway proteins by Deep N-to-1 Convolutional Neural Networks",
+          "abstract": "\u00a9 2020 The Author(s) 2020. Published by Oxford University Press. All rights reserved. For permissions, please e-mail: journals.permissions@oup.com.Motivation: The subcellular location of a protein can provide useful information for protein function prediction and drug design. Experimentally determining the subcellular location of a protein is an expensive and time-consuming task. Therefore, various computer-based tools have been developed, mostly using machine learning algorithms, to predict the subcellular location of proteins. Results: Here, we present a neural network-based algorithm for protein subcellular location prediction. We introduce SCLpred-EMS a subcellular localization predictor powered by an ensemble of Deep N-to-1 Convolutional Neural Networks. SCLpred-EMS predicts the subcellular location of a protein into two classes, the endomembrane system and secretory pathway versus all others, with a Matthews correlation coefficient of 0.75-0.86 outperforming the other state-of-the-art web servers we tested. Contact: catherine.mooney@ucd.ie",
+          "date": "2020-06-01T00:00:00Z",
+          "citationCount": 7,
+          "authors": [
+            {
+              "name": "Kaleel M."
+            },
+            {
+              "name": "Zheng Y."
+            },
+            {
+              "name": "Chen J."
+            },
+            {
+              "name": "Feng X."
+            },
+            {
+              "name": "Simpson J.C."
+            },
+            {
+              "name": "Pollastri G."
+            },
+            {
+              "name": "Mooney C."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Catherine Mooney",
+        "email": "catherine.mooney@ucd.ie",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T08:01:34Z",
+    "lastUpdate": "2021-02-13T14:30:25Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scLM",
+    "description": "automatic detection of consensus gene clusters across multiple single-cell datasets.\n\nA R-based tool to do the automatic identification of co-expressed genes across mulitple single cell RNA-seq datasets simultaneously.\n\nscLM works with multiple single cell RNA-seq dataset as inputs. It also works with one single cell dataset. Bascially, the format looks like the following. Example data files can be found in the Data folder.",
+    "homepage": "https://github.com/QSong-WF/scLM",
+    "biotoolsID": "sclm",
+    "biotoolsCURIE": "biotools:sclm",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3766",
+            "term": "Weighted correlation network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R",
+      "C"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.04.22.055822",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Wei Zhang",
+        "email": "wezhang@wakehealth.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T08:28:41Z",
+    "lastUpdate": "2021-02-13T14:28:08Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scLink",
+    "description": "Inferring Sparse Gene Co-expression Networks from Single-cell Expression Data.\n\nscLink: Inferring gene networks from single-cell gene expression data.",
+    "homepage": "https://github.com/Vivianstats/scLink",
+    "biotoolsID": "sclink",
+    "biotoolsCURIE": "biotools:sclink",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2437",
+            "term": "Gene regulatory network prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1781",
+            "term": "Gene regulatory network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3463",
+            "term": "Expression correlation analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.09.19.304956",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Wei Vivian Li",
+        "email": "vivian.li@rutgers.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:48:09Z",
+    "lastUpdate": "2021-02-13T14:22:52Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCLCCellMiner",
+    "description": "Integrated Genomics and Therapeutics Predictors of Small Cell Lung Cancer Cell Lines based on their genomic signatures.\n\nCellMiner Cross Database (CellMinerCDB) is the first web application to allow translational researchers to conduct analyses across all major cancer cell line pharmacogenomic data sources from NCI-DTP NCI-60, Sanger GDSC, and Broad CCLE/CTRP.",
+    "homepage": "https://discover.nci.nih.gov/SclcCellMinerCDB",
+    "biotoolsID": "sclccellminer",
+    "biotoolsCURIE": "biotools:sclccellminer",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3233",
+            "term": "Copy number estimation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3463",
+            "term": "Expression correlation analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0208",
+        "term": "Pharmacogenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0108",
+        "term": "Protein expression"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.03.09.980623",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Yves Pommier",
+        "email": "pommier@nih.gov",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:59:31Z",
+    "lastUpdate": "2021-02-13T14:21:59Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Scirpy",
+    "description": "A Scanpy extension for analyzing single-cell T-cell receptor sequencing data.\n\nScirpy: A Scanpy extension for analyzing single-cell immune-cell receptor sequencing data.\n\nScirpy is a scalable python-toolkit to analyse T cell receptor (TCR) or B cell receptor (BCR) repertoires from single-cell RNA sequencing (scRNA-seq) data. It seamlessly integrates with the popular scanpy library and provides various modules for data import, analysis and visualization.\n\nTutorials \u2014 scirpy documentation.",
+    "homepage": "https://github.com/icbi-lab/scirpy",
+    "biotoolsID": "scirpy",
+    "biotoolsCURIE": "biotools:scirpy",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2830",
+        "term": "Immunoproteins and antigens"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3324",
+        "term": "Infectious disease"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "BSD-3-Clause",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://icbi-lab.github.io/scirpy/tutorials.html",
+        "type": [
+          "Training material"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2020.04.10.035865",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Francesca Finotello",
+        "email": "francesca.finotello@i-med.ac.at",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T08:30:57Z",
+    "lastUpdate": "2021-02-13T14:20:21Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scIntegral",
+    "description": "A scalable and accurate cell-type identification method for scRNA-seq data with application to integration of multiple donors.\n\nscintegral can be installed using pip.",
+    "homepage": "https://github.com/hanbin973/scIntegral",
+    "biotoolsID": "scintegral",
+    "biotoolsCURIE": "biotools:scintegral",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0108",
+        "term": "Protein expression"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.09.17.301911",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Buhm Han",
+        "email": "buhm.han@snu.ac.kr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:42:49Z",
+    "lastUpdate": "2021-02-13T14:18:15Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCIM",
+    "description": "Universal Single-Cell Matching with Unpaired Feature Sets.\n\nCode for Universal Single-Cell Matching with Unpaired Feature Sets.\n\nIntegrates datasets from multiple single cell 'omics technologies in two steps.\n\nCyTOF data: The sample was profiled with CyTOF using a 41-markers panel designed for an in-depth characterization of the immune compartment of a sample. Data preprocessing was performed following the workflow described in (Chevrier et al., 2017, 2018). Cell-type assignment was performed using a Random Forest classifier trained on multiple manually gated samples. In the SCIM manuscript, we utilize a subset comprising B-Cells and T-Cells only, for a total of 135,334 cells.",
+    "homepage": "https://github.com/ratschlab/scim",
+    "biotoolsID": "scim",
+    "biotoolsCURIE": "biotools:scim",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3934",
+        "term": "Cytometry"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": "LGPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.06.11.146845",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Gunnar R\u00e4tsch",
+        "email": "Gunnar.Ratsch@ratschlab.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Kjong-Van Lehmann",
+        "email": "Kjong.Lehmann@inf.ethz.ch",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:35:59Z",
+    "lastUpdate": "2021-02-13T14:17:20Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SciKit-Surgery",
+    "description": "Compact libraries for surgical navigation.\n\nThis paper introduces the SciKit-Surgery libraries, designed to enable rapid development of clinical applications for image-guided interventions. SciKit-Surgery implements a family of compact, orthogonal, libraries accompanied by robust testing, documentation, and quality control. SciKit-Surgery libraries can be rapidly assembled into testable clinical applications and subsequently translated to production software without the need for software reimplementation. The aim is to support translation from single surgeon trials to multicentre trials in under 2 years. METHODS:At the time of publication, there were 13 SciKit-Surgery libraries provide functionality for visualisation and augmented reality in surgery, together with hardware interfaces for video, tracking, and ultrasound sources. The libraries are stand-alone, open source, and provide Python interfaces",
+    "homepage": "https://scikit-surgerytutorial01.readthedocs.io/en/latest/",
+    "biotoolsID": "scikit-surgery",
+    "biotoolsCURIE": "biotools:scikit-surgery",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3421",
+        "term": "Surgery"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0108",
+        "term": "Protein expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3954",
+        "term": "Echography"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3379",
+        "term": "Preclinical and clinical studies"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/UCL/SciKit-SurgeryTutorial01",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1007/S11548-020-02180-5",
+        "pmid": "32436132",
+        "pmcid": "PMC7316849",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SciKit-Surgery: compact libraries for surgical navigation",
+          "abstract": "\u00a9 2020, The Author(s).Purpose: This paper introduces the SciKit-Surgery libraries, designed to enable rapid development of clinical applications for image-guided interventions. SciKit-Surgery implements a family of compact, orthogonal, libraries accompanied by robust testing, documentation, and quality control. SciKit-Surgery libraries can be rapidly assembled into testable clinical applications and subsequently translated to production software without the need for software reimplementation. The aim is to support translation from single surgeon trials to multicentre trials in under 2 years. Methods: At the time of publication, there were 13 SciKit-Surgery libraries provide functionality for visualisation and augmented reality in surgery, together with hardware interfaces for video, tracking, and ultrasound sources. The libraries are stand-alone, open source, and provide Python interfaces. This design approach enables fast development of robust applications and subsequent translation. The paper compares the libraries with existing platforms and uses two example applications to show how SciKit-Surgery libraries can be used in practice. Results: Using the number of lines of code and the occurrence of cross-dependencies as proxy measurements of code complexity, two example applications using SciKit-Surgery libraries are analysed. The SciKit-Surgery libraries demonstrate ability to support rapid development of testable clinical applications. By maintaining stricter orthogonality between libraries, the number, and complexity of dependencies can be reduced. The SciKit-Surgery libraries also demonstrate the potential to support wider dissemination of novel research. Conclusion: The SciKit-Surgery libraries utilise the modularity of the Python language and the standard data types of the NumPy package to provide an easy-to-use, well-tested, and extensible set of tools for the development of applications for image-guided interventions. The example application built on SciKit-Surgery has a simpler dependency structure than the same application built using a monolithic platform, making ongoing clinical translation more feasible.",
+          "date": "2020-07-01T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Thompson S."
+            },
+            {
+              "name": "Dowrick T."
+            },
+            {
+              "name": "Ahmad M."
+            },
+            {
+              "name": "Xiao G."
+            },
+            {
+              "name": "Koo B."
+            },
+            {
+              "name": "Bonmati E."
+            },
+            {
+              "name": "Kahl K."
+            },
+            {
+              "name": "Clarkson M.J."
+            }
+          ],
+          "journal": "International Journal of Computer Assisted Radiology and Surgery"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Stephen Thompson",
+        "email": "s.thompson@ucl.ac.uk",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-7286-1326",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:04:12Z",
+    "lastUpdate": "2021-02-13T14:16:14Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "scIGANs",
+    "description": "single-cell RNA-seq imputation using generative adversarial networks.\n\nGenerative adversarial networks for single-cell RNA-seq imputation.\n\nThe data and codes for reproducing all Figures and Tables in the manuscript of scIGANs.\n\nscIGANs is a computational tool for single-cell RNA-seq imputation and denoise using Generative Adversarial Networks (GANs). Build on PyTorch, scIGNAs enables GPU acceleration inaddition to CPU computing as long as the GPUs are available.",
+    "homepage": "https://github.com/xuyungang/scIGANs",
+    "biotoolsID": "scigans",
+    "biotoolsCURIE": "biotools:scigans",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3557",
+            "term": "Imputation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0313",
+            "term": "Expression profile clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3800",
+            "term": "RNA-Seq quantification"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "Shell",
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/xuyungang/scIGANs_Reproducibility",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/NAR/GKAA506",
+        "pmid": "32588900",
+        "pmcid": "PMC7470961",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "scIGANs: single-cell RNA-seq imputation using generative adversarial networks",
+          "abstract": "\u00a9 2020 The Author(s) 2020. Published by Oxford University Press on behalf of Nucleic Acids Research.Single-cell RNA-sequencing (scRNA-seq) enables the characterization of transcriptomic profiles at the single-cell resolution with increasingly high throughput. However, it suffers from many sources of technical noises, including insufficient mRNA molecules that lead to excess false zero values, termed dropouts. Computational approaches have been proposed to recover the biologically meaningful expression by borrowing information from similar cells in the observed dataset. However, these methods suffer from oversmoothing and removal of natural cell-to-cell stochasticity in gene expression. Here, we propose the generative adversarial networks (GANs) for scRNA-seq imputation (scIGANs), which uses generated cells rather than observed cells to avoid these limitations and balances the performance between major and rare cell populations. Evaluations based on a variety of simulated and real scRNA-seq datasets show that scIGANs is effective for dropout imputation and enhances various downstream analysis. ScIGANs is robust to small datasets that have very few genes with low expression and/or cell-to-cell variance. ScIGANs works equally well on datasets from different scRNA-seq protocols and is scalable to datasets with over 100 000 cells. We demonstrated in many ways with compelling evidence that scIGANs is not only an application of GANs in omics data but also represents a competing imputation method for the scRNA-seq data.",
+          "date": "2020-09-04T00:00:00Z",
+          "citationCount": 9,
+          "authors": [
+            {
+              "name": "Xu Y."
+            },
+            {
+              "name": "Zhang Z."
+            },
+            {
+              "name": "You L."
+            },
+            {
+              "name": "Liu J."
+            },
+            {
+              "name": "Fan Z."
+            },
+            {
+              "name": "Zhou X."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Yungang Xu",
+        "email": "yungang.xu@uth.tmc.edu",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9834-3006",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Jiajia Liu",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Xiaobo Zhou",
+        "email": "xiaobo.zhou@uth.tmc.edu",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-7191-6495",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:34:07Z",
+    "lastUpdate": "2021-02-13T14:12:34Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "sciCNV",
+    "description": "High-throughput paired profiling of transcriptomes and DNA copy number variations at single cell resolution.\n\nThis file provides an overview of the Tiedemann Lab scRNA-seq normalization and inferred CNV pipeline that includes:.\n\nChromosome copy number variations (CNVs) are a near-universal feature of cancer however their specific effects on cellular function are poorly understood.",
+    "homepage": "https://www.github.com/TiedemannLab/sciCNV",
+    "biotoolsID": "scicnv",
+    "biotoolsCURIE": "biotools:scicnv",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0315",
+            "term": "Expression profile comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3933",
+            "term": "Demultiplexing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3233",
+            "term": "Copy number estimation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.02.10.942607",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Rodger E. Tiedemann",
+        "email": "rodger.tiedemann@uhn.ca",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:45:22Z",
+    "lastUpdate": "2021-02-13T14:08:28Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCiBuT",
+    "description": "An open-source toolbox for measuring dynamic video framerates and synchronizing video stimuli with neural and behavioral responses.\n\nThe Schultz Cigarette Burn Toolbox is a series of Python, MATLAB, and Arduino scripts designed to measure veridical video framerates and onset times. It uses visual markers (\"Cigarette Burns\") on the corners of the screen which can be synchronized with EEG and/or response data using an analog input box or an Arduino microcontroller (or similar).",
+    "homepage": "http://www.band-lab.com/scibut",
+    "biotoolsID": "scibut",
+    "biotoolsCURIE": "biotools:scibut",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1016/J.JNEUMETH.2020.108830",
+        "pmid": "32603812",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "An open-source toolbox for measuring dynamic video framerates and synchronizing video stimuli with neural and behavioral responses",
+          "abstract": "\u00a9 2020 The Author(s)Background: Researchers rely on the specified capabilities of their hardware and software even though, in reality, these capabilities are often not achieved. Considering that the number of experiments examining neural oscillations has increased steadily, easy-to-implement tools for testing the capabilities of hardware and software are necessary. New method: We present an open-source MATLAB toolbox, the Schultz Cigarette Burn Toolbox (SCiBuT) that allows users to benchmark the capabilities of their visual display devices and align neural and behavioral responses with veridical timing of visual stimuli. Specifically, the toolbox marks the corners of the display with black or white squares to indicate the timing of the onset of static images and the timing of frame changes within videos. Using basic hardware (i.e., a photodiode, an Arduino microcontroller, and an analogue input box), the light changes in the corner of the screen can be captured and synchronized with EEG recordings and/or behavioral responses. Results: We demonstrate that the SCiBuT is sensitive to framerate inconsistencies and provide examples of hardware setups that are suboptimal for measuring fine timing. Finally, we show that inconsistencies in framerate during video presentation can affect EEG oscillations. Conclusions: The SCiBuT provides tools to benchmark framerates and frame changes and to synchronize frame changes with neural and behavioral signals. This is the first open-source toolbox that can perform these functions. The SCiBuT can be freely downloaded (www.band-lab.com/scibut) and be used during experimental trials to improve the accuracy and precision of timestamps to ensure videos are presented at the intended framerate.",
+          "date": "2020-09-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Schultz B.G."
+            },
+            {
+              "name": "Biau E."
+            },
+            {
+              "name": "Kotz S.A."
+            }
+          ],
+          "journal": "Journal of Neuroscience Methods"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:04:35Z",
+    "lastUpdate": "2021-02-13T14:04:32Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCHNEL",
+    "description": "Scalable clustering of high dimensional single-cell data.\n\nScalable Clustering of Hierarchical Stochastic Neighbour Embedding hierarchies using Louvain community detection.\n\nClustering of high dimensional data using manifold learning and subsampling. Clustering is performed on a small representative subset of the data and translated back to the full dataset.\n\nSee the notebooks in the Python Parser folder for explanation on the HSNE datastructure, how to parse the HSNE hierarchy into a python object and a clustering example.",
+    "homepage": "https://github.com/paulderaadt/HSNE-clustering",
+    "biotoolsID": "schnel",
+    "biotoolsCURIE": "biotools:schnel",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3935",
+            "term": "Dimensionality reduction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1812",
+            "term": "Parsing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3934",
+        "term": "Cytometry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "C++"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.03.30.015925",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Ahmed Mahfouz",
+        "email": "a.mahfouz@lumc.nl",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T08:37:08Z",
+    "lastUpdate": "2021-02-13T13:58:27Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SCHNAPPs",
+    "description": "Single Cell Shiny Application for Analysing Single Cell Transcriptomics Data.",
+    "homepage": "https://c3bi-pasteur-fr.github.io/UTechSCB-SCHNAPPs",
+    "biotoolsID": "schnapps",
+    "biotoolsCURIE": "biotools:schnapps",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3934",
+        "term": "Cytometry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "LGPL-2.1",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/baj12/SCHNAPPsContributions",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/baj12/SCHNAPPsContributions#prepare-data-for-schnapps",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://c3bi-pasteur-fr.github.io/UTechSCB-SCHNAPPs/articles/pkdown/SCHNAPPs_usage.html#co-expression",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2020.06.07.127274",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Bernd Jagla",
+        "email": "bernd.jagla@pasteur.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:27:55Z",
+    "lastUpdate": "2021-02-13T13:57:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "CMF-Impute",
+    "description": "an accurate imputation tool for single-cell RNA-seq data.",
+    "homepage": "https://github.com/xujunlin123/CMFImpute.git",
+    "biotoolsID": "cmf-impute",
+    "biotoolsCURIE": "biotools:cmf-impute",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3557",
+            "term": "Imputation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "R",
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA109",
+        "pmid": "32073612",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "CMF-Impute: An accurate imputation tool for single-cell RNA-seq data",
+          "abstract": "\u00a9 2020 The Author(s). Published by Oxford University Press. All rights reserved.Motivation: Single-cell RNA-sequencing (scRNA-seq) technology provides a powerful tool for investigating cell heterogeneity and cell subpopulations by allowing the quantification of gene expression at single-cell level. However, scRNA-seq data analysis remains challenging because of various technical noises such as dropout events (i.e. excessive zero counts in the expression matrix). Results: By taking consideration of the association among cells and genes, we propose a novel collaborative matrix factorization-based method called CMF-Impute to impute the dropout entries of a given scRNA-seq expression matrix. We test CMF-Impute and compare it with the other five state-of-the-art methods on six popular real scRNA-seq datasets of various sizes and three simulated datasets. For simulated datasets, CMF-Impute outperforms other methods in imputing the closest dropouts to the original expression values as evaluated by both the sum of squared error and Pearson correlation coefficient. For real datasets, CMF-Impute achieves the most accurate cell classification results in spite of the choice of different clustering methods like SC3 or T-SNE followed by K-means as evaluated by both adjusted rand index and normalized mutual information. Finally, we demonstrate that CMF-Impute is powerful in reconstructing cell-to-cell and gene-to-gene correlation, and in inferring cell lineage trajectories.",
+          "date": "2020-05-01T00:00:00Z",
+          "citationCount": 10,
+          "authors": [
+            {
+              "name": "Xu J."
+            },
+            {
+              "name": "Cai L."
+            },
+            {
+              "name": "Liao B."
+            },
+            {
+              "name": "Zhu W."
+            },
+            {
+              "name": "Yang J."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Lijun Cai",
+        "email": "ljcai@hnu.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Bo Liao",
+        "email": "dragonbw@163.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "JiaLiang Yang",
+        "email": "yangjl@geneis.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T07:29:59Z",
+    "lastUpdate": "2021-02-12T16:30:29Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "CMcrpred",
+    "description": "Risk prediction in cutaneous melanoma patients from their clinico-pathological features.\n\nCMcrpred:Risk prediction in cutaneous melanoma patients using clinical featurs",
+    "homepage": "https://webs.iiitd.edu.in/raghava/cmcrpred/",
+    "biotoolsID": "cmcrpred",
+    "biotoolsCURIE": "biotools:cmcrpred",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2454",
+            "term": "Gene prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3928",
+            "term": "Pathway analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3360",
+        "term": "Biomarkers"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1016/J.HELIYON.2020.E04811",
+        "pmid": "32913910",
+        "pmcid": "PMC7472860",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Risk prediction in cutaneous melanoma patients from their clinico-pathological features: superiority of clinical data over gene expression data",
+          "abstract": "\u00a9 2020Bioinformatics; Cancer research; Genetics; Oncology; Cancer; Prognosis; Melanoma; Survival analysis; Skin; Risk prediction. \u00a9 2020Risk assessment in cutaneous melanoma (CM) patients is one of the major challenges in the effective treatment of CM patients. Traditionally, clinico-pathological features such as Breslow thickness, American Joint Committee on Cancer (AJCC) tumor staging, etc. are utilized for this purpose. However, due to advancements in technology, most of the upcoming risk prediction methods are gene-expression profile (GEP) based. In this study, we have tried to develop new GEP and clinico-pathological features-based biomarkers and assessed their prognostic strength in contrast to existing prognostic methods. We developed risk prediction models using the expression of the genes associated with different cancer-related pathways and got a maximum hazard ratio (HR) of 2.52 with p-value ~10\u22128 for the apoptotic pathway. Another model, based on combination of apoptotic and notch pathway genes boosted the HR to 2.57. Next, we developed models based on individual clinical features and got a maximum HR of 2.45 with p-value ~10\u22126 for Breslow thickness. We also developed models using the best features of clinical as well as gene-expression data and obtained a maximum HR of 3.19 with p-value ~10\u22129. Finally, we developed a new ensemble method using clinical variables only and got a maximum HR of 6.40 with p-value ~10\u221215. Based on this method, a web-based service and an android application named \u2018CMcrpred\u2019 is available at (https://webs.iiitd.edu.in/raghava/cmcrpred/) and Google Play Store respectively to facilitate scientific community. This study reveals that our new ensemble method based on only clinico-pathological features overperforms methods based on GEP based profiles as well as currently used AJCC staging. It also highlights the need to explore the full potential of clinical variables for prognostication of cancer patients.",
+          "date": "2020-08-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Arora C."
+            },
+            {
+              "name": "Kaur D."
+            },
+            {
+              "name": "Lathwal A."
+            },
+            {
+              "name": "Raghava G.P.S."
+            }
+          ],
+          "journal": "Heliyon"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Gajendra P.S. Raghava",
+        "email": "raghava@iiitd.ac.in",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:57:36Z",
+    "lastUpdate": "2021-02-12T16:26:36Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "clustRviz",
+    "description": "Dynamic Visualization and Fast Computation for Convex Clustering via Algorithmic Regularization.\n\nclustRviz aims to enable fast computation and easy visualization of Convex Clustering solution paths.\n\nNote that RcppEigen (which clustRviz internally) triggers many compiler warnings (which cannot be suppressed per CRAN policies). Many of these warnings can be locally suppressed by adding the line CXX11FLAGS+=-Wno-ignored-attributes to your ~/.R/Makevars file. To install an R package from source, you will need suitable development tools installed including a C++ compiler and potentially a Fortran runtime. Details about these toolchains are available on CRAN for Windows and macOS.",
+    "homepage": "https://github.com/DataSlingers/clustRviz",
+    "biotoolsID": "clustrviz",
+    "biotoolsCURIE": "biotools:clustrviz",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2938",
+            "term": "Dendrogram visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R",
+      "C++"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1080/10618600.2019.1629943",
+        "pmid": "32982130",
+        "pmcid": "PMC7518335",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Dynamic Visualization and Fast Computation for Convex Clustering via Algorithmic Regularization",
+          "abstract": "\u00a9 2019, \u00a9 2019 American Statistical Association, Institute of Mathematical Statistics, and Interface Foundation of North America.Convex clustering is a promising new approach to the classical problem of clustering, combining strong performance in empirical studies with rigorous theoretical foundations. Despite these advantages, convex clustering has not been widely adopted, due to its computationally intensive nature and its lack of compelling visualizations. To address these impediments, we introduce Algorithmic Regularization, an innovative technique for obtaining high-quality estimates of regularization paths using an iterative one-step approximation scheme. We justify our approach with a novel theoretical result, guaranteeing global convergence of the approximate path to the exact solution under easily checked non-data-dependent assumptions. The application of algorithmic regularization to convex clustering yields the Convex Clustering via Algorithmic Regularization Paths (CARP) algorithm for computing the clustering solution path. On example datasets from genomics and text analysis, CARP delivers over a 100-fold speed-up over existing methods, while attaining a finer approximation grid than standard methods. Furthermore, CARP enables improved visualization of clustering solutions: the fine solution grid returned by CARP can be used to construct a convex clustering-based dendrogram, as well as forming the basis of a dynamic path-wise visualization based on modern web technologies. Our methods are implemented in the open-source R package clustRviz, available at https://github.com/DataSlingers/clustRviz. Supplementary materials for this article are available online.",
+          "date": "2020-01-02T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Weylandt M."
+            },
+            {
+              "name": "Nagorski J."
+            },
+            {
+              "name": "Allen G.I."
+            }
+          ],
+          "journal": "Journal of Computational and Graphical Statistics"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:58:34Z",
+    "lastUpdate": "2021-02-12T16:24:17Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "CluStrat",
+    "description": "a structure informed clustering strategy for population stratification.\n\nThis package performs agglomerative hierarchical clustering with the Mahalanobis distance based Genetic Relationship Matrix (GRM) representing the population-level covariance (LD) for the genetic markers.\n\nGenome-wide association studies (GWAS) have been extensively used to estimate the signed effects of trait-associated alleles and compute polygenic risk scores.",
+    "homepage": "https://github.com/aritra90/CluStrat",
+    "biotoolsID": "clustrat",
+    "biotoolsCURIE": "biotools:clustrat",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2844",
+            "term": "Structure clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2939",
+            "term": "Principal component visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3517",
+        "term": "GWAS study"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.01.15.908228",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Peristera Paschou",
+        "email": "ppaschou@purdue.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T06:59:20Z",
+    "lastUpdate": "2021-02-12T16:21:17Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "ClustOmics",
+    "description": "Consensus clustering applied to multi-omic disease subtyping.",
+    "homepage": "https://github.com/galadrielbriere/ClustOmics",
+    "biotoolsID": "clustomics",
+    "biotoolsCURIE": "biotools:clustomics",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3501",
+            "term": "Enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3436",
+            "term": "Aggregation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3489",
+        "term": "Database management"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0659",
+        "term": "Functional, regulatory and non-coding RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R",
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.10.19.345389",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Galadriel Bri\u00e8re",
+        "email": "marie-galadriel.briere@u-bordeaux.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T11:17:45Z",
+    "lastUpdate": "2021-02-12T16:20:20Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "clustermap.js",
+    "description": "Automatic generation of gene cluster comparison figures.\n\nA d3 chart for generating gene cluster comparison figures.\n\nGene cluster comparison figure generator.\n\nclustermap.js is an interactive, reusable d3 chart designed to visualise homology between multiple gene clusters.\n\nGiven a set of GenBank files, clinker will automatically extract protein translations, perform global alignments between sequences in each cluster, determine the optimal display order based on cluster similarity, and generate an interactive visualisation (using clustermap.js) that can be extensively tweaked before being exported as an SVG file.\n\nclinker is a pipeline for easily generating publication-quality gene cluster comparison figures.",
+    "homepage": "http://github.com/gamcil/clustermap.js",
+    "biotoolsID": "clustermap.js",
+    "biotoolsCURIE": "biotools:clustermap.js",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0291",
+            "term": "Sequence clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0566",
+            "term": "Sequence cluster visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2938",
+            "term": "Dendrogram visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "JavaScript",
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://github.com/gamcil/clinker",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.11.08.370650",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T11:52:37Z",
+    "lastUpdate": "2021-02-12T16:16:39Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  }
+]

@@ -1,0 +1,6142 @@
+[
+  {
+    "name": "RLMM",
+    "description": "A classification algorithm, based on a multi-chip, multi-SNP approach for Affymetrix SNP arrays. Using a large training sample where the genotype labels are known, the algorithm will obtain more accurate classification results on new data. It is based on a linear model, uses the Mahalanobis distance for classification. Non-biological variation is removed through normalization. It captures similarities across genotype groups and probes, as well as thousands other SNPs for accurate classification.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/RLMM.html",
+    "biotoolsID": "rlmm",
+    "biotoolsCURIE": "biotools:rlmm",
+    "version": [
+      "1.36.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3516",
+        "term": "Genotyping experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.stat.berkeley.edu/users/nrabbee/RLMM",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/RLMM_1.36.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/RLMM.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/bti741",
+        "pmid": "16267090",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Nusrat Rabbee",
+        "email": "nrabbee@post.harvard.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:58Z",
+    "lastUpdate": "2024-11-25T15:13:01.611369Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TSSi",
+    "description": "An R package for Identifying and normalizing transcription start sites in high-throughput sequencing data.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/TSSi.html",
+    "biotoolsID": "tssi",
+    "biotoolsCURIE": "biotools:tssi",
+    "version": [
+      "1.20.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2403",
+            "term": "Sequence analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0415",
+            "term": "Nucleic acid feature detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3511",
+        "term": "Nucleic acid sites, features and motifs"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/TSSi_1.20.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/TSSi.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/bts189",
+        "pmid": "22513994",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Julian Gehring",
+        "email": "jg-bioc@gmx.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:56Z",
+    "lastUpdate": "2024-11-25T15:13:00.504249Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ELIXIR-EE"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TEQC",
+    "description": "Target capture experiments combine hybridization-based (in solution or on microarrays) capture and enrichment of genomic regions of interest (e.g. the exome) with high throughput sequencing of the captured DNA fragments. This package provides functionalities for assessing and visualizing the quality of the target enrichment process, like specificity and sensitivity of the capture, per-target read coverage and so on.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/TEQC.html",
+    "biotoolsID": "teqc",
+    "biotoolsCURIE": "biotools:teqc",
+    "version": [
+      "3.14.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2428",
+            "term": "Validation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/TEQC_3.14.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/TEQC.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btr122",
+        "pmid": "21398674",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Manuela Hummel",
+        "email": "m.hummel@dkfz.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:55Z",
+    "lastUpdate": "2024-11-25T15:12:59.295517Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "iPBA",
+    "description": "This tool uses specialized protein block substitution matrices and anchor based methodology for pairwise protein structure comparisons.",
+    "homepage": "http://www.dsimb.inserm.fr/dsimb_tools/ipba/",
+    "biotoolsID": "ipba",
+    "biotoolsCURIE": "biotools:ipba",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2488",
+            "term": "Protein secondary structure comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2487",
+            "term": "Protein structure comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2483",
+            "term": "Structure comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2997",
+            "term": "Protein comparison"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2814",
+        "term": "Protein structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0166",
+        "term": "Protein structural motifs and surfaces"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0082",
+        "term": "Structure prediction"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0736",
+        "term": "Protein folds and structural domains"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Perl",
+      "Python",
+      "C"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.dsimb.inserm.fr/dsimb_tools/ipba/example.php",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkr333",
+        "pmid": "21586582",
+        "pmcid": "PMC3125758",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Agnel Praveen Joseph",
+        "email": "Agnel.Praveen@univ-paris-diderot.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-02-14T09:34:21Z",
+    "lastUpdate": "2024-11-25T15:12:58.286220Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SeqVarTools",
+    "description": "An interface to the fast-access storage format for VCF data provided in SeqArray, with tools for common operations and analysis.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/SeqVarTools.html",
+    "biotoolsID": "seqvartools",
+    "biotoolsCURIE": "biotools:seqvartools",
+    "version": [
+      "1.12.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3197",
+            "term": "Genetic variation analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/SeqVarTools_1.12.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/SeqVarTools.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Stephanie M. Gogarten",
+        "email": "sdmorris@u.washington.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Xiuwen Zheng",
+        "email": "zhengx@u.washington.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Adrienne Stilp",
+        "email": "amstilp@u.washington.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:53Z",
+    "lastUpdate": "2024-11-25T15:12:56.895406Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "RRHO",
+    "description": "The package is aimed at inference on the amount of agreement in two sorted lists using the Rank-Rank Hypergeometric Overlap test.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/RRHO.html",
+    "biotoolsID": "rrho",
+    "biotoolsCURIE": "biotools:rrho",
+    "version": [
+      "1.14.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/RRHO_1.14.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/RRHO.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jonathan Rosenblatt",
+        "email": "john.ros.work@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:52Z",
+    "lastUpdate": "2024-11-25T15:12:55.896326Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "riboSeqR",
+    "description": "Plotting functions, frameshift detection and parsing of sequencing data from ribosome profiling experiments.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/riboSeqR.html",
+    "biotoolsID": "riboseqr",
+    "biotoolsCURIE": "biotools:riboseqr",
+    "version": [
+      "1.8.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3680",
+            "term": "RNA-Seq analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/riboSeqR_1.8.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/riboSeqR.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1080/15476286.2016.1141862",
+        "pmid": "26821742",
+        "pmcid": "PMC4829337",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Thomas J. Hardcastle",
+        "email": "tjh48@cam.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:52Z",
+    "lastUpdate": "2024-11-25T15:12:54.867192Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SXOligoSearch",
+    "description": "Commercial platform offered by the Malaysian based Synamatix that aligns Illumina reads against a range of Refseq RNA or NCBI genome builds for a number of organisms.",
+    "homepage": "http://www.synamatix.com/secondGenSoftware.html",
+    "biotoolsID": "sxoligosearch",
+    "biotoolsCURIE": "biotools:sxoligosearch",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0491",
+            "term": "Pairwise sequence alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0496",
+            "term": "Global alignment"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Legacy",
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/1471-2105-9-128",
+        "pmid": "18307793",
+        "pmcid": "PMC2335322",
+        "type": [
+          "Review"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Synamatrix Support",
+        "email": "enquiries@synamatix.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:16:47Z",
+    "lastUpdate": "2024-11-25T15:12:53.938419Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ELIXIR-EE"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "pwOmics",
+    "description": "This tool performs pathway-based level-specific data comparison of matching omics data sets based on pre-analysed user-specified lists of differential genes/transcripts and proteins. A separate downstream analysis of proteomic data including pathway identification and enrichment analysis, TF identification and target gene identification is opposed to the upstream analysis starting with gene or transcript information as basis for identification of upstream TF and regulators.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/pwOmics.html",
+    "biotoolsID": "pwomics",
+    "biotoolsCURIE": "biotools:pwomics",
+    "version": [
+      "1.6.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3194",
+            "term": "Genome feature comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2497",
+            "term": "Pathway or network analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/pwOmics_1.6.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/pwOmics.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btv323",
+        "pmid": "26002883",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Astrid Wachter",
+        "email": "Astrid.Wachter@med.uni-goettingen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:43Z",
+    "lastUpdate": "2024-11-25T15:12:52.826457Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "T-profiler",
+    "description": "Tool for the analysis of gene expression data from yeast that uses the t-test to score changes in the average activity of pre-defined groups of genes.",
+    "homepage": "http://www.t-profiler.org/",
+    "biotoolsID": "t-profiler",
+    "biotoolsCURIE": "biotools:t-profiler",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0314",
+            "term": "Gene expression profiling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3232",
+            "term": "Gene expression QTL analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.t-profiler.org",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gki484",
+        "pmid": "15980543",
+        "pmcid": "PMC1160244",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Harmen J. Bussemaker",
+        "email": "Harmen.Bussemaker@columbia.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-02-10T14:14:59Z",
+    "lastUpdate": "2024-11-25T15:12:51.727879Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SISPA",
+    "description": "Sample Integrated Set Profile Analysis is a method designed to define sample groups with similar gene set enrichment profiles.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/SISPA.html",
+    "biotoolsID": "sispa",
+    "biotoolsCURIE": "biotools:sispa",
+    "version": [
+      "1.4.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3517",
+        "term": "GWAS study"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/SISPA_1.4.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/SISPA.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkv1503",
+        "pmid": "26826710",
+        "pmcid": "PMC4838358",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Bhakti Dwivedi",
+        "email": "bhakti.dwivedi@emory.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:43Z",
+    "lastUpdate": "2024-11-25T15:12:50.650700Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GDAP",
+    "description": "Predicts disulfide bonds for a user-supplied protein sequence. It also provides access to pre-computed predictions of disulfide bonds for over 100 microbial genomes.",
+    "homepage": "http://www.doe-mbi.ucla.edu/Services/GDAP",
+    "biotoolsID": "gdap",
+    "biotoolsCURIE": "biotools:gdap",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2479",
+            "term": "Protein sequence analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1850",
+            "term": "Protein cysteine and disulfide bond assignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0267",
+            "term": "Protein secondary structure prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3510",
+        "term": "Protein sites, features and motifs"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkh376",
+        "pmid": "15215411",
+        "pmcid": "PMC441514",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Yeates T.O.",
+        "email": "yeates@mbi.ucla.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-02-10T11:34:31Z",
+    "lastUpdate": "2024-11-25T15:12:49.693116Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "StarBioTrek",
+    "description": "This tool presents some methodologies to measure pathway activity and cross-talk among pathways integrating also the information of network data.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/StarBioTrek.html",
+    "biotoolsID": "starbiotrek",
+    "biotoolsCURIE": "biotools:starbiotrek",
+    "version": [
+      "1.0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2497",
+            "term": "Pathway or network analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0204",
+        "term": "Gene regulation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/claudiacava/StarBioTrek",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/StarBioTrek_1.0.1.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/StarBioTrek.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/s12918-015-0211-x",
+        "pmid": "26391647",
+        "pmcid": "PMC4578257",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Claudia Cava",
+        "email": "claudia.cava@ibfm.cnr.it",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:38Z",
+    "lastUpdate": "2024-11-25T15:12:48.648544Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SpidermiR",
+    "description": "Aims: i) Facilitate the network open-access data retrieval from GeneMania data, ii) prepare the data with appropriate gene nomenclature, iii) integration of miRNA data in a specific network, iv) provide different standard analyses and v) allow the user to visualize the results. In more detail, the package provides multiple methods for query, prepare and download network data, and the integration with validated and predicted miRNA data, the use of standard analysis and visualization methods.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/SpidermiR.html",
+    "biotoolsID": "spidermir",
+    "biotoolsCURIE": "biotools:spidermir",
+    "version": [
+      "1.4.4"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2497",
+            "term": "Pathway or network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1781",
+            "term": "Gene regulatory network analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0659",
+        "term": "Functional, regulatory and non-coding RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0204",
+        "term": "Gene regulation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/claudiacava/SpidermiR",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/SpidermiR_1.4.4.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/SpidermiR.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.3390/ijms18020274",
+        "pmid": "28134831",
+        "pmcid": "PMC5343810",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Claudia Cava",
+        "email": "claudia.cava@ibfm.cnr.it",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:37Z",
+    "lastUpdate": "2024-11-25T15:12:47.640493Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "rTRMui",
+    "description": "This package provides a web interface to compute transcriptional regulatory modules with rTRM.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/rTRMui.html",
+    "biotoolsID": "rtrmui",
+    "biotoolsCURIE": "biotools:rtrmui",
+    "version": [
+      "1.12.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0438",
+            "term": "Transcriptional regulatory element prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/ddiez/rTRMui",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/rTRMui_1.12.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/rTRMui.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Diego Diez",
+        "email": "diego10ruiz@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:37Z",
+    "lastUpdate": "2024-11-25T15:12:46.649624Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "T1DBase",
+    "description": "Database for type 1 diabetes (T1D). It integrates genetic, genomic and expression data relevant to T1D research across mouse, rat and human and presents this to the user as a set of web pages and tools. New data sets include curated summary data from four genome-wide association studies relevant to T1D, HaemAtlas-a data set and tool to query gene expression levels in haematopoietic cells and a manually curated table of human T1D susceptibility loci.",
+    "homepage": "http://www.t1dbase.org",
+    "biotoolsID": "t1dbase",
+    "biotoolsCURIE": "biotools:t1dbase",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3232",
+            "term": "Gene expression QTL analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0314",
+            "term": "Gene expression profiling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3517",
+        "term": "GWAS study"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3678",
+        "term": "Experimental design and studies"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Perl"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.t1dbase.org/about/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkq912",
+        "pmid": "20937630",
+        "pmcid": "PMC3013780",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Contact Form",
+        "email": null,
+        "url": "http://www.t1dbase.org/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Oliver S. Burren",
+        "email": "oliver.burren@cimr.cam.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-03-27T12:32:48Z",
+    "lastUpdate": "2024-11-25T15:12:45.732151Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ArrayStar",
+    "description": "An application for gene expression and variant analysis. It enables analyzing a variety of experimental data.",
+    "homepage": "http://www.dnastar.com/t-sub-products-genomics-arraystar.aspx",
+    "biotoolsID": "arraystar",
+    "biotoolsCURIE": "biotools:arraystar",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3197",
+            "term": "Genetic variation analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3352",
+            "term": "Ontology comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0092",
+        "term": "Data visualisation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.dnastar.com/t-support-tutorials.aspx",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1074/jbc.m112.365015",
+        "pmid": "22722935",
+        "pmcid": "PMC3436589",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Contact Form",
+        "email": null,
+        "url": "https://www.dnastar.com/f-tech-submit.aspx?&process=submit",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:13:35Z",
+    "lastUpdate": "2024-11-25T15:12:44.526635Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ELIXIR-EE"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GenVision",
+    "description": "Genomic visualization software package that is fully integrated with Lasergene and is designed to support easy generation of publication quality graphics and maps.",
+    "homepage": "http://www.dnastar.com/t-products-genvision.aspx",
+    "biotoolsID": "genvision",
+    "biotoolsCURIE": "biotools:genvision",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Java"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.dnastar.com/t-support-tutorials.aspx",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1751-0473-2-1",
+        "pmid": "17300731",
+        "pmcid": "PMC1805442",
+        "type": [
+          "Review"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Contact Form",
+        "email": null,
+        "url": "https://www.dnastar.com/f-tech-submit.aspx?&process=submit",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:14:54Z",
+    "lastUpdate": "2024-11-25T15:12:43.378445Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "T3DB",
+    "description": "Unique bioinformatics resource that compiles comprehensive information about common or ubiquitous toxins and their toxin-targets. Each record (ToxCard) contains over 80 data fields providing detailed information on chemical properties and descriptors, toxicity values, protein and gene sequences (for both targets and toxins), molecular and cellular interaction data, toxicological data, mechanistic information and references.",
+    "homepage": "http://www.t3db.org",
+    "biotoolsID": "t3db",
+    "biotoolsCURIE": "biotools:t3db",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2421",
+            "term": "Database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2489",
+            "term": "Protein subcellular localisation prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0250",
+            "term": "Protein property calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2840",
+        "term": "Toxicology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Ruby",
+      "Perl"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.t3db.ca/help/fields",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkp934",
+        "pmid": "19897546",
+        "pmcid": "PMC2808899",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Contact Form",
+        "email": null,
+        "url": "http://feedback.wishartlab.com/?site=t3db",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Wishart Lab's twitter",
+        "email": null,
+        "url": "https://twitter.com/WishartLab",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-03-27T07:56:40Z",
+    "lastUpdate": "2024-11-25T15:12:42.454760Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Lasergene",
+    "description": "Comprehensive DNA and protein sequence analysis software suite comprised of seven applications which include functions ranging from sequence assembly and SNP detection, to automated virtual cloning and primer design.",
+    "homepage": "http://www.dnastar.com/t-products-dnastar-lasergene-core.aspx",
+    "biotoolsID": "lasergene",
+    "biotoolsCURIE": "biotools:lasergene",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3222",
+            "term": "Peak calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0308",
+            "term": "PCR primer design"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0258",
+            "term": "Sequence alignment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3198",
+            "term": "Read mapping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3216",
+            "term": "Scaffolding"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2403",
+            "term": "Sequence analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3203",
+            "term": "Chromatogram visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0292",
+            "term": "Sequence alignment"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Workbench"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2814",
+        "term": "Protein structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.dnastar.com/t-support-tutorials.aspx",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1016/j.vetmic.2009.07.011",
+        "pmid": "19699594",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Contact Form",
+        "email": null,
+        "url": "https://www.dnastar.com/f-tech-submit.aspx?&process=submit",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:15:13Z",
+    "lastUpdate": "2024-11-25T15:12:41.328434Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MatrixRider",
+    "description": "Calculates a single number for a whole sequence that reflects the propensity of a DNA binding protein to interact with it. The DNA binding protein has to be described with a PFM matrix, for example gotten from Jaspar.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/MatrixRider.html",
+    "biotoolsID": "matrixrider",
+    "biotoolsCURIE": "biotools:matrixrider",
+    "version": [
+      "1.6.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2575",
+            "term": "Protein binding site prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3534",
+        "term": "Protein binding sites"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/MatrixRider_1.6.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/MatrixRider.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Elena Grassi",
+        "email": "grassi.e@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:35Z",
+    "lastUpdate": "2024-11-25T15:12:39.957876Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SeqMan NGen",
+    "description": "Sequence assembly software using traditional and next-gen techonologies. Subsequent analysis of the assembly, including variant discovery, coverage evaluation and consensus annotation is provided through full integration with Lasergene.",
+    "homepage": "http://www.dnastar.com/t-nextgen-seqman-ngen.aspx",
+    "biotoolsID": "seqman_ngen",
+    "biotoolsCURIE": "biotools:seqman_ngen",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0292",
+            "term": "Sequence alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3198",
+            "term": "Read mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3169",
+        "term": "ChIP-seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.dnastar.com/t-support-tutorials.aspx",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1471-2164-11-571",
+        "pmid": "20950480",
+        "pmcid": "PMC3091720",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "DNASTAR Support",
+        "email": "info@dnastar.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:16:18Z",
+    "lastUpdate": "2024-11-25T15:12:38.973753Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TSCAN",
+    "description": "An R package that inclused tools for single cell transcriptomics analysis. It enables users to easily construct and tune pseudotemporal cell ordering as well as analyzing differentially expressed genes. It comes with a user-friendly GUI written in Shiny.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/TSCAN.html",
+    "biotoolsID": "tscan",
+    "biotoolsCURIE": "biotools:tscan",
+    "version": [
+      "1.16.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3565",
+            "term": "RNA-seq time series data analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0314",
+            "term": "Gene expression profiling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0315",
+            "term": "Gene expression comparison"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3473",
+        "term": "Data mining"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/TSCAN_1.12.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/TSCAN.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkw430",
+        "pmid": "27179027",
+        "pmcid": "PMC4994863",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Zhicheng Ji",
+        "email": "zji4@jhu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:32Z",
+    "lastUpdate": "2024-11-25T15:12:37.827526Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ELIXIR-EE"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "trigger",
+    "description": "This R package provides tools for the statistical analysis of integrative genomic data that involve some combination of genotypes and traits. They allow to construct global linkage maps between genetic markers and gene expression, analyze multiple-locus linkage for gene expression, quantify the proportion of GW variation explained by each locus and identify eQTL hotspots, estimate pair-wise causal gene regulatory probabilities and construct gene regulatory networks.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/trigger.html",
+    "biotoolsID": "trigger",
+    "biotoolsCURIE": "biotools:trigger",
+    "version": [
+      "1.24.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3439",
+            "term": "Pathway or network prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1781",
+            "term": "Gene regulatory network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0314",
+            "term": "Gene expression profiling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/trigger_1.20.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/trigger.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "John D. Storey",
+        "email": "jstorey@princeton.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:32Z",
+    "lastUpdate": "2024-11-25T15:12:36.225017Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ELIXIR-EE"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "sscu",
+    "description": "The package can calculate the indexes for selective stength in codon usage in bacteria species. (1) Calculate the strength of selected codon usage bias based on Paul Sharp's method (comparable among different species). (2) Translational accuracy selection can be inferred from Akashi's test. (3) Optimal codon lists can be calculated by either op_highly function, or op_corre_CodonW/op_corre_NCprime function.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/sscu.html",
+    "biotoolsID": "sscu",
+    "biotoolsCURIE": "biotools:sscu",
+    "version": [
+      "2.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/sscu_2.2.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/sscu.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Yu Sun",
+        "email": "sunyu1357@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:31Z",
+    "lastUpdate": "2024-11-25T15:12:34.686121Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "The Autophagy Database",
+    "description": "Database that provides basic, up-to-date information on relevant literature, and a list of autophagy-related proteins and their homologs. From the database, the user can search for proteins by keywords or sequences to obtain a wealth of data including functional and structural information and find possible functional homologs of proteins whose functions have been demonstrated in other species.",
+    "homepage": "http://www.tanpaku.org/autophagy/",
+    "biotoolsID": "the_autophagy_database",
+    "biotoolsCURIE": "biotools:the_autophagy_database",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0477",
+            "term": "Protein modelling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2421",
+            "term": "Database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2414",
+            "term": "Protein function analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3092",
+            "term": "Protein feature detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0081",
+        "term": "Structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.tanpaku.org/autophagy/help/help.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkq995",
+        "pmid": "20972215",
+        "pmcid": "PMC3013813",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Hideaki Sugawara",
+        "email": "hsugwar@genes.nig.ac.jp",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-03-27T12:32:42Z",
+    "lastUpdate": "2024-11-25T15:12:33.787688Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SEPA",
+    "description": "Given single-cell RNA-seq data and true experiment time of cells or pseudo-time cell ordering, this tool provides convenient functions for users to assign genes into different gene expression patterns such as constant, monotone increasing and increasing then decreasing. It then performs GO enrichment analysis to analyze the functional roles of genes with the same or similar patterns.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/SEPA.html",
+    "biotoolsID": "sepa",
+    "biotoolsCURIE": "biotools:sepa",
+    "version": [
+      "1.4.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/SEPA_1.4.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/SEPA.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Zhicheng Ji",
+        "email": "zji4@jhu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:30Z",
+    "lastUpdate": "2024-11-25T15:12:32.646831Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "RUVcorr",
+    "description": "This tool allows to apply global removal of unwanted variation (ridged version of RUV) to real and simulated gene expression data.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/RUVcorr.html",
+    "biotoolsID": "ruvcorr",
+    "biotoolsCURIE": "biotools:ruvcorr",
+    "version": [
+      "1.6.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0290",
+            "term": "Sequence redundancy removal"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/RUVcorr_1.6.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/RUVcorr.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Saskia Freytag",
+        "email": "freytag.s@wehi.edu.au",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:30Z",
+    "lastUpdate": "2024-11-25T15:12:31.661722Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "qpcrNorm",
+    "description": "The package contains functions to perform normalization of high-throughput qPCR data. Basic functions for processing raw Ct data plus functions to generate diagnostic plots are also available.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/qpcrNorm.html",
+    "biotoolsID": "qpcrnorm",
+    "biotoolsCURIE": "biotools:qpcrnorm",
+    "version": [
+      "1.32.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3519",
+        "term": "PCR experiment"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/qpcrNorm_1.32.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/qpcrNorm.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1471-2105-10-110",
+        "pmid": "19374774",
+        "pmcid": "PMC2680405",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jessica Mar",
+        "email": "jess@jimmy.harvard.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:28Z",
+    "lastUpdate": "2024-11-25T15:12:30.643031Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TAPyR",
+    "description": "Efficient BWT-based read aligner supporting multiple sequencing platforms.",
+    "homepage": "http://www.tapyr.net",
+    "biotoolsID": "tapyr",
+    "biotoolsCURIE": "biotools:tapyr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3198",
+            "term": "Read mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "C"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.tapyr.net",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1471-2105-12-163",
+        "pmid": "21672185",
+        "pmcid": "PMC3118166",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "TAPyR Support",
+        "email": "tapyr@kdbio.inesc-id.pt",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:16:51Z",
+    "lastUpdate": "2024-11-25T15:12:29.604121Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PROMISE",
+    "description": "A general tool to identify genomic features with a specific biologically interesting pattern of associations with multiple endpoint variables.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/PROMISE.html",
+    "biotoolsID": "promise",
+    "biotoolsCURIE": "biotools:promise",
+    "version": [
+      "1.26.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0253",
+            "term": "Sequence feature detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/PROMISE_1.26.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/PROMISE.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btp357",
+        "pmid": "19528086",
+        "pmcid": "PMC2723006",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Stan Pounds",
+        "email": "stanley.pounds@stjude.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Xueyuan Cao",
+        "email": "xueyuan.cao@stjude.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:28Z",
+    "lastUpdate": "2024-11-25T15:12:28.600029Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Vienna RNA Package",
+    "description": "Comprises a C code library and several stand-alone programs for the prediction and comparison of RNA secondary structures.",
+    "homepage": "http://www.tbi.univie.ac.at/~ivo/RNA/",
+    "biotoolsID": "vienna_rna_package",
+    "biotoolsCURIE": "biotools:vienna_rna_package",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0278",
+            "term": "RNA secondary structure prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0570",
+            "term": "Structure visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0502",
+            "term": "RNA secondary structure alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2439",
+            "term": "RNA secondary structure analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0099",
+        "term": "RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0082",
+        "term": "Structure prediction"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0097",
+        "term": "Nucleic acid structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3542",
+        "term": "Protein secondary structure"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "C"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://www.tbi.univie.ac.at/RNA/documentation.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkg599",
+        "pmid": "12824340",
+        "pmcid": "PMC169005",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Vienna RNA Package Support",
+        "email": "rna@tbi.univie.ac.at",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-02-07T13:18:22Z",
+    "lastUpdate": "2024-11-25T15:12:27.631644Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "doppelgangR",
+    "description": "Its main function takes as minimal input a list of ExpressionSet object, and searches all list pairs for duplicated samples. The search is based on the genomic data, phenotype/clinical data, and \"smoking guns\" - supposedly unique identifiers found in pData(eset).",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/doppelgangR.html",
+    "biotoolsID": "doppelgangr",
+    "biotoolsCURIE": "biotools:doppelgangr",
+    "version": [
+      "1.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0415",
+            "term": "Nucleic acid feature detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/lwaldron/doppelgangR",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/doppelgangR_1.2.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/doppelgangR.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/jnci/djw146",
+        "pmid": "27381624",
+        "pmcid": "PMC5241903",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Levi Waldron",
+        "email": "lwaldron.research@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:14Z",
+    "lastUpdate": "2024-11-25T15:12:26.359192Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "attract",
+    "description": "This package contains the functions to find the gene expression modules that represent the drivers of Kauffman's attractor landscape. The modules are the core attractor pathways that discriminate between different cell types of groups of interest. Each pathway has a set of synexpression groups, which show transcriptionally-coordinated changes in gene expression.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/attract.html",
+    "biotoolsID": "attract",
+    "biotoolsCURIE": "biotools:attract",
+    "version": [
+      "1.26.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Gene expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/attract_1.26.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/attract.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1371/journal.pcbi.1000626",
+        "pmid": "20041215",
+        "pmcid": "PMC2791157",
+        "type": [
+          "Benchmarking study"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Samuel Zimmerman",
+        "email": "sezimmer@einstein.yu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:09Z",
+    "lastUpdate": "2024-11-25T15:12:25.341904Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "The BioGRID Interaction Database",
+    "description": "Public database that archives and disseminates genetic and protein interaction data from model organisms and humans. Complete coverage of the entire literature is maintained for budding yeast (Saccharomyces cerevisiae), fission yeast (Schizosaccharomyces pombe) and thale cress (Arabidopsis thaliana).",
+    "homepage": "http://www.thebiogrid.org",
+    "biotoolsID": "biogrid",
+    "biotoolsCURIE": "biotools:biogrid",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0276",
+            "term": "Protein interaction network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0277",
+            "term": "Pathway or network comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2492",
+            "term": "Protein interaction prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3439",
+            "term": "Pathway or network prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://wiki.thebiogrid.org",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkq1116",
+        "pmid": "21071413",
+        "pmcid": "PMC3013707",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "BioGRID Support",
+        "email": "biogridadmin@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-03-30T21:27:42Z",
+    "lastUpdate": "2024-11-25T15:12:24.180968Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "AGDEX",
+    "description": "A tool to evaluate agreement of differential expression for cross-species genomics.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/AGDEX.html",
+    "biotoolsID": "agdex",
+    "biotoolsCURIE": "biotools:agdex",
+    "version": [
+      "1.22.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0315",
+            "term": "Gene expression comparison"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/AGDEX_1.22.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/AGDEX.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btr362",
+        "pmid": "21697127",
+        "pmcid": "PMC3137228",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Cuilan lani Gao",
+        "email": "cuilan.gao@stjude.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:09Z",
+    "lastUpdate": "2024-11-25T15:12:22.946102Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "affycoretools",
+    "description": "Various wrapper functions that have been written to streamline the more common analyses that a core Biostatistician might see.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/affycoretools.html",
+    "biotoolsID": "affycoretools",
+    "biotoolsCURIE": "biotools:affycoretools",
+    "version": [
+      "1.46.2"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2409",
+            "term": "Data handling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "Artistic-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/affycoretools_1.46.2.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/affycoretools.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "James W. MacDonald",
+        "email": "jmacdon@u.washington.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:08Z",
+    "lastUpdate": "2024-11-25T15:12:21.955820Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "diArk - a resource for eukaryotic genome research",
+    "description": "Database driven web application that is designed to store, organize, and present the most relevant information about completed genome projects and EST/cDNA data from eukaryotes.",
+    "homepage": "http://www.diark.org/",
+    "biotoolsID": "diark",
+    "biotoolsCURIE": "biotools:diark",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0525",
+            "term": "Genome assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0524",
+            "term": "De-novo assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0526",
+            "term": "EST assembly"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3489",
+        "term": "Database management"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "JavaScript"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://www.diark.org/diark/help",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1756-0500-4-338",
+        "pmid": "21906294",
+        "pmcid": "PMC3180467",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Contact Form",
+        "email": null,
+        "url": "http://www.diark.org/diark/contact",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-03-30T21:27:27Z",
+    "lastUpdate": "2024-11-25T15:12:21.009872Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "RchyOptimyx",
+    "description": "Constructs a hierarchy of cells using flow cytometry for maximization of an external variable (e.g., a clinical outcome or a cytokine response).",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/RchyOptimyx.html",
+    "biotoolsID": "rchyoptimyx",
+    "biotoolsCURIE": "biotools:rchyoptimyx",
+    "version": [
+      "2.14.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3214",
+            "term": "Spectral analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "Artistic-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/RchyOptimyx_2.14.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/RchyOptimyx.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btt770",
+        "pmid": "24407226",
+        "pmcid": "PMC3998128",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Adrin Jalali",
+        "email": "adrin.jalali@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Nima Aghaeepour",
+        "email": "naghaeep@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:03:06Z",
+    "lastUpdate": "2024-11-25T15:12:19.801819Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "skewr",
+    "description": "Tool for visualizing the output of the Illumina Human Methylation 450k BeadChip to aid in quality control. It creates a panel of nine plots. Six of the plots represent the density of either the methylated intensity or the unmethylated intensity given by one of three subsets of the 485,577 total probes. These subsets include Type I-red, Type I-green, and Type II. The remaining three distributions give the density of the Beta-values for these same three subsets.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/skewr.html",
+    "biotoolsID": "skewr",
+    "biotoolsCURIE": "biotools:skewr",
+    "version": [
+      "1.6.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3218",
+            "term": "Sequencing quality control"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3572",
+        "term": "Data quality management"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0092",
+        "term": "Data visualisation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/skewr_1.6.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/skewr.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Ryan Putney",
+        "email": "ryanputney@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:59Z",
+    "lastUpdate": "2024-11-25T15:12:18.849698Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "snoStrip",
+    "description": "A free web server for the analysis of small nucleolar RNAs (snoRNAs) in fungi genomes.",
+    "homepage": "http://snostrip.bioinf.uni-leipzig.de/index.py",
+    "biotoolsID": "snostrip",
+    "biotoolsCURIE": "biotools:snostrip",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0362",
+            "term": "Genome annotation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1234",
+              "term": "Sequence set (nucleic acid)"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2354",
+              "term": "RNA family report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1920",
+                "term": "Sequence feature annotation format"
+              },
+              {
+                "uri": "http://edamontology.org/format_2200",
+                "term": "FASTA-like (text)"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://snostrip.bioinf.uni-leipzig.de/documentation.py",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btt604",
+        "pmid": "24174566",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "snostrip@bioinf.uni-leipzig.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "fall@bioinf.uni-leipzig.de",
+    "additionDate": "2018-01-09T13:59:41Z",
+    "lastUpdate": "2024-11-25T15:12:17.771188Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "RNAstrand",
+    "description": "RNAstrand predicts the reading direction of a structured RNA in a multiple sequence alignment by employing a support vector machine (SVM)",
+    "homepage": "http://www.bioinf.uni-leipzig.de/Software/RNAstrand/",
+    "biotoolsID": "rnastrand",
+    "biotoolsCURIE": "biotools:rnastrand",
+    "version": [
+      "2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0253",
+            "term": "Sequence feature detection"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1383",
+              "term": "Sequence alignment (nucleic acid)"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0880",
+              "term": "RNA secondary structure"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0082",
+        "term": "Structure prediction"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "C"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.bioinf.uni-leipzig.de/Software/RNAstrand/?p=description.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1748-7188-2-6",
+        "pmid": "17540014",
+        "pmcid": "PMC1892782",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "kristin@bioinf.uni-leipzig.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "fall@bioinf.uni-leipzig.de",
+    "additionDate": "2018-01-09T13:52:12Z",
+    "lastUpdate": "2024-11-25T15:12:16.603822Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ARRmNormalization",
+    "description": "Perform the Adaptive Robust Regression method (ARRm) for the normalization of methylation data from the Illumina Infinium HumanMethylation 450k assay.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/ARRmNormalization.html",
+    "biotoolsID": "arrmnormalization",
+    "biotoolsCURIE": "biotools:arrmnormalization",
+    "version": [
+      "1.14.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0160",
+        "term": "Sequence sites, features and motifs"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "Artistic-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/ARRmNormalization_1.14.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/ARRmNormalization.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/s13059-014-0503-2",
+        "pmid": "25599564",
+        "pmcid": "PMC4283580",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jean-Philippe Fortin",
+        "email": "jfortin@jhsph.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:51Z",
+    "lastUpdate": "2024-11-25T15:12:15.506715Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "waveTiling",
+    "description": "This package is designed to conduct transcriptome analysis for tiling arrays based on fast wavelet-based functional models.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/waveTiling.html",
+    "biotoolsID": "wavetiling",
+    "biotoolsCURIE": "biotools:wavetiling",
+    "version": [
+      "1.20.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3258",
+            "term": "Transcriptome assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://r-forge.r-project.org/projects/wavetiling/",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/waveTiling_1.16.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/waveTiling.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1471-2105-13-234",
+        "pmid": "22974078",
+        "pmcid": "PMC3558343",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Kristof De Beuf",
+        "email": "kristof.debeuf@UGent.be",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:46Z",
+    "lastUpdate": "2024-11-25T15:12:14.467262Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ELIXIR-EE"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PLEXY",
+    "description": "PLEXY is a tool for computation of optimal thermodynamical interactions of a box C/D snoRNA with a putative target RNA. It is based on RNAPLEX.",
+    "homepage": "http://www.bioinf.uni-leipzig.de/Software/PLEXY/",
+    "biotoolsID": "plexy",
+    "biotoolsCURIE": "biotools:plexy",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0278",
+            "term": "RNA secondary structure prediction"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0850",
+              "term": "Sequence set"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0880",
+              "term": "RNA secondary structure"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0082",
+        "term": "Structure prediction"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Perl"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://www.bioinf.uni-leipzig.de/Software/PLEXY/plexy.pl",
+        "type": "Binaries",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://www.bioinf.uni-leipzig.de/Software/PLEXY/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btq642",
+        "pmid": "21076148",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "steffi@bioinf.uni-leipzig.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "fall@bioinf.uni-leipzig.de",
+    "additionDate": "2018-01-09T13:46:34Z",
+    "lastUpdate": "2024-11-25T15:12:13.377313Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TCGAbiolinks",
+    "description": "Aims: i) facilitate the TCGA open-access data retrieval, ii) prepare the data using the appropriate pre-processing strategies, iii) provide the means to carry out different standard analyses and iv) allow the user to download a specific version of the data and thus to easily reproduce earlier research results. In more detail, the package provides multiple methods for analysis and methods for visualization to easily develop complete analysis pipelines.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/TCGAbiolinks.html",
+    "biotoolsID": "tcgabiolinks",
+    "biotoolsCURIE": "biotools:tcgabiolinks",
+    "version": [
+      "2.2.6"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2409",
+            "term": "Data handling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0204",
+        "term": "Gene regulation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/BioinformaticsFMRP/TCGAbiolinks",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/TCGAbiolinks_2.2.6.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/TCGAbiolinks.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkv1507",
+        "pmid": "26704973",
+        "pmcid": "PMC4856967",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Antonio Colaprico",
+        "email": "antonio.colaprico@ulb.ac.be",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Tiago Chedraoui Silva",
+        "email": "tiagochst@usp.br",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:44Z",
+    "lastUpdate": "2024-11-25T15:12:12.162348Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "subSeq",
+    "description": "Subsampling of high throughput sequencing count data for use in experiment design and analysis.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/subSeq.html",
+    "biotoolsID": "subseq",
+    "biotoolsCURIE": "biotools:subseq",
+    "version": [
+      "1.4.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "MIT",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://github.com/StoreyLab/subSeq",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/subSeq_1.4.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/subSeq.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btu552",
+        "pmid": "25189781",
+        "pmcid": "PMC4296149",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Andrew J. Bass",
+        "email": "ajbass@princeton.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "John D. Storey",
+        "email": "jstorey@princeton.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:43Z",
+    "lastUpdate": "2024-11-25T15:12:11.075288Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ssize",
+    "description": "Functions for computing and displaying sample size information for gene expression arrays.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/ssize.html",
+    "biotoolsID": "ssize",
+    "biotoolsCURIE": "biotools:ssize",
+    "version": [
+      "1.48.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/ssize_1.48.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/ssize.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Gregory R. Warnes",
+        "email": "greg@random-technologies-llc.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:42Z",
+    "lastUpdate": "2024-11-25T15:12:10.035330Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "splineTimeR",
+    "description": "This package provides functions for differential gene expression analysis of gene expression time-course data. Natural cubic spline regression models are used. Identified genes may further be used for pathway enrichment analysis and/or the reconstruction of time dependent gene regulatory association networks.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/splineTimeR.html",
+    "biotoolsID": "splinetimer",
+    "biotoolsCURIE": "biotools:splinetimer",
+    "version": [
+      "1.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/splineTimeR_1.2.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/splineTimeR.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1371/journal.pone.0160791",
+        "pmid": "27505168",
+        "pmcid": "PMC4978405",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Herbert Braselmann",
+        "email": "braselm@helmholtz-muenchen.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:41Z",
+    "lastUpdate": "2024-11-25T15:12:08.726002Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "sigPathway",
+    "description": "Conducts pathway analysis by calculating the NT_k and NE_k statistics.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/sigPathway.html",
+    "biotoolsID": "sigpathway",
+    "biotoolsCURIE": "biotools:sigpathway",
+    "version": [
+      "1.42.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2497",
+            "term": "Pathway or network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.pnas.org/cgi/doi/10.1073/pnas.0506577102",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      },
+      {
+        "url": "http://www.chip.org/~ppark/Supplements/PNAS05.html",
+        "type": [
+          "Mirror"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/sigPathway_1.42.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/sigPathway.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": "25633503",
+        "pmcid": "PMC4509590",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Weil Lai",
+        "email": "wlai@alum.mit.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T15:02:39Z",
+    "lastUpdate": "2024-11-25T15:12:07.443696Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  }
+]

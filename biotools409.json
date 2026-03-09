@@ -1,0 +1,5775 @@
+[
+  {
+    "name": "t-SNE",
+    "description": "Data-driven characterization of molecular phenotypes across heterogeneous sample collections.\n\nScripts for t-SNE map generation, evaluation and sample remapping.\n\nDetailed User Guide: link. See use case examples for more information on usage in example dataset.\n\nQuality control using infoMeasures.R. Evaluation of method and parameter choices. At this step it is wise to verify that the separation of the samples (e.g. clusters in a t-SNE map) reflects biology and not the data provider. We recommend to use established molecular subtypes for the disease in question.",
+    "homepage": "https://github.com/systemsgenomics/t-sne.cancermaps",
+    "biotoolsID": "t-sne",
+    "biotoolsCURIE": "biotools:t-sne",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3935",
+            "term": "Dimensionality reduction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2429",
+            "term": "Mapping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0114",
+        "term": "Gene structure"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3325",
+        "term": "Rare diseases"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "C++",
+      "R"
+    ],
+    "license": null,
+    "collectionID": [
+      "Rare Disease"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/NAR/GKZ281",
+        "pmid": "31329928",
+        "pmcid": "PMC6648337",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Data-driven characterization of molecular phenotypes across heterogeneous sample collections",
+          "abstract": "\u00a9 2019 The Author(s) 2019. Published by Oxford University Press on behalf of Nucleic Acids Research.Existing large gene expression data repositories hold enormous potential to elucidate disease mechanisms, characterize changes in cellular pathways, and to stratify patients based on molecular profiles. To achieve this goal, integrative resources and tools are needed that allow comparison of results across datasets and data types. We propose an intuitive approach for data-driven stratifications of molecular profiles and benchmark our methodology using the dimensionality reduction algorithm t-distributed stochastic neighbor embedding (t-SNE) with multi-study and multi-platform data on hematological malignancies. Our approach enables assessing the contribution of biological versus technical variation to sample clustering, direct incorporation of additional datasets to the same low dimensional representation, comparison of molecular disease subtypes identified from separate t-SNE representations, and characterization of the obtained clusters based on pathway databases and additional data. In this manner, we performed an integrative analysis across multi-omics acute myeloid leukemia studies. Our approach indicated new molecular subtypes with differential survival and drug responsiveness among samples lacking fusion genes, including a novel myelodysplastic syndrome-like cluster and a cluster characterized with CEBPA mutations and differential activity of the S-adenosylmethionine-dependent DNA methylation pathway. In summary, integration across multiple studies can help to identify novel molecular disease subtypes and generate insight into disease biology.",
+          "date": "2019-07-26T00:00:00Z",
+          "citationCount": 7,
+          "authors": [
+            {
+              "name": "Mehtonen J."
+            },
+            {
+              "name": "Polonen P."
+            },
+            {
+              "name": "Hayrynen S."
+            },
+            {
+              "name": "Dufva O."
+            },
+            {
+              "name": "Lin J."
+            },
+            {
+              "name": "Liuksiala T."
+            },
+            {
+              "name": "Granberg K."
+            },
+            {
+              "name": "Lohi O."
+            },
+            {
+              "name": "Hautamaki V."
+            },
+            {
+              "name": "Nykter M."
+            },
+            {
+              "name": "Heinaniemi M."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Matti Nykter",
+        "email": "matti.nykter@tuni.fi",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Merja Hein\u00e4niemi",
+        "email": "merja.heinaniemi@uef.fi",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-0071-6802",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-20T10:59:30Z",
+    "lastUpdate": "2021-05-21T06:17:57Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SymMap",
+    "description": "An integrative database of traditional Chinese medicine enhanced by symptom mapping.\n\nSymMap integrates traditional Chinese medicine (TCM) with modern medicine (MM) through both internal molecular mechanism and external symptom mapping.\n\nIt contains 499 herbs registered in the Chinese pharmacopoeia with 19,595 ingredients, and 1,717 corresponding symptoms used in traditional Chinese medicine (TCM symtptom). Those TCM symptoms were rigorously mapped to 961 symptom terms used in modern medicine (MM symptom). Furthermore, SymMap collected associated targets (gene) and diseases for these herbs, either by symptom-disease associations, or by ingredient-target relationships. In total, 4,302 targets and 5,235 diseases were included in SymMap.",
+    "homepage": "http://www.symmap.org/",
+    "biotoolsID": "symmap",
+    "biotoolsCURIE": "biotools:symmap",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3625",
+            "term": "Relation extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2429",
+            "term": "Mapping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2421",
+            "term": "Database search"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3303",
+        "term": "Medicine"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3336",
+        "term": "Drug discovery"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0202",
+        "term": "Pharmacology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3325",
+        "term": "Rare diseases"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "Rare Disease"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/NAR/GKY1021",
+        "pmid": "30380087",
+        "pmcid": "PMC6323958",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SymMap: An integrative database of traditional Chinese medicine enhanced by symptom mapping",
+          "abstract": "\u00a9 2018 The Author(s).Recently, the pharmaceutical industry has heavily emphasized phenotypic drug discovery (PDD), which relies primarily on knowledge about phenotype changes associated with diseases. Traditional Chinese medicine (TCM) provides a massive amount of information on natural products and the clinical symptoms they are used to treat, which are the observable disease phenotypes that are crucial for clinical diagnosis and treatment. Curating knowledge of TCM symptoms and their relationships to herbs and diseases will provide both candidate leads and screening directions for evidence-based PDD programs. Therefore, we present SymMap, an integrative database of traditional Chinese medicine enhanced by symptom mapping. We manually curated 1717 TCM symptoms and related them to 499 herbs and 961 symptoms used in modern medicine based on a committee of 17 leading experts practicing TCM. Next, we collected 5235 diseases associated with these symptoms, 19 595 herbal constituents (ingredients) and 4302 target genes, and built a large heterogeneous network containing all of these components. Thus, SymMap integrates TCM with modern medicine in common aspects at both the phenotypic and molecular levels. Furthermore, we inferred all pairwise relationships among SymMap components using statistical tests to give pharmaceutical scientists the ability to rank and filter promising results to guide drug discovery. The SymMap database can be accessed at http://www.symmap.org/ and https://www.bioinfo.org/symmap.",
+          "date": "2019-01-08T00:00:00Z",
+          "citationCount": 70,
+          "authors": [
+            {
+              "name": "Wu Y."
+            },
+            {
+              "name": "Zhang F."
+            },
+            {
+              "name": "Yang K."
+            },
+            {
+              "name": "Fang S."
+            },
+            {
+              "name": "Bu D."
+            },
+            {
+              "name": "Li H."
+            },
+            {
+              "name": "Sun L."
+            },
+            {
+              "name": "Hu H."
+            },
+            {
+              "name": "Gao K."
+            },
+            {
+              "name": "Wang W."
+            },
+            {
+              "name": "Zhou X."
+            },
+            {
+              "name": "Zhao Y."
+            },
+            {
+              "name": "Chen J."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Xuezhong Zhou",
+        "email": "xzzhou@bjtu.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Yi Zhao",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Jianxin Chen",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-20T10:56:01Z",
+    "lastUpdate": "2021-05-21T06:12:36Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Wilcoxon rank-sum test and box plots for genes compounds etc in healthy vs. disease",
+    "description": "Does a Wilcoxon rank-sum test and creates box plot for genes etc  in healthy vs. disease individuals",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/47381-wilcoxon-rank-sum-test-and-box-plots-for-genes-compounds-etc-in-healthy-vs-disease",
+    "biotoolsID": "wilcoxon-rank-sum-test-boxplots-genes-compounds-healthy-disease",
+    "biotoolsCURIE": "biotools:wilcoxon-rank-sum-test-boxplots-genes-compounds-healthy-disease",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2943",
+            "term": "Box-Whisker plot plotting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3569",
+        "term": "Applied mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3570",
+        "term": "Pure mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/47381/versions/1/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Dr. Soumya Banerjee",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/2984868-dr-soumya-banerjee",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:57Z",
+    "lastUpdate": "2021-05-20T20:44:29Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SeqKNN",
+    "description": "Sequential KNN imputation method (SeqKNN) estimates missing values sequentially from the gene that has least missing rate.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/60128-sequential-knn-imputation-method",
+    "biotoolsID": "seqknn",
+    "biotoolsCURIE": "biotools:seqknn",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3557",
+            "term": "Imputation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/60128/versions/2/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Shujaat Khan",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/1695565-shujaat-khan",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:55Z",
+    "lastUpdate": "2021-05-20T20:42:10Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Unfolding protein in two states",
+    "description": "Applicable for thermal as well as chemical denaturation of protein",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/42849-unfolding-protein-in-two-states",
+    "biotoolsID": "unfolding-protein-two-states",
+    "biotoolsCURIE": "biotools:unfolding-protein-two-states",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0408",
+            "term": "Protein globularity prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0430",
+            "term": "CpG island and isochore detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3755",
+            "term": "PTM localisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3306",
+        "term": "Biophysics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3292",
+        "term": "Biochemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/42849/versions/1/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Rohan Dandage",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/3720417-rohan-dandage",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:52Z",
+    "lastUpdate": "2021-05-20T20:39:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Automatic objective neuronal spike detection",
+    "description": "Automatic objective neuronal spike detection for electrophys. measurements.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/55227-automatic-objective-neuronal-spike-detection",
+    "biotoolsID": "automatic-objective-neuronal-spike-detection",
+    "biotoolsCURIE": "biotools:automatic-objective-neuronal-spike-detection",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3450",
+            "term": "Neurite measurement"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3304",
+        "term": "Neurobiology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Jarno Tanskanen",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/1429114-jarno-tanskanen",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:48Z",
+    "lastUpdate": "2021-05-20T20:36:32Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Nuclear Medicine Calculator",
+    "description": "It is a simple decay calculator with most of the nuclear medicine isotopes.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/25141-nuclear-medicine-calculator",
+    "biotoolsID": "nuclear-medicine-calculator",
+    "biotoolsCURIE": "biotools:nuclear-medicine-calculator",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3632",
+            "term": "Isotopic distributions calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3306",
+        "term": "Biophysics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3303",
+        "term": "Medicine"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/25141/versions/2/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Omer Demirkaya",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/10689-omer-demirkaya",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:46Z",
+    "lastUpdate": "2021-05-20T20:33:54Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Hyperspectral CARS Image Analysis",
+    "description": "Hyperspectral CARS microscopy and spectroscopy toolbox",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/47862-hyperspectral-cars-image-analysis",
+    "biotoolsID": "hyperspectral-cars-image-analysis",
+    "biotoolsCURIE": "biotools:hyperspectral-cars-image-analysis",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3552",
+            "term": "Microscope image visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/47862/versions/2/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Rajeev Yadav",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/2819947-rajeev-yadav",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:43Z",
+    "lastUpdate": "2021-05-20T20:30:16Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "thresholdLikelihood",
+    "description": "Computes likelihood of a phylogenetic tree under the Threshold model of Wright and Fisher.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/55002-thresholdlikelihood-m",
+    "biotoolsID": "thresholdlikelihood",
+    "biotoolsCURIE": "biotools:thresholdlikelihood",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0324",
+            "term": "Phylogenetic analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0282",
+            "term": "Genetic mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0084",
+        "term": "Phylogeny"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3055",
+        "term": "Quantitative genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://arxiv.org/abs/1512.00890",
+        "type": [
+          "Other"
+        ],
+        "note": "Publication"
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "David Bryant",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/4441980-david-bryant",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:41Z",
+    "lastUpdate": "2021-05-20T20:28:48Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "(AU)ROC(CH)",
+    "description": "Receiver Operating Characteristic curve with convex hull, plus areas under ROC and ROCCH.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/22641-au-roc-ch",
+    "biotoolsID": "aurocch",
+    "biotoolsCURIE": "biotools:aurocch",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/22641/versions/2/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Ged Ridgway",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/458680-ged-ridgway",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:40Z",
+    "lastUpdate": "2021-05-20T20:26:44Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Hodgkin-Huxley Model",
+    "description": "This is a simulation of Hodgkin-Huxley equations using simulink blocks.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/19669-hodgkin-huxley-model",
+    "biotoolsID": "hodgkin-huxley-model",
+    "biotoolsCURIE": "biotools:hodgkin-huxley-model",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3304",
+        "term": "Neurobiology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3374",
+        "term": "Biotherapeutics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/19669/versions/1/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Murat Saglam",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/1287788-murat-saglam",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:36Z",
+    "lastUpdate": "2021-05-20T20:24:59Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "BAIL FDA",
+    "description": "Open source code for calculating bioaeosol deposition in lungs",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/47868-bail_fda_ver_beta_2014-m",
+    "biotoolsID": "bail-fda",
+    "biotoolsCURIE": "biotools:bail-fda",
+    "version": [
+      "beta 2014"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Deposition"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/47868/versions/3/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1080/02786826.2014.975334",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Enhancement of ICRP's lung deposition model for pathogenic bioaerosols",
+          "abstract": "\u00a9 This article not subject to United States copyright law.Terrorist attacks using pathogenic bioaerosols pose a significant public-health threat. Modeling the risk associated with such attacks is valuable from the standpoint of disaster preparedness. To attain greater flexibility in bioterrorism risk modeling, we have developed an open-source lung deposition code based on the International Committee for Radiological Protection (ICRP) Publication 66 (ICRP 1994). This article describes modifications to ICRP's lung deposition model to fit the bioaerosol context and discusses the impact of exposure from a few monodisperse pathogenic toxins such as botulinum toxin, influenza virus, and Bacillus anthracis to infants and adults. As most existing commercial lung deposition codes are not open-source, this code provides users a platform template that can be modified to meet their needs.",
+          "date": "2014-01-01T00:00:00Z",
+          "citationCount": 19,
+          "authors": [
+            {
+              "name": "Guha S."
+            },
+            {
+              "name": "Hariharan P."
+            },
+            {
+              "name": "Myers M.R."
+            }
+          ],
+          "journal": "Aerosol Science and Technology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Suvajyoti Guha",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/4191343-suvajyoti-guha",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:32Z",
+    "lastUpdate": "2021-05-20T20:21:25Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "App Builder for SimBiology Models",
+    "description": "Tool to automate the process of creating standalone, model-exploration apps for SimBiology model",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/43832-app-builder-for-simbiology-models",
+    "biotoolsID": "app-builder-simbiology-models",
+    "biotoolsCURIE": "biotools:app-builder-simbiology-models",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2259",
+        "term": "Systems biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/43832/versions/2/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Fulden Buyukozturk",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/4222845-fulden-buyukozturk",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:34Z",
+    "lastUpdate": "2021-05-20T20:17:25Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Model Debugger for SimBiology",
+    "description": "The Model Debugger for SimBiology lets you analyze model responses, model structure, and expressions during simulations.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/74371-model-debugger-for-simbiology",
+    "biotoolsID": "model-debugger-simbiology",
+    "biotoolsCURIE": "biotools:model-debugger-simbiology",
+    "version": [
+      "1.0.2"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/MathWorks-SimBiology/ModelDebugger",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/MathWorks-SimBiology/ModelDebugger/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/0569f807-d466-4367-9400-a690032e7a81/187deed3-fa65-4700-840e-2c1e34ad00da/images/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Florian Augustin",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/9017782-florian-augustin",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:31Z",
+    "lastUpdate": "2021-05-20T20:13:56Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Deep Vessel Tracking",
+    "description": "Automatically segments 2D retinal vessels using N4 fields, CNN, and probabilistic vessel tracking",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/54238-deep-vessel-tracking-a-generalized-probabilistic-approach-via-deep-learning",
+    "biotoolsID": "deep-vessel-tracking",
+    "biotoolsCURIE": "biotools:deep-vessel-tracking",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/54238/versions/3/screenshot.PNG",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Aaron Wu",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/6292140-aaron-wu",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:29Z",
+    "lastUpdate": "2021-05-20T20:10:26Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "CMorph",
+    "description": "CMorph is a script tracking algorithm for cell motion and morphology.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/21788-cmorph",
+    "biotoolsID": "cmorph",
+    "biotoolsCURIE": "biotools:cmorph",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/21788/versions/2/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Brian Schmidt",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/1034279-brian-schmidt",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:27Z",
+    "lastUpdate": "2021-05-20T20:08:09Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Disease detection in animals",
+    "description": "A complete GUI for disease detection in animals using color channel extraction.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/73332-disease-detection-in-animals-using-color-channel-extraction",
+    "biotoolsID": "disease-detection-animals",
+    "biotoolsCURIE": "biotools:disease-detection-animals",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3500",
+        "term": "Zoology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "muhammad bilal",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/13480383-muhammad-bilal",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:25Z",
+    "lastUpdate": "2021-05-20T20:06:00Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Systems Biology Tool Box ODE Generator",
+    "description": "Utility to generate ODEs from and xml file generated by sbiodesktop",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/17998-systems-biology-tool-box-ode-generator",
+    "biotoolsID": "systems-biology-toolbox-ode-generator",
+    "biotoolsCURIE": "biotools:systems-biology-toolbox-ode-generator",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2259",
+        "term": "Systems biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3374",
+        "term": "Biotherapeutics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Ilya Chorny",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/852532-ilya-chorny",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:23Z",
+    "lastUpdate": "2021-05-20T20:02:50Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PCRefficiency",
+    "description": "Set the Efficiency of a RT-PCR to use in the relative quantification of transcripts.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/20887-pcrefficiency",
+    "biotoolsID": "pcrefficiency",
+    "biotoolsCURIE": "biotools:pcrefficiency",
+    "version": [
+      "2.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0314",
+            "term": "Gene expression profiling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3314",
+        "term": "Chemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/dnafinder/pcreff",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/dnafinder/pcreff/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Giuseppe Cardillo",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/870394-giuseppe-cardillo",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:21Z",
+    "lastUpdate": "2021-05-20T20:01:27Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Cardiac Ischemia",
+    "description": "Software for semi-automatic segmentation of cardiac ischemia tissues from histological images.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/66902-cardiac-ischemia",
+    "biotoolsID": "cardiac-ischemia",
+    "biotoolsCURIE": "biotools:cardiac-ischemia",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/66902/versions/1/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Jiri Chmelik",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/4250016-jiri-chmelik",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:19Z",
+    "lastUpdate": "2021-05-20T19:58:24Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "LogliveplotCOVID19",
+    "description": "Coronavirus Tracker - Log Live-Map of Spread",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/74991-logliveplotcovid19",
+    "biotoolsID": "logliveplotcovid19",
+    "biotoolsCURIE": "biotools:logliveplotcovid19",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3755",
+            "term": "PTM localisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/cda5419e-84f2-43f1-8e07-24e3c17aa5db/f7361b8d-079b-416f-9ee6-61e91c9c24ef/images/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Lateef Adewale Kareem",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/2376472-lateef-adewale-kareem",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:18Z",
+    "lastUpdate": "2021-05-20T19:56:25Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Scale-Space Vessel Tracing",
+    "description": "Tracing of the centrelines of microvasculature using a scale-space algorithm",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/67933-scale-space-vessel-tracing-implementation-of-lindeberg-s-algorithms",
+    "biotoolsID": "scale-space-vessel-tracing",
+    "biotoolsCURIE": "biotools:scale-space-vessel-tracing",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/reyesaldasoro/Scale-Space-Vessel-Tracing",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/reyesaldasoro/Scale-Space-Vessel-Tracing/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/67933/versions/2/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Constantino Carlos Reyes-Aldasoro",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/4883979-constantino-carlos-reyes-aldasoro",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:16Z",
+    "lastUpdate": "2021-05-20T19:54:07Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "CT ring removal",
+    "description": "MATLAB mex function to filter ring artifacts from reconstructed CT images",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/64189-ct-ring-removal-brun-et-al-2009",
+    "biotoolsID": "ct-ring-removal",
+    "biotoolsCURIE": "biotools:ct-ring-removal",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3452",
+        "term": "Tomography"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/64189/versions/1/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "franzpx125",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/7706042-franzpx125",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:13Z",
+    "lastUpdate": "2021-05-20T19:45:16Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Reitna Blood Vessel Segmentation",
+    "description": "Segmentation of retina image to extract complex structure of blood vessel",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/72118-reitna-blood-vessel-segmentation",
+    "biotoolsID": "reitna-blood-vessel-segmentation",
+    "biotoolsCURIE": "biotools:reitna-blood-vessel-segmentation",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://medium.com/@gautamkumarjaiswal/retina-blood-vessel-segmentation-using-matlab-ce5cfd1fa974",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/gautamkumarjaiswal/reitna-segmentation",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/gautamkumarjaiswal/reitna-segmentation/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/de240fb1-ada6-4445-9ec1-354db075dcff/8c702c7a-8e07-471e-84c3-c3850106b9b9/images/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Gautam Kumar",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/6811858-gautam-kumar",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:11Z",
+    "lastUpdate": "2021-05-20T19:43:48Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "frcoloc",
+    "description": "Colocalization of Fluorescence and Raman Microscopic Images for Training Data Collection",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/46608-frcoloc",
+    "biotoolsID": "frcoloc",
+    "biotoolsCURIE": "biotools:frcoloc",
+    "version": [
+      "1.6.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3214",
+            "term": "Spectral analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0593",
+        "term": "NMR"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0153",
+        "term": "Lipids"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/46608/versions/8/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "http://www2.rz.rub.de:8234/imperia/md/content/pure/supplement.zip",
+        "type": "Other",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1039/C4AN02153C",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Colocalization of fluorescence and Raman microscopic images for the identification of subcellular compartments: A validation study",
+          "abstract": "\u00a9 The Royal Society of Chemistry 2015.A major promise of Raman microscopy is the label-free detailed recognition of cellular and subcellular structures. To this end, identifying colocalization patterns between Raman spectral images and fluorescence microscopic images is a key step to annotate subcellular components in Raman spectroscopic images. While existing approaches to resolve subcellular structures are based on fluorescence labeling, we propose a combination of a colocalization scheme with subsequent training of a supervised classifier that allows label-free resolution of cellular compartments. Our colocalization scheme unveils statistically significant overlapping regions by identifying correlation between the fluorescence color channels and clusters from unsupervised machine learning methods like hierarchical cluster analysis. The colocalization scheme is used as a pre-selection to gather appropriate spectra as training data. These spectra are used in the second part as training data to establish a supervised random forest classifier to automatically identify lipid droplets and nucleus. We validate our approach by examining Raman spectral images overlaid with fluorescence labelings of different cellular compartments, indicating that specific components may indeed be identified label-free in the spectral image. A Matlab implementation of our colocalization software is available at http://www.mathworks.de/matlabcentral/fileexchange/46608-frcoloc.",
+          "date": "2015-04-07T00:00:00Z",
+          "citationCount": 19,
+          "authors": [
+            {
+              "name": "Krauss S.D."
+            },
+            {
+              "name": "Petersen D."
+            },
+            {
+              "name": "Niedieker D."
+            },
+            {
+              "name": "Fricke I."
+            },
+            {
+              "name": "Freier E."
+            },
+            {
+              "name": "El-Mashtoly S.F."
+            },
+            {
+              "name": "Gerwert K."
+            },
+            {
+              "name": "Mosig A."
+            }
+          ],
+          "journal": "Analyst"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Sascha D. Krau\u00df",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/3172531-sascha-d-krauss",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:09Z",
+    "lastUpdate": "2021-05-20T19:42:07Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Novel Method for Determining Symmetry of Skin Lesions using the Jaccard Index",
+    "description": "This Script is useful in finding symmetry lines in Skin Lesions with extensions to any binary masks.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/50903-novel-method-for-determining-symmetry-of-skin-lesions-using-the-jaccard-index",
+    "biotoolsID": "skin-lesions-symmetry-determiner",
+    "biotoolsCURIE": "biotools:skin-lesions-symmetry-determiner",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://nl.mathworks.com/matlabcentral/fileexchange/50872-function-for-counting-colors-in-a-skin-lesion",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/50903/versions/7/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Tyler Coye",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/6148979-tyler-coye",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:05Z",
+    "lastUpdate": "2021-05-20T19:34:14Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Generalized RAS",
+    "description": "Matrix balancing/updating/estimation using the Generalized RAS approach.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/43231-generalized-ras-matrix-balancing-updating-biproportional-method",
+    "biotoolsID": "generalized-ras",
+    "biotoolsCURIE": "biotools:generalized-ras",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Umed Temurshoev",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/3890797-umed-temurshoev",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:56:02Z",
+    "lastUpdate": "2021-05-20T19:31:53Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "EMBLRead",
+    "description": "A modified version of EMBLRead for Reading a EMBL file into a Matlab structure much faster",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/15909-emblread",
+    "biotoolsID": "emblread",
+    "biotoolsCURIE": "biotools:emblread",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3374",
+        "term": "Biotherapeutics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Xindong Song",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/1078892-xindong-song",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:59Z",
+    "lastUpdate": "2021-05-20T19:24:59Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Blood Glucose Model for Insulin Control",
+    "description": "A blood glucose model of type-1 diabetics.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/13554-blood-glucose-model-for-insulin-control",
+    "biotoolsID": "blood-glucose-model-insulin-control",
+    "biotoolsCURIE": "biotools:blood-glucose-model-insulin-control",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "John Hedengren",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/895382-john-hedengren",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:58Z",
+    "lastUpdate": "2021-05-20T19:21:23Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "t-test and box plots for genes compounds etc in healthy vs. disease",
+    "description": "Does a t-test and creates box plots for genes/compounds in healthy vs. disease individuals",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/47373-t-test-and-box-plots-for-genes-compounds-etc-in-healthy-vs-disease",
+    "biotoolsID": "t-test-boxplots-genes-compounds-healthy-disease",
+    "biotoolsCURIE": "biotools:t-test-boxplots-genes-compounds-healthy-disease",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2943",
+            "term": "Box-Whisker plot plotting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3569",
+        "term": "Applied mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3570",
+        "term": "Pure mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/47373/versions/1/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Dr. Soumya Banerjee",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/2984868-dr-soumya-banerjee",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:53Z",
+    "lastUpdate": "2021-05-20T19:17:11Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PORTS (The PET Oncology Radiomics Test Suite) 3D",
+    "description": "The PET Oncology Radiomics Test Suite is a set of functions for computing many standard image texture metrics for 3D image volumes. The functions are fast, and have been verified against the publications from which they are derived. Arbitrary ROIs can be used for texture metric computation, simply supply a 3D binary mask. Texture metrics include Histogram-based metrics, Gray Level Co-Occurance Matrix (Haralick), Neighborhood Graytone Difference Matrix, and Size Zone Matrix calculations.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/55587-ports-3d-image-texture-metric-calculation-package",
+    "biotoolsID": "ports-3d",
+    "biotoolsCURIE": "biotools:ports-3d",
+    "version": [
+      "1.1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3306",
+        "term": "Biophysics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3452",
+        "term": "Tomography"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Larry Pierce",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/1889151-larry-pierce",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:51Z",
+    "lastUpdate": "2021-05-20T19:14:13Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GaussKern2D",
+    "description": "Fast 2-dimensional Gaussian kernel generator",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/53536-gausskern2d-width-height-s",
+    "biotoolsID": "gausskern2d",
+    "biotoolsCURIE": "biotools:gausskern2d",
+    "version": [
+      "1.12.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/53536/versions/5/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Nils Persson",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/6096517-nils-persson",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:45Z",
+    "lastUpdate": "2021-05-20T19:10:56Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ParseFiles-GoFiles",
+    "description": "Function goal is to parse TAB delimited Gene Ontology [GO] file and return GO structure",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/66451-mayagalili-parsefiles-gofiles",
+    "biotoolsID": "parsefiles-gofiles",
+    "biotoolsCURIE": "biotools:parsefiles-gofiles",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_1812",
+            "term": "Parsing"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/MayaGalili/ParseFiles-GoFiles",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/MayaGalili/ParseFiles-GoFiles/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://downloads.yeastgenome.org/curation/literature/go_slim_mapping.tab",
+        "type": "Other",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Maya Galili",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/9602890-maya-galili",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:41Z",
+    "lastUpdate": "2021-05-20T19:05:27Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Renin-Angiotensin-System (RAS) model for SimBiology",
+    "description": "Provides a SimBiology model implementation of the Renin-Angiotensin-System.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/37759-renin-angiotensin-system-ras-model-for-simbiology",
+    "biotoolsID": "ras-model-simbiology",
+    "biotoolsCURIE": "biotools:ras-model-simbiology",
+    "version": [
+      "1.2.0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3928",
+            "term": "Pathway analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2259",
+        "term": "Systems biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3379",
+        "term": "Preclinical and clinical studies"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/37759/versions/4/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1007/978-1-4419-7415-0_20",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Using a systems biology approach to explore hypotheses underlying clinical diversity of the renin angiotensin system and the response to antihypertensive therapies",
+          "abstract": "In this chapter, we discuss how a systems biology approach can be used in drug development, by presenting an example of building and parameterizing a model of the renin angiotensin system (RAS) pathway. The RAS plays a pivotal role in regulating blood pressure (BP) and kidney function. We introduce a mathematical representation of the pathway in the systemic circulation and describe how we derived the parameters of the model from available clinical measurements and inferences about the homeostatic nature of the physiological system. The chapter includes a brief introduction to the implementation of RASmodulating therapies, model validation and variability at the pathway level. The chapter also describes the process of extending the model from the systemic circulation to the kidney and the process by which the two models were connected. The work presented here is part of one regulatory pathway in a larger physiological model of BP regulation and renal function (in both healthy and disease states) that is used to generate and test hypotheses of the underlying physiology to investigate a range of clinical scenarios. \u00a9 American Association of Pharmaceutical Scientists 2011.",
+          "date": "2011-01-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [
+            {
+              "name": "Lo A."
+            },
+            {
+              "name": "Beh J."
+            },
+            {
+              "name": "de Leon H."
+            },
+            {
+              "name": "Hallow M.K."
+            },
+            {
+              "name": "Ramakrishna R."
+            },
+            {
+              "name": "Rodrigo M."
+            },
+            {
+              "name": "Sarkar A."
+            },
+            {
+              "name": "Sarangapani R."
+            },
+            {
+              "name": "Georgieva A."
+            }
+          ],
+          "journal": "AAPS Advances in the Pharmaceutical Sciences Series"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Sven Mesecke",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/2592600-sven-mesecke",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:39Z",
+    "lastUpdate": "2021-05-20T19:02:40Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Segshow_3D",
+    "description": "Segshow_3D is the visualization GUI which shows cell segmentation result in 3D view",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/59878-cell-3d-segmentation-display-gui",
+    "biotoolsID": "segshow_3d",
+    "biotoolsCURIE": "biotools:segshow_3d",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": "MIT",
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/George-wu509/Cell-3D-segmentation-display-GUI",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/George-wu509/Cell-3D-segmentation-display-GUI/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/59878/versions/1/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Tzu-Ching Wu",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/2382708-tzu-ching-wu",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:37Z",
+    "lastUpdate": "2021-05-20T18:58:58Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "OpenBreast",
+    "description": "Breast image processing",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/71615-openbreast",
+    "biotoolsID": "openbreast",
+    "biotoolsCURIE": "biotools:openbreast",
+    "version": [
+      "1.0.5"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3070",
+        "term": "Biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": "BSD-2-Clause",
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/spertuz/openbreast",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/spertuz/openbreast/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/e652fef6-7209-4acf-a3a8-a6588f5ecc05/0572e543-35c7-458a-9f75-e8710f0bbe4e/images/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Said Pertuz",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/627153-said-pertuz",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:35Z",
+    "lastUpdate": "2021-05-20T18:55:24Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "FRETSCAL",
+    "description": "For the FRET analysis of images of yeast cells labeled with YFP and CFP.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/29966-fretscal",
+    "biotoolsID": "fretscal",
+    "biotoolsCURIE": "biotools:fretscal",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3552",
+            "term": "Microscope image visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/29966/versions/1/screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Eric Muller",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/754634-eric-muller",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:31Z",
+    "lastUpdate": "2021-05-20T18:51:17Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Cell Segmentation - SEG-SELF Method",
+    "description": "Region based method for segmenting and splitting images of cells in an unsupervised manner.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/67313-cell-segmentation-seg-self-method",
+    "biotoolsID": "cell-segmentation-seg-self",
+    "biotoolsCURIE": "biotools:cell-segmentation-seg-self",
+    "version": [
+      "1.0.0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3359",
+            "term": "Splitting"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/a9aff20c-ede5-4d21-86ae-2f7b22de0108/1b98255d-4e85-4257-acb1-16104327a488/images/screenshot.gif",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Costas Panagiotakis",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/615630-costas-panagiotakis",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:29Z",
+    "lastUpdate": "2021-05-20T18:49:38Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Extraction Yield",
+    "description": "Function for calculating the extracted drug fraction in liquid-liquid extraction",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/57151-extraction-yield",
+    "biotoolsID": "extraction-yield",
+    "biotoolsCURIE": "biotools:extraction-yield",
+    "version": [
+      "2.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3314",
+        "term": "Chemistry"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/mlc-downloads/downloads/submissions/57151/versions/3/screenshot.png",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Joris Meurs",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/6269989-joris-meurs",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:27Z",
+    "lastUpdate": "2021-05-20T18:47:44Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Import SBML file with function definitions into SimBiology",
+    "description": "Functions to import SBML files containing function definitions into SimBiology.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/51551-import-sbml-file-with-function-definitions-into-simbiology",
+    "biotoolsID": "simbiology-sbml-importer",
+    "biotoolsCURIE": "biotools:simbiology-sbml-importer",
+    "version": [
+      "1.1.0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2259",
+        "term": "Systems biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Jeremy Huard",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/4660210-jeremy-huard",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:26Z",
+    "lastUpdate": "2021-05-20T18:46:34Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Process Cell Images",
+    "description": "This program 1) converts fluorescent images to black and white, 2) removes insignificant objects, and 3) removes glare. The program is optimized for minicell image analysis.",
+    "homepage": "https://www.mathworks.com/matlabcentral/fileexchange/44119-process-cell-images",
+    "biotoolsID": "process-cell-images",
+    "biotoolsCURIE": "biotools:process-cell-images",
+    "version": [
+      "1.0.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3344",
+        "term": "Biomedical science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0108",
+        "term": "Protein expression"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [
+      "MATLAB",
+      "File Exchange"
+    ],
+    "maturity": null,
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://www.mathworks.com//matlabcentral/images/default_screenshot.jpg",
+        "type": "Screenshot",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "UVa iGem",
+        "email": null,
+        "url": "https://www.mathworks.com/matlabcentral/profile/4751557-uva-igem",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-05-05T10:55:24Z",
+    "lastUpdate": "2021-05-20T18:45:17Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Transport classification database (TCDB)",
+    "description": "A comprehensive IUBMB approved classification system for membrane transport proteins known as the Transporter Classification (TC) system. The TC system is analogous to the Enzyme Commission (EC) system for classification of enzymes, but incorporates phylogenetic information additionally.",
+    "homepage": "http://www.tcdb.org/",
+    "biotoolsID": "tcdb",
+    "biotoolsCURIE": "biotools:tcdb",
+    "version": [],
+    "otherID": [
+      {
+        "value": "RRID:SCR_004490",
+        "type": "rrid",
+        "version": null
+      }
+    ],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2756",
+              "term": "TCID"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1277",
+              "term": "Protein features"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0820",
+        "term": "Membrane and lipoproteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0623",
+        "term": "Gene and protein families"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "DRCAT"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.tcdb.org/faq.php",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkt1097",
+        "pmid": "24225317",
+        "pmcid": "PMC3964967",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "The transporter classification database",
+          "abstract": "The Transporter Classification Database (TCDB; http://www.tcdb.org) serves as a common reference point for transport protein research. The database contains more than 10 000 non-redundant proteins that represent all currently recognized families of transmembrane molecular transport systems. Proteins in TCDB are organized in a five level hierarchical system, where the first two levels are the class and subclass, the second two are the family and subfamily, and the last one is the transport system. Superfamilies that contain multiple families are included as hyperlinks to the five tier TC hierarchy. TCDB includes proteins from all types of living organisms and is the only transporter classification system that is both universal and recognized by the International Union of Biochemistry and Molecular Biology. It has been expanded by manual curation, contains extensive text descriptions providing structural, functional, mechanistic and evolutionary information, is supported by unique software and is interconnected to many other relevant databases. TCDB is of increasing usefulness to the international scientific community and can serve as a model for the expansion of database technologies. This manuscript describes an update of the database descriptions previously featured in NAR database issues. \u00a9 2013 The Author(s). Published by Oxford University Press.",
+          "date": "2014-01-01T00:00:00Z",
+          "citationCount": 277,
+          "authors": [
+            {
+              "name": "Saier M.H."
+            },
+            {
+              "name": "Reddy V.S."
+            },
+            {
+              "name": "Tamang D.G."
+            },
+            {
+              "name": "Vastermark A."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "DRCAT",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Documentor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Prof. Milton H. Saier, Jr",
+        "email": "msaier@ucsd.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "DRCAT",
+    "additionDate": "2015-10-09T17:25:50Z",
+    "lastUpdate": "2021-05-20T10:15:26Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TB Portals",
+    "description": "Prediction of multiple drug resistant pulmonary tuberculosis against drug sensitive pulmonary tuberculosis by CT nodular consolidation sign.\n\nInternational partnership for clinical informatics.\n\nand advanced research in tuberculosis.\n\nLeveraging clinical, genomic, and imaging data.",
+    "homepage": "https://tbportals.niaid.nih.gov",
+    "biotoolsID": "TB_Portals",
+    "biotoolsCURIE": "biotools:TB_Portals",
+    "version": [],
+    "otherID": [
+      {
+        "value": "RRID:SCR_016594",
+        "type": "rrid",
+        "version": null
+      }
+    ],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Bioinformatics portal",
+      "Database portal",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3063",
+        "term": "Medical informatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3324",
+        "term": "Infectious disease"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/833954",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.1016/J.MEEGID.2019.104137",
+        "pmid": "31838261",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Comparative analysis of genomic variability for drug-resistant strains of Mycobacterium tuberculosis: The special case of Belarus",
+          "abstract": "\u00a9 2019Mycobacterium tuberculosis (M.tb) is the leading cause of death from an infectious disease. Drug resistant tuberculosis (DR-TB) threatens to exacerbate challenges in diagnostics and treatment. It is important to monitor strains circulating in countries with heavy burden of DR-TB, to make informed decisions about treatment, and because in these countries there is an elevated probability that DR-TB may advance to the totally drug resistant form. The TB Portals Program (TBPP, https://TBPortals.niaid.nih.gov) formed a global network of participating institutions and hospitals collecting and analyzing de-identified clinical, imaging and socioeconomic data, augmenting these with genomic sequencing results. TB Portals database includes complete M.tb genomes, with the information about spoligotypes, strains, and genomic variants related to drug resistance. Within the framework of TB Portals, we created Data Exploration Portal (DEPOT), to facilitate visualization and statistical analysis of user-defined cohorts from the entire TB Portals database. A continuing TB Portals research objective is to actively monitor and examine genomic variability that may account for observed differences in DR-TB incident rates and/or difficulties with diagnosis and treatment. Our analysis identified that several genomic variants implicated in drug resistance or improved fitness of the pathogen, were significantly more frequent in M.tb strains circulating in Belarus in comparison with other countries. Further studies are necessary to reveal whether the corresponding genomic variants may explain unusually high burden of drug-resistant M.tb in Belarus and suggest improvements for diagnostic and drug therapies.",
+          "date": "2020-03-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [
+            {
+              "name": "Gabrielian A."
+            },
+            {
+              "name": "Engle E."
+            },
+            {
+              "name": "Harris M."
+            },
+            {
+              "name": "Wollenberg K."
+            },
+            {
+              "name": "Glogowski A."
+            },
+            {
+              "name": "Long A."
+            },
+            {
+              "name": "Hurt D.E."
+            },
+            {
+              "name": "Rosenthal A."
+            }
+          ],
+          "journal": "Infection, Genetics and Evolution"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "Pub2Tools",
+    "additionDate": "2020-01-14T09:45:16Z",
+    "lastUpdate": "2021-05-20T09:54:54Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Tandem splice site database (TassDB)",
+    "description": "This tool stores extensive data about alternative splice events at GYNGYN donors and NAGNAG acceptors.",
+    "homepage": "http://www.tassdb.info/",
+    "biotoolsID": "tassdb",
+    "biotoolsCURIE": "biotools:tassdb",
+    "version": [],
+    "otherID": [
+      {
+        "value": "RRID:SCR_007961",
+        "type": "rrid",
+        "version": null
+      }
+    ],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1026",
+              "term": "Gene symbol"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1276",
+              "term": "Nucleic acid features"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3511",
+        "term": "Nucleic acid sites, features and motifs"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0114",
+        "term": "Gene structure"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "SQL"
+    ],
+    "license": null,
+    "collectionID": [
+      "DRCAT"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://gen100.imb-jena.de/TassDB2/TassDB2_manual_lite_110210.pdf",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkl762",
+        "pmid": "17142241",
+        "pmcid": "PMC1669710",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "TassDB: A database of alternative tandem splice sites",
+          "abstract": "Subtle alternative splice events at tandem splice sites are frequent in eukaryotes and substantially increase the complexity of transcriptomes and proteomes. We have developed a relational database, TassDB (TAndem Splice Site DataBase), which stores extensive data about alternative splice events at GYNGYN donors and NAGNAG acceptors. These splice events are of subtle nature since they mostly result in the insertion/deletion of a single amino acid or the substitution of one amino acid by two others. Currently, TassDB contains 114 554 tandem splice sites of eight species, 5209 of which have EST/mRNA evidence for alternative splicing. In addition, human SNPs that affect NAGNAG acceptors are annotated. The database provides a user-friendly interface to search for specific genes or for genes containing tandem splice sites with specific features as well as the possibility to download large datasets. This database should facilitate further experimental studies and large-scale bioinformatics analyses of tandem splice sites. The database is available at http://helios.informatik.uni-freiburg.de/TassDB/. \u00a9 2007 Oxford University Press.",
+          "date": "2007-01-01T00:00:00Z",
+          "citationCount": 26,
+          "authors": [
+            {
+              "name": "Hiller M."
+            },
+            {
+              "name": "Nikolajewa S."
+            },
+            {
+              "name": "Huse K."
+            },
+            {
+              "name": "Szafranski K."
+            },
+            {
+              "name": "Rosenstiel P."
+            },
+            {
+              "name": "Schuster S."
+            },
+            {
+              "name": "Backofen R."
+            },
+            {
+              "name": "Platzer M."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "DRCAT",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Documentor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Placeholder",
+        "email": "TassDB2@tassdb.info",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Klaus Huse",
+        "email": null,
+        "url": null,
+        "orcidid": "http://orcid.org/0000-0003-3854-1884",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "DRCAT",
+    "additionDate": "2015-10-09T16:50:05Z",
+    "lastUpdate": "2021-05-20T09:47:13Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TAGS",
+    "description": "Time-series Analysis for Gene Set analyses gene set enrichment for expression time series, which can incorporate existing knowledge and analyze the dynamic property of a group of genes that have functional or structural associations.",
+    "homepage": "http://bioinfo.au.tsinghua.edu.cn/software/TAGS/",
+    "biotoolsID": "tags",
+    "biotoolsCURIE": "biotools:tags",
+    "version": [],
+    "otherID": [
+      {
+        "value": "RRID:SCR_004294",
+        "type": "rrid",
+        "version": null
+      }
+    ],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3501",
+            "term": "Enrichment analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3501",
+            "term": "Enrichment"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/tags-gene-set-enrichment-analysis-expression-time-series.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://bioinfo.au.tsinghua.edu.cn/software/TAGS/TAGS_man.doc",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://bioinfo.au.tsinghua.edu.cn/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:13:28Z",
+    "lastUpdate": "2021-05-20T09:45:13Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "POTAMOS",
+    "description": "Post-Translational Modifications Mass Spectrometry Calculator is a free web application that simplifies mass spectrometry calculations for post-translationally modified (PTM) proteins. The application is able to calculate: a) the kind, the number and the combinations of  possible PTMs for a  peptide or protein sequence and the corresponding mass, b) the charge of a peptide, protein or protein fragment in  their modified or  unmodified state, c) the protein fragments produced upon proteolytic cleavage of PTM modified proteins and their masses. A particular focus is on PTM-modified histones. A histone variant browser is included in the web application. It could be useful in analysis of mass-spec data for epigenetically  modified histones and other proteins.",
+    "homepage": "https://potamos.med.uoi.gr/",
+    "biotoolsID": "potamos",
+    "biotoolsCURIE": "biotools:potamos",
+    "version": [
+      "v2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3645",
+            "term": "PTM identification"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2044",
+              "term": "Sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3307",
+        "term": "Computational biology"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://potamos.med.uoi.gr/Manual.php",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1016/j.compbiomed.2014.10.002",
+        "pmid": "25450216",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "POTAMOS mass spectrometry calculator: Computer aided mass spectrometry to the post-translational modifications of proteins. A focus on histones",
+          "abstract": "\u00a9 2014 Elsevier Ltd.Mass spectrometry is a widely used technique for protein identification and it has also become the method of choice in order to detect and characterize the post-translational modifications (PTMs) of proteins. Many software tools have been developed to deal with this complication. In this paper we introduce a new, free and user friendly online software tool, named POTAMOS Mass Spectrometry Calculator, which was developed in the open source application framework Ruby on Rails. It can provide calculated mass spectrometry data in a time saving manner, independently of instrumentation. In this web application we have focused on a well known protein family of histones whose PTMs are believed to play a crucial role in gene regulation, as suggested by the so called \"histone code\" hypothesis. The PTMs implemented in this software are: methylations of arginines and lysines, acetylations of lysines and phosphorylations of serines and threonines. The application is able to calculate the kind, the number and the combinations of the possible PTMs corresponding to a given peptide sequence and a given mass along with the full set of the unique primary structures produced by the possible distributions along the amino acid sequence. It can also calculate the masses and charges of a fragmented histone variant, which carries predefined modifications already implemented. Additional functionality is provided by the calculation of the masses of fragments produced upon protein cleavage by the proteolytic enzymes that are most widely used in proteomics studies.",
+          "date": "2014-12-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Vlachopanos A."
+            },
+            {
+              "name": "Soupsana E."
+            },
+            {
+              "name": "Politou A.S."
+            },
+            {
+              "name": "Papamokos G.V."
+            }
+          ],
+          "journal": "Computers in Biology and Medicine"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "gpapamokos@seas.harvard.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "apolitou",
+    "additionDate": "2017-09-29T05:05:29Z",
+    "lastUpdate": "2021-05-20T08:26:30Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SV-plaudit",
+    "description": "A cloud-based framework for manually curating thousands of structural variants.\n\nSV-plaudit: A cloud-assisted framework manually curating thousands of structural variants.\n\nSV-plaudit provides a pipeline for creating image views of genomic intervals, automatically storing them in the cloud, deploying a website to view/score them, and retrieving scores for analysis. SV-plaudit supports image generation sequencing data from BAM or CRAM files from Illumina paired-end sequencing, PacBio or Oxford Nanopore Technologies long-read sequencing, or 10X Genomics linked-read sequencing.\n\nSource code and documentation:https://github.com/jbelyeu/SV-plaudit.",
+    "homepage": "https://www.youtube.com/watch?v=ono8kHMKxDs",
+    "biotoolsID": "sv-plaudit",
+    "biotoolsCURIE": "biotools:sv-plaudit",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3063",
+        "term": "Medical informatics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Shell",
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/jbelyeu/SV-plaudit",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/GIGASCIENCE/GIY064",
+        "pmid": "29860504",
+        "pmcid": "PMC6030999",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SV-plaudit: A cloud-based framework for manually curating thousands of structural variants",
+          "abstract": "\u00a9 The Author(s) 2018. Published by Oxford University Press.SV-plaudit is a framework for rapidly curating structural variant (SV) predictions. For each SV, we generate an image that visualizes the coverage and alignment signals from a set of samples. Images are uploaded to our cloud framework where users assess the quality of each image using a client-side web application. Reports can then be generated as a tab-delimited file or annotated Variant Call Format (VCF) file. As a proof of principle, nine researchers collaborated for 1 hour to evaluate 1,350 SVs each. We anticipate that SV-plaudit will become a standard step in variant calling pipelines and the crowd-sourced curation of other biological results. Code available at https://github.com/jbelyeu/SV-plaudit Demonstration video available at https://www.youtube.com/watch?v=ono8kHMKxDs.",
+          "date": "2018-07-01T00:00:00Z",
+          "citationCount": 12,
+          "authors": [
+            {
+              "name": "Belyeu J.R."
+            },
+            {
+              "name": "Nicholas T.J."
+            },
+            {
+              "name": "Pedersen B.S."
+            },
+            {
+              "name": "Sasani T.A."
+            },
+            {
+              "name": "Havrilla J.M."
+            },
+            {
+              "name": "Kravitz S.N."
+            },
+            {
+              "name": "Conway M.E."
+            },
+            {
+              "name": "Lohman B.K."
+            },
+            {
+              "name": "Quinlan A.R."
+            },
+            {
+              "name": "Layer R.M."
+            }
+          ],
+          "journal": "GigaScience"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Aaron R Quinlan",
+        "email": "aaron.quinlan@utah.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Ryan M Layer",
+        "email": "ryan.layer@gmail.com",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-5823-3232",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-20T10:52:49Z",
+    "lastUpdate": "2021-05-20T06:30:30Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "STRetch",
+    "description": "Detecting and discovering pathogenic short tandem repeat expansions.\n\nDashnow, Harriet, Monkol Lek, Belinda Phipson, Andreas Halman, Simon Sadedin, Andrew Lonsdale, Mark Davis, et al. 2018. \u201cSTRetch: Detecting and Discovering Pathogenic Short Tandem Repeat Expansions.\u201d Genome Biology 19 (1): 121. https://doi.org/10.1186/s13059-018-1505-2.",
+    "homepage": "http://github.com/Oshlack/STRetch",
+    "biotoolsID": "stretch",
+    "biotoolsCURIE": "biotools:stretch",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0379",
+            "term": "Repeat sequence detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3519",
+        "term": "PCR experiment"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "Groovy",
+      "Shell",
+      "R"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/S13059-018-1505-2",
+        "pmid": "30129428",
+        "pmcid": "PMC6102892",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "STRetch: Detecting and discovering pathogenic short tandem repeat expansions",
+          "abstract": "\u00a9 2018 The Author(s).Short tandem repeat (STR) expansions have been identified as the causal DNA mutation in dozens of Mendelian diseases. Most existing tools for detecting STR variation with short reads do so within the read length and so are unable to detect the majority of pathogenic expansions. Here we present STRetch, a new genome-wide method to scan for STR expansions at all loci across the human genome. We demonstrate the use of STRetch for detecting STR expansions using short-read whole-genome sequencing data at known pathogenic loci as well as novel STR loci. STRetch is open source software, available from github.com/Oshlack/STRetch.",
+          "date": "2018-08-21T00:00:00Z",
+          "citationCount": 36,
+          "authors": [
+            {
+              "name": "Dashnow H."
+            },
+            {
+              "name": "Lek M."
+            },
+            {
+              "name": "Phipson B."
+            },
+            {
+              "name": "Halman A."
+            },
+            {
+              "name": "Sadedin S."
+            },
+            {
+              "name": "Lonsdale A."
+            },
+            {
+              "name": "Davis M."
+            },
+            {
+              "name": "Lamont P."
+            },
+            {
+              "name": "Clayton J.S."
+            },
+            {
+              "name": "Laing N.G."
+            },
+            {
+              "name": "MacArthur D.G."
+            },
+            {
+              "name": "Oshlack A."
+            }
+          ],
+          "journal": "Genome Biology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Alicia Oshlack",
+        "email": "alicia.oshlack@mcri.edu.au",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-9788-5690",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-20T10:54:18Z",
+    "lastUpdate": "2021-05-20T06:29:02Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SpainUDP",
+    "description": "The Spanish Undiagnosed Rare Diseases Program.",
+    "homepage": "http://spainudp.isciii.es",
+    "biotoolsID": "spainudp",
+    "biotoolsCURIE": "biotools:spainudp",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3454",
+            "term": "Phasing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3325",
+        "term": "Rare diseases"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3305",
+        "term": "Public health and epidemiology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "Rare Disease"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.3390/IJERPH15081746",
+        "pmid": "30110963",
+        "pmcid": "PMC6121381",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SpainUDP: The Spanish undiagnosed rare diseases program",
+          "abstract": "\u00a9 2018 by the authors. Licensee MDPI, Basel, Switzerland.One of the IRDiRC goals for 2017\u20132027 is to achieve definitive diagnosis for rare undiagnosed diseases within one year, as delay in diagnosis remains one of the pending issues in the rare diseases field. The Spanish Undiagnosed Rare Diseases Program (SpainUDP) was created in response to this challenging scenario to cover patients\u2019 needs and after seeing the success of the Undiagnosed Diseases Program (UDP) in the USA. SpainUDP offers a multidisciplinary approach to those patients who have long sought a diagnosis without any success. During the first phase of the protocol, undiagnosed cases are sent to SpainUDP by individual patients or families, patient organizations or hospitals. After careful analysis of phenotype, data from sequencing experiments (WES) is processed with a standard pipeline and detailed standardized phenotypic information (mapped to the Human Phenotype Ontology, HPO) is connected to genetic data. In addition, the participation of SpainUDP in international initiatives such as the European projects RD-Connect and Solve RD, the Undiagnosed Diseases Network International (UDNI), and the MatchMaker Exchange (MME) platform, allows the establishment of a global data sharing strategy across multiple projects submitting data to these international initiatives. From the official beginning of the program (at the end of 2015) until early 2018, 147 cases were accepted in SpainUDP. During this time, 37 cases (25%) dropped out the program due to several reasons. The remaining 110 cases are distributed as follows: phenotypic and genotypic (WES) characterization was finished in 30 cases, of which 20 (67%) were diagnosed; 21 cases are pending on variants\u2019 validation by Sanger sequencing; in 25 cases, WES is ongoing and 34 cases are being studied for deep phenotypic characterization. In conclusion, SpainUDP aims to achieve a diagnosis following two recommendations of the IRDiRC: the patients\u2019 diagnosis in as short a time as possible and the promotion of data sharing (especially genomic) at the international level.",
+          "date": "2018-08-14T00:00:00Z",
+          "citationCount": 7,
+          "authors": [
+            {
+              "name": "Lopez-Martin E."
+            },
+            {
+              "name": "Martinez-Delgado B."
+            },
+            {
+              "name": "Bermejo-Sanchez E."
+            },
+            {
+              "name": "Alonso J."
+            }
+          ],
+          "journal": "International Journal of Environmental Research and Public Health"
+        }
+      },
+      {
+        "doi": "10.20944/PREPRINTS201806.0216.V1",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Estrella L\u00f3pez-Mart\u00edn",
+        "email": "elopez@isciii.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-3212-1424",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-20T10:54:25Z",
+    "lastUpdate": "2021-05-20T06:23:41Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "SORVA",
+    "description": "Calculating the statistical significance of rare variants causal for Mendelian and complex disorders.\n\n<h4>Background< h4>With the expanding use of next-gen sequencing (NGS) to diagnose the thousands of rare Mendelian genetic diseases, it is critical to be able to interpret individual DNA variation. To calculate the significance of finding a rare protein-altering variant in a given gene, one must know the frequency of seeing a variant in the general population that is at least as damaging as the variant in question.<h4>Methods< h4>We developed a general method to better interpret the likelihood that a rare variant is disease causing if observed in a given gene or genic region mapping to a described protein domain, using genome-wide information from a large control sample",
+    "homepage": "https://sorva.genome.ucla.edu",
+    "biotoolsID": "sorva",
+    "biotoolsCURIE": "biotools:sorva",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3791",
+            "term": "Collapsing methods"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3226",
+            "term": "Variant prioritisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3675",
+            "term": "Variant filtering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3325",
+        "term": "Rare diseases"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0736",
+        "term": "Protein folds and structural domains"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "Rare Disease"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/S12920-018-0371-9",
+        "pmid": "29898714",
+        "pmcid": "PMC6001062",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Calculating the statistical significance of rare variants causal for Mendelian and complex disorders",
+          "abstract": "\u00a9 2018 The Author(s).Background: With the expanding use of next-gen sequencing (NGS) to diagnose the thousands of rare Mendelian genetic diseases, it is critical to be able to interpret individual DNA variation. To calculate the significance of finding a rare protein-altering variant in a given gene, one must know the frequency of seeing a variant in the general population that is at least as damaging as the variant in question. Methods: We developed a general method to better interpret the likelihood that a rare variant is disease causing if observed in a given gene or genic region mapping to a described protein domain, using genome-wide information from a large control sample. Based on data from 2504 individuals in the 1000 Genomes Project dataset, we calculated the number of individuals who have a rare variant in a given gene for numerous filtering threshold scenarios, which may be used for calculating the significance of an observed rare variant being causal for disease. Additionally, we calculated mutational burden data on the number of individuals with rare variants in genic regions mapping to protein domains. Results: We describe methods to use the mutational burden data for calculating the significance of observing rare variants in a given proportion of sequenced individuals. We present SORVA, an implementation of these methods as a web tool, and we demonstrate application to 20 relevant but diverse next-gen sequencing studies. Specifically, we calculate the statistical significance of findings involving multi-family studies with rare Mendelian disease and a large-scale study of a complex disorder, autism spectrum disorder. If we use the frequency counts to rank genes based on intolerance for variation, the ranking correlates well with pLI scores derived from the Exome Aggregation Consortium (ExAC) dataset (\u03c1 = 0.515), with the benefit that the scores are directly interpretable. Conclusions: We have presented a strategy that is useful for vetting candidate genes from NGS studies and allows researchers to calculate the significance of seeing a variant in a given gene or protein domain. This approach is an important step towards developing a quantitative, statistics-based approach for presenting clinical findings.",
+          "date": "2018-06-13T00:00:00Z",
+          "citationCount": 7,
+          "authors": [
+            {
+              "name": "Rao A.R."
+            },
+            {
+              "name": "Nelson S.F."
+            }
+          ],
+          "journal": "BMC Medical Genomics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Aliz R. Rao",
+        "email": "aliz.rao@ucla.edu",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-3843-4210",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-20T10:53:12Z",
+    "lastUpdate": "2021-05-20T06:20:15Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  }
+]

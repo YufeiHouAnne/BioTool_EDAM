@@ -1,0 +1,6949 @@
+[
+  {
+    "name": "DICOM defacing anonymisation",
+    "description": "This tool can be used to remove facial features (\"defacing\") from DICOM images. It may be used 1) only for facial removing, or 2) for a complete import and anonymization using DICOM transfer. Defaced images needs to be manually quality checked, and this is done through a web interface  to a local server supplied with the Docker containers.",
+    "homepage": "https://www.dicom2usb.com",
+    "biotoolsID": "dicom_defacing_anonymation",
+    "biotoolsCURIE": "biotools:dicom_defacing_anonymation",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Command-line tool",
+      "Desktop application",
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4044",
+        "term": "Data protection"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": "Proprietary",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Emerging",
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Restricted access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "janaxelsson",
+    "additionDate": "2025-12-01T09:36:32.395959Z",
+    "lastUpdate": "2025-12-01T16:25:11.338723Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "APE",
+    "description": "APE (the Automated Pipeline Explorer) as a command-line tool and API for automated composition of scientific workflows. APE is easily configured to a new application domain by providing it with a domain ontology and semantically annotated tools. It can then be used to synthesize purpose-specific workflows based on a specification of the available workflow inputs, desired outputs and possibly additional constraints.",
+    "homepage": "https://github.com/sanctuuary/APE/",
+    "biotoolsID": "ape",
+    "biotoolsCURIE": "biotools:ape",
+    "version": [
+      "2.1.7"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3429",
+            "term": "Generation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0949",
+              "term": "Workflow metadata"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0949",
+              "term": "Workflow metadata"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3604",
+                "term": "SVG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3857",
+                "term": "CWL"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library",
+      "Web API",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Windows",
+      "Linux"
+    ],
+    "language": [
+      "Java"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/sanctuuary/ape",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://mvnrepository.com/artifact/io.github.sanctuuary/APE/2.1.7",
+        "type": "Software package",
+        "note": "Download APE java library or the CLI",
+        "version": "2.1.7"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://ape-framework.readthedocs.io/",
+        "type": [
+          "API documentation"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": null,
+        "pmcid": "PMC7304703",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.1021/acs.jproteome.0c00983",
+        "pmid": "33720735",
+        "pmcid": "PMC8041394",
+        "type": [
+          "Benchmarking study"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "APE in the Wild: Automated Exploration of Proteomics Workflows in the bio.tools Registry",
+          "abstract": "",
+          "date": "2021-04-02T00:00:00Z",
+          "citationCount": 7,
+          "authors": [],
+          "journal": "Journal of Proteome Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Vedran Kasalica",
+        "email": "vedran.kasalica@health-ri.nl",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-0097-1056",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Anna-Lena Lamprecht",
+        "email": "anna-lena.lamprecht@uni-potsdam.de",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-1953-5606",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "VKasalica",
+    "additionDate": "2021-01-18T10:10:48Z",
+    "lastUpdate": "2025-12-01T13:47:56.062392Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DICOM defacing anonymation",
+    "description": "This tool can be used to remove facial features (\"defacing\") from DICOM images. It may be used 1) only for facial removing, or 2) for a complete import and anonymization using DICOM transfer. Defaced images needs to be manually quality checked, and this is done through a web interface  to a local server supplied with the Docker containers",
+    "homepage": "https://www.dicom2usb.com",
+    "biotoolsID": "dicom_defacing",
+    "biotoolsCURIE": "biotools:dicom_defacing",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "admin",
+    "additionDate": "2025-12-01T09:34:19.406689Z",
+    "lastUpdate": "2025-12-01T09:40:51.269345Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "HBAT",
+    "description": "HBAT (Hydrogen Bond Analysis Tool) is a package to automate the analysis of potential hydrogen bonds and similar type of weak interactions in macromolecular structures, available in Protein Data Bank (PDB) file format. HBAT uses a geometric approach to identify molecular interactions by analysing distance and angular criteria.\n\nHBAT 1.1 was released in 2007 as closed source Windows binary and continue to be available via SourceForge. \n\nHBAT 2.0 was introduced in 2025 and a completed rewrite of original implementation with cross-platform support. HBAT 2.0 is open sourced under MIT License.",
+    "homepage": "https://hbat.abhishek-tiwari.com",
+    "biotoolsID": "hbat",
+    "biotoolsCURIE": "biotools:hbat",
+    "version": [
+      "2.x",
+      "1.1, 1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2406",
+            "term": "Protein structure analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1460",
+              "term": "Protein structure"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1476",
+                "term": "PDB"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1549",
+              "term": "Protein hydrogen bonds"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": "hbat input.pdb"
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2814",
+        "term": "Protein structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Perl",
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/abhishektiwari/hbat",
+        "type": [
+          "Repository",
+          "Issue tracker"
+        ],
+        "note": null
+      },
+      {
+        "url": "http://www.mybiosoftware.com/hbat-1-1-hydrogen-bond-analysis-tool.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://pypi.org/project/hbat/",
+        "type": "Software package",
+        "note": "Cross-platform PyPI Python Package",
+        "version": "2.x"
+      },
+      {
+        "url": "https://github.com/abhishektiwari/hbat/releases",
+        "type": "Binaries",
+        "note": "Mac and Linux Binaries including  AppImage, .deb, standalone executables.",
+        "version": "2.x"
+      },
+      {
+        "url": "https://sourceforge.net/projects/hbat/",
+        "type": "Binaries",
+        "note": "Windows Binaries download from SourceForge",
+        "version": "1.0, 1.1"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://hbat.abhishek-tiwari.com",
+        "type": [
+          "General",
+          "API documentation",
+          "Citation instructions",
+          "Command-line options",
+          "Installation instructions",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.3233/ISI-2007-00337",
+        "pmid": "18467777",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": "Peer-reviewed paper for HBAT 1.0",
+        "metadata": null
+      },
+      {
+        "doi": "10.5281/zenodo.17645321",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": "Preprint for HBAT 2.x software",
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Abhishek Tiwari",
+        "email": null,
+        "url": "https://www.abhishek-tiwari.com",
+        "orcidid": "https://orcid.org/0000-0003-2222-2395",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "abhishektiwari",
+    "additionDate": "2017-08-03T18:45:53Z",
+    "lastUpdate": "2025-11-29T17:30:01.186940Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "gc-meox-tms",
+    "description": "This package performs in-silico MeOX + TMS derivatization (as described e.g. in https://doi.org/10.1021/acs.analchem.7b01010):\n\nMethoximation: ketone R(C=O)R' and aldehyde (-HC=O) carbonyl groups are substituted with -C=NOCH3\nTrimethylsilylation: the acidic hydrogen in -OH, -SH, -COOH, -NH2, -NHR, =NH, the hydrogen is substituted with -Si(CH3)3 The substitution doesn't always have to happen; its probability is currently hardcoded in the package. Typically, multiple substitution attempts are run on each input molecule, and all distinct results are gathered.\nKnown limitation is methoximation on cycles which should be broken. This is not implemented yet.",
+    "homepage": "https://github.com/RECETOX/gc-meox-tms",
+    "biotoolsID": "gc-meox-tms",
+    "biotoolsCURIE": "biotools:gc-meox-tms",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0231",
+            "term": "Sequence editing"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2301",
+              "term": "SMILES string"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2301",
+              "term": "SMILES string"
+            },
+            "format": []
+          }
+        ],
+        "note": "Produces MeOX/TMS derivatives of given compounds",
+        "cmd": "add_derivatization_groups()"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3370",
+        "term": "Analytical chemistry"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Czech Republic"
+    ],
+    "elixirCommunity": [
+      "Metabolomics"
+    ],
+    "link": [
+      {
+        "url": "https://github.com/RECETOX/gc-meox-tms",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/RECETOX/gc-meox-tms/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/RECETOX/gc-meox-tms.git",
+        "type": "Software package",
+        "note": null,
+        "version": "v1.0.1"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/RECETOX/gc-meox-tms/blob/master/README.md",
+        "type": [
+          "Installation instructions",
+          "Command-line options"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/RECETOX/gc-meox-tms/blob/master/example/derivatization.ipynb",
+        "type": [
+          "Quick start guide",
+          "Training material"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1021/acs.analchem.7b01010",
+        "pmid": "28520403",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": "The package is based on this publication",
+        "metadata": {
+          "title": "Integrated Strategy for Unknown EI-MS Identification Using Quality Control Calibration Curve, Multivariate Analysis, EI-MS Spectral Database, and Retention Index Prediction",
+          "abstract": "",
+          "date": "2017-06-20T00:00:00Z",
+          "citationCount": 44,
+          "authors": [],
+          "journal": "Analytical Chemistry"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "RECETOX SpecDatRI",
+        "email": null,
+        "url": "https://www.recetox.muni.cz/en/services/data-services-2/spectrometric-data-processing-and-analysis",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Division",
+        "typeRole": [
+          "Maintainer",
+          "Provider",
+          "Primary contact",
+          "Developer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "Ondrej_Bucek",
+    "additionDate": "2025-11-28T17:29:53.564906Z",
+    "lastUpdate": "2025-11-28T17:42:43.031944Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "recetox-specdatri"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "gigaScience-Multi-Omics and High-Spatial-Resolution Omics",
+    "description": "Multi-Omics and High-Spatial-Resolution Omics: Deciphering Complexity in Neurological Disorders",
+    "homepage": "https://www.editorialmanager.com/giga/default2.aspx",
+    "biotoolsID": "gigascience-multi-omics_and_high-spatial-resolution_omics",
+    "biotoolsCURIE": "biotools:gigascience-multi-omics_and_high-spatial-resolution_omics",
+    "version": [
+      "1.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/gigascience/giaf137",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Review"
+        ],
+        "version": "1.1",
+        "note": "Multi-Omics and High-Spatial-Resolution Omics: Deciphering Complexity in Neurological Disorders",
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "Liuxiuyun",
+    "additionDate": "2025-11-28T16:33:36.583067Z",
+    "lastUpdate": "2025-11-28T16:33:36.588376Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Brain Metastasis Segmenter",
+    "description": "The Brain Metastasis Segmenter is a software tool developed by researchers from Universidad Polit\u00e9cnica de Madrid and Children\u2019s National Hospital for the segmentation and analysis of brain metastases in magnetic resonance imaging (MRI). Built in Python, it enables precise quantitative analysis of brain metastases in MRI scans to support clinical decision-making in both diagnosis and prognosis.",
+    "homepage": "https://github.com/BIT-UPM/EUCAIM/brain_metastasis_segmenter",
+    "biotoolsID": "brain_metastasis_segmenter",
+    "biotoolsCURIE": "biotools:brain_metastasis_segmenter",
+    "version": [
+      "v1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Workflow",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://segmenter.hope4kids.io/",
+        "type": [
+          "Other"
+        ],
+        "note": "Main app webpage"
+      },
+      {
+        "url": "https://github.com/Pediatric-Accelerated-Intelligence-Lab/HOPE-Segmenter-Kids",
+        "type": [
+          "Repository"
+        ],
+        "note": "GitHub repository"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://docs.hope4kids.io/HOPE-Segmenter-Kids/",
+        "type": [
+          "API documentation",
+          "Citation instructions",
+          "Terms of use",
+          "Code of conduct",
+          "Release notes",
+          "User manual",
+          "General",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1007/978-3-031-76163-8_20",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Model Ensemble for Brain Tumor Segmentation in Magnetic Resonance Imaging",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [],
+          "journal": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+        }
+      },
+      {
+        "doi": "10.1109/ISBI56570.2024.10635469",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Enhancing Generalizability in Brain Tumor Segmentation: Model Ensemble with Adaptive Post-Processing",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [],
+          "journal": "Proceedings - International Symposium on Biomedical Imaging"
+        }
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04094",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04111",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Daniel Capell\u00e1n-Mart\u00edn",
+        "email": "daniel.capellan@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9743-0845",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Contributor",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Abhijeet Parida",
+        "email": "pabhijeet@childrensnational.org",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4978-0576",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Developer",
+          "Contributor",
+          "Support",
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Zhifan Jiang",
+        "email": "zjiang@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Contributor",
+          "Developer",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Mar\u00eda Jesus Ledesma-Carbayo",
+        "email": "mj.ledesma@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-6846-3923",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Marius George Linguraru",
+        "email": "mlingura@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "dani-capellan",
+    "additionDate": "2025-11-04T18:24:22.573039Z",
+    "lastUpdate": "2025-11-28T13:57:34.393084Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Sub-Saharan Africa Brain Glioma Segmenter",
+    "description": "The Sub-Saharan Africa Brain Glioma Segmenter is a software tool developed by researchers from Universidad Polit\u00e9cnica de Madrid and Children\u2019s National Hospital for the segmentation and analysis of intercranial meningiomas in magnetic resonance imaging (MRI). Built in Python, it enables precise quantitative analysis of gliomas in brain MRI scans to support clinical decision-making in both diagnosis and prognosis. This tool was trained on a cohort of patients from Sub-Saharan Africa.",
+    "homepage": "https://github.com/BIT-UPM/EUCAIM/sub_saharan_africa_brain_glioma_segmenter",
+    "biotoolsID": "sub-saharan_africa_brain_glioma_segmenter",
+    "biotoolsCURIE": "biotools:sub-saharan_africa_brain_glioma_segmenter",
+    "version": [
+      "v1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Workflow",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://segmenter.hope4kids.io/",
+        "type": [
+          "Other"
+        ],
+        "note": "Main app webpage"
+      },
+      {
+        "url": "https://github.com/Pediatric-Accelerated-Intelligence-Lab/HOPE-Segmenter-Kids",
+        "type": [
+          "Repository"
+        ],
+        "note": "GitHub repository"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://docs.hope4kids.io/HOPE-Segmenter-Kids/",
+        "type": [
+          "API documentation",
+          "Citation instructions",
+          "Terms of use",
+          "Code of conduct",
+          "Release notes",
+          "User manual",
+          "General",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1007/978-3-031-76163-8_20",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Model Ensemble for Brain Tumor Segmentation in Magnetic Resonance Imaging",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [],
+          "journal": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+        }
+      },
+      {
+        "doi": "10.1109/ISBI56570.2024.10635469",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Enhancing Generalizability in Brain Tumor Segmentation: Model Ensemble with Adaptive Post-Processing",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [],
+          "journal": "Proceedings - International Symposium on Biomedical Imaging"
+        }
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04094",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04111",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Daniel Capell\u00e1n-Mart\u00edn",
+        "email": "daniel.capellan@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9743-0845",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Contributor",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Abhijeet Parida",
+        "email": "pabhijeet@childrensnational.org",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4978-0576",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Developer",
+          "Contributor",
+          "Support",
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Zhifan Jiang",
+        "email": "zjiang@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Contributor",
+          "Developer",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Mar\u00eda Jesus Ledesma-Carbayo",
+        "email": "mj.ledesma@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-6846-3923",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Marius George Linguraru",
+        "email": "mlingura@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "dani-capellan",
+    "additionDate": "2025-11-05T11:45:08.078589Z",
+    "lastUpdate": "2025-11-28T13:57:16.132700Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Intercranial Meningioma Segmenter",
+    "description": "The Intercranial Meningioma Segmenter is a software tool developed by researchers from Universidad Polit\u00e9cnica de Madrid and Children\u2019s National Hospital for the segmentation and analysis of intercranial meningiomas in magnetic resonance imaging (MRI). Built in Python, it enables precise quantitative analysis of intercranial meningiomas in brain MRI scans to support clinical decision-making in both diagnosis and prognosis.",
+    "homepage": "https://github.com/BIT-UPM/EUCAIM/intercranial_meningioma_segmenter",
+    "biotoolsID": "intercranial_meningioma_segmenter",
+    "biotoolsCURIE": "biotools:intercranial_meningioma_segmenter",
+    "version": [
+      "v1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Workflow",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://segmenter.hope4kids.io/",
+        "type": [
+          "Other"
+        ],
+        "note": "Main app webpage"
+      },
+      {
+        "url": "https://github.com/Pediatric-Accelerated-Intelligence-Lab/HOPE-Segmenter-Kids",
+        "type": [
+          "Repository"
+        ],
+        "note": "GitHub repository"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://docs.hope4kids.io/HOPE-Segmenter-Kids/",
+        "type": [
+          "API documentation",
+          "Citation instructions",
+          "Terms of use",
+          "Code of conduct",
+          "Release notes",
+          "User manual",
+          "General",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1007/978-3-031-76163-8_20",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Model Ensemble for Brain Tumor Segmentation in Magnetic Resonance Imaging",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [],
+          "journal": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+        }
+      },
+      {
+        "doi": "10.1109/ISBI56570.2024.10635469",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Enhancing Generalizability in Brain Tumor Segmentation: Model Ensemble with Adaptive Post-Processing",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [],
+          "journal": "Proceedings - International Symposium on Biomedical Imaging"
+        }
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04094",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04111",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Daniel Capell\u00e1n-Mart\u00edn",
+        "email": "daniel.capellan@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9743-0845",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Contributor",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Abhijeet Parida",
+        "email": "pabhijeet@childrensnational.org",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4978-0576",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Developer",
+          "Contributor",
+          "Support",
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Zhifan Jiang",
+        "email": "zjiang@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Contributor",
+          "Developer",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Mar\u00eda Jesus Ledesma-Carbayo",
+        "email": "mj.ledesma@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-6846-3923",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Marius George Linguraru",
+        "email": "mlingura@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "dani-capellan",
+    "additionDate": "2025-11-05T10:35:32.782850Z",
+    "lastUpdate": "2025-11-28T13:56:53.168138Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Brain Glioma Segmenter",
+    "description": "The Brain Glioma Segmenter is a software tool developed by researchers from Universidad Polit\u00e9cnica de Madrid and Children\u2019s National Hospital for the segmentation and analysis of brain gliomas in magnetic resonance imaging (MRI). Built in Python, it enables precise quantitative analysis of brain gliomas in MRI scans to support clinical decision-making in both diagnosis and prognosis.",
+    "homepage": "https://github.com/BIT-UPM/EUCAIM/brain_glioma_segmenter",
+    "biotoolsID": "brain_glioma_segmenter",
+    "biotoolsCURIE": "biotools:brain_glioma_segmenter",
+    "version": [
+      "v1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Workflow",
+      "Web application",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://segmenter.hope4kids.io/",
+        "type": [
+          "Other"
+        ],
+        "note": "Main app webpage"
+      },
+      {
+        "url": "https://github.com/Pediatric-Accelerated-Intelligence-Lab/HOPE-Segmenter-Kids",
+        "type": [
+          "Repository"
+        ],
+        "note": "GitHub repository"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://docs.hope4kids.io/HOPE-Segmenter-Kids/",
+        "type": [
+          "API documentation",
+          "Citation instructions",
+          "Terms of use",
+          "Code of conduct",
+          "Release notes",
+          "User manual",
+          "General",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1007/978-3-031-76163-8_20",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Model Ensemble for Brain Tumor Segmentation in Magnetic Resonance Imaging",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [],
+          "journal": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+        }
+      },
+      {
+        "doi": "10.1109/ISBI56570.2024.10635469",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Enhancing Generalizability in Brain Tumor Segmentation: Model Ensemble with Adaptive Post-Processing",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [],
+          "journal": "Proceedings - International Symposium on Biomedical Imaging"
+        }
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04094",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04111",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Daniel Capell\u00e1n-Mart\u00edn",
+        "email": "daniel.capellan@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9743-0845",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor",
+          "Developer",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Abhijeet Parida",
+        "email": "pabhijeet@childrensnational.org",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4978-0576",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Contributor",
+          "Developer",
+          "Support",
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Zhifan Jiang",
+        "email": "zjiang@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Contributor",
+          "Developer",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Mar\u00eda Jesus Ledesma-Carbayo",
+        "email": "mj.ledesma@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-6846-3923",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Marius George Linguraru",
+        "email": "mlingura@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "dani-capellan",
+    "additionDate": "2025-11-05T10:49:02.917891Z",
+    "lastUpdate": "2025-11-28T13:56:29.777759Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Pediatric Brain Tumor Segmenter",
+    "description": "The Pediatric Brain Tumor Segmenter is a software tool developed by researchers from Universidad Polit\u00e9cnica de Madrid and Children\u2019s National Hospital for the segmentation and analysis of pediatric brain tumors in magnetic resonance imaging (MRI). Built in Python, it enables precise quantitative analysis of pediatric brain tumors in MRI scans to support clinical decision-making in both diagnosis and prognosis.",
+    "homepage": "https://github.com/BIT-UPM/EUCAIM/pediatric_brain_tumor_segmenter",
+    "biotoolsID": "pediatric_brain_tumor_segmenter",
+    "biotoolsCURIE": "biotools:pediatric_brain_tumor_segmenter",
+    "version": [
+      "v1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Workflow",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://segmenter.hope4kids.io/",
+        "type": [
+          "Other"
+        ],
+        "note": "Main app webpage"
+      },
+      {
+        "url": "https://github.com/Pediatric-Accelerated-Intelligence-Lab/HOPE-Segmenter-Kids",
+        "type": [
+          "Repository"
+        ],
+        "note": "GitHub repository"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://docs.hope4kids.io/HOPE-Segmenter-Kids/",
+        "type": [
+          "API documentation",
+          "Citation instructions",
+          "Terms of use",
+          "Code of conduct",
+          "Release notes",
+          "User manual",
+          "General",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1007/978-3-031-76163-8_20",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Model Ensemble for Brain Tumor Segmentation in Magnetic Resonance Imaging",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [],
+          "journal": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+        }
+      },
+      {
+        "doi": "10.1109/ISBI56570.2024.10635469",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Enhancing Generalizability in Brain Tumor Segmentation: Model Ensemble with Adaptive Post-Processing",
+          "abstract": "",
+          "date": "2024-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [],
+          "journal": "Proceedings - International Symposium on Biomedical Imaging"
+        }
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04094",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.48550/arXiv.2412.04111",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Daniel Capell\u00e1n-Mart\u00edn",
+        "email": "daniel.capellan@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9743-0845",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Contributor",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Abhijeet Parida",
+        "email": "pabhijeet@childrensnational.org",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4978-0576",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Developer",
+          "Contributor",
+          "Support",
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Zhifan Jiang",
+        "email": "zjiang@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Contributor",
+          "Developer",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Mar\u00eda Jesus Ledesma-Carbayo",
+        "email": "mj.ledesma@upm.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-6846-3923",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Marius George Linguraru",
+        "email": "mlingura@childrensnational.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Contributor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "dani-capellan",
+    "additionDate": "2025-10-28T18:31:05.926498Z",
+    "lastUpdate": "2025-11-28T13:55:19.273705Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Prostate zone segmentation tool",
+    "description": "This tool automatically segments the the prostate into two zones: the central and transition zones (TZ+CZ) and the peripheral zone (PZ). It takes as input a T2-weighted image and produces a segmentation in the same input format.\n\nThree datasets were used to train this model: ProstateX (n=152), Prostate158 (n=119) and ProstateNet (the ProCAncer-I dataset; n=532). We used the T2-weighted images available in each dataset and trained a standard three-class nnU-Net model with three classes: background, peripheral zone and the combination of the transition and central zones as annotated by radiologists. Using 149 cases from the three previously noted datasets, this model achieved DSC=0.81 (95% CI=[0.59, 0.92]) for PZ and 0.87 (95% CI=[0.60, 0.96]) for CZ+TZ. In a clinical validation using ProCAncer-I data, this model achieved, for PZ and TZ+CZ, DSC=0.65 and DSC=0.77, respectively, comparable to the observed between-radiologist DSC for a subset of cases (DSC=0.61 and DSC=0.73, respectively).",
+    "homepage": "https://harbor.eucaim.cancerimage.eu/harbor/projects/4/repositories/champ-prostate-zone-segmentation",
+    "biotoolsID": "prostate_zone_segmentation_tool",
+    "biotoolsCURIE": "biotools:prostate_zone_segmentation_tool",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "nnunet",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3442",
+              "term": "MRI image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3549",
+                "term": "nii"
+              },
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3549",
+                "term": "nii"
+              },
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "note": "Image annotation for individual DICOM and Nifti images: Please note that it is easier to mount the input and output paths path and keep `--study_path` always as `/data/input` and `--output_dir` always as `/data/output`. This way only `--series_folders` requires any change. `--series_folders` can refer both to a Nifti file (if the input is Nifti) or the a DICOM series folder.\n\nIf the input is DICOM, `--is_dicom` should be used.",
+        "cmd": "docker run --shm-size=1gb -v $(pwd)/example:/data/input:ro -v $(pwd)/test_output:/data/output:rw --gpus=\"all\" test-eucaim:latest nnunet-predict --study_path /data/input --series_folders <series-folder> --output_dir /data/output"
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3442",
+              "term": "MRI image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3549",
+                "term": "nii"
+              },
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3442",
+              "term": "MRI image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3549",
+                "term": "nii"
+              },
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "note": "Batch image annotation for DICOM and Nifti images using dataset JSON and data directory supports two methods: using a dataset JSON and using a data directory. \n\nThe dataset JSON-based method relies on having a dataset JSON which has a list of dictionaries that follow this structure: `{\"study_path\": str, \"series_folders\": [[str]], \"output_dir\": str}`. These are analogous to the previous modes. Be mindful that paths should be specified accordingly for the Docker file-system. The dataset JSON should be specified using `--data_json`.\n\nThe data directory-based method relies on having a directory structured as patient/study/series, where each series follows an nnU-Net-like convention (i.e. `<series_id>_0000`, `<series_id>_0001`, etc.). In this case, it should be `<series-id>_0000`. The data directory should be specified using `--data_dir` and requires the specification of an `--output_dir`.\n\nIf the input is DICOM, `--is_dicom` should be specified.",
+        "cmd": "docker run --shm-size=1gb -v $(pwd)/example_dataset:/data/input:ro -v $(pwd)/test_output:/data/output:rw --gpus=\"all\" test-eucaim:latest nnunet-predict-batch {{--data_json /data/input/<dataset_json>.json|--data_dir /data/input --output_dir /data/output}}"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3063",
+        "term": "Medical informatics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Emerging",
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access (with restrictions)",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/josegcpa/nnunet_serve",
+        "type": [
+          "Repository"
+        ],
+        "note": "This is the nnunet_serve repository, containing the generic nnU-Net building and serving functionalities used by the Computational Clinical Imaging Group at Champalimaud Foundation. This should also be used as documentation."
+      },
+      {
+        "url": "https://docs.google.com/spreadsheets/d/1bcdhs9Xg2MxAH0WDGz08SjEVMFr3e-TP/edit?usp=sharing&ouid=111102743696297094705&rtpof=true&sd=true",
+        "type": [
+          "Other"
+        ],
+        "note": "The EUCAIM model card for this model, containing details on model training, data and libraries."
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/josegcpa/nnunet_serve",
+        "type": [
+          "API documentation"
+        ],
+        "note": "This is the repository containing all of the code together with a comprehensive README for deployment and examplar files."
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1016/j.compbiomed.2024.108216",
+        "pmid": "38442555",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Analysis of domain shift in whole prostate gland, zonal and lesions segmentation and detection, using multicentric retrospective data",
+          "abstract": "",
+          "date": "2024-03-01T00:00:00Z",
+          "citationCount": 9,
+          "authors": [],
+          "journal": "Computers in Biology and Medicine"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jos\u00e9 Guilherme de Almeida",
+        "email": "jose.almeida@research.fchampalimaud.org",
+        "url": "https://josegcpa.net",
+        "orcidid": "https://orcid.org/0000-0002-1887-0157",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Documentor",
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Nickolas Papanikolaou",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-3298-2072",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Nuno Rodrigues",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "josegcpa",
+    "additionDate": "2025-11-07T18:15:49.962044Z",
+    "lastUpdate": "2025-11-28T12:18:55.232382Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MITK",
+    "description": "The Medical Imaging Interaction Toolkit (MITK) is a free open-source software for the development of interactive medical image processing software. Based on MITK, there is the MITK Workbench, a powerful and free application to view, process, and segment medical images.",
+    "homepage": "https://www.mitk.org/",
+    "biotoolsID": "mitk",
+    "biotoolsCURIE": "biotools:mitk",
+    "version": [
+      "v2023.04"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3551",
+                "term": "nrrd"
+              },
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              },
+              {
+                "uri": "http://edamontology.org/format_3549",
+                "term": "nii"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3551",
+                "term": "nrrd"
+              },
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              },
+              {
+                "uri": "http://edamontology.org/format_3549",
+                "term": "nii"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Workbench",
+      "Desktop application",
+      "Library"
+    ],
+    "topic": [],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/MITK/MITK/",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://lists.sourceforge.net/lists/listinfo/mitk-users",
+        "type": [
+          "Mailing list"
+        ],
+        "note": "If you have any questions related to the use of or the development with MITK, please use the official mailing list.\n\nNote that you have to subscribe to the mailing list in order to send mails"
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.mitk.org/wiki/Downloads",
+        "type": "Downloads page",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://docs.mitk.org/2023.04/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1016/j.media.2005.04.005",
+        "pmid": "15896995",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": "Nolden, Marco, et al. \"The Medical Imaging Interaction Toolkit: challenges and advances: 10 years of open-source development.\"\nInternational journal of computer assisted radiology and surgery 8 (2013): 607-620",
+        "metadata": {
+          "title": "The medical imaging interaction toolkit",
+          "abstract": "Thoroughly designed, open-source toolkits emerge to boost progress in medical imaging. The Insight Toolkit (ITK) provides this for the algorithmic scope of medical imaging, especially for segmentation and registration. But medical imaging algorithms have to be clinically applied to be useful, which additionally requires visualization and interaction. The Visualization Toolkit (VTK) has powerful visualization capabilities, but only low-level support for interaction. In this paper, we present the Medical Imaging Interaction Toolkit (MITK). The goal of MITK is to significantly reduce the effort required to construct specifically tailored, interactive applications for medical image analysis. MITK allows an easy combination of algorithms developed by ITK with visualizations created by VTK and extends these two toolkits with those features, which are outside the scope of both. MITK adds support for complex interactions with multiple states as well as undo-capabilities, a very important prerequisite for convenient user interfaces. Furthermore, MITK facilitates the realization of multiple, different views of the same data (as a multiplanar reconstruction and a 3D rendering) and supports the visualization of 3D+t data, whereas VTK is only designed to create one kind of view of 2D or 3D data. MITK reuses virtually everything from ITK and VTK. Thus, it is not at all a competitor to ITK or VTK, but an extension, which eases the combination of both and adds the features required for interactive, convenient to use medical imaging software. MITK is an open-source project (www.mitk.org). \u00a9 2005 Elsevier B.V. All rights reserved.",
+          "date": "2005-12-01T00:00:00Z",
+          "citationCount": 378,
+          "authors": [
+            {
+              "name": "Wolf I."
+            },
+            {
+              "name": "Vetter M."
+            },
+            {
+              "name": "Wegner I."
+            },
+            {
+              "name": "Bottger T."
+            },
+            {
+              "name": "Nolden M."
+            },
+            {
+              "name": "Schobinger M."
+            },
+            {
+              "name": "Hastenteufel M."
+            },
+            {
+              "name": "Kunert T."
+            },
+            {
+              "name": "Meinzer H.-P."
+            }
+          ],
+          "journal": "Medical Image Analysis"
+        }
+      },
+      {
+        "doi": "10.1007/s11548-013-0840-8",
+        "pmid": "23588509",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": "Nolden, Marco, et al. \"The Medical Imaging Interaction Toolkit: challenges and advances: 10 years of open-source development.\"\nInternational journal of computer assisted radiology and surgery 8 (2013): 607-620",
+        "metadata": {
+          "title": "The medical imaging interaction toolkit: Challenges and advances: 10 years of open-source development",
+          "abstract": "Purpose: The Medical Imaging Interaction Toolkit (MITK) has been available as open-source software for almost 10 years now. In this period the requirements of software systems in the medical image processing domain have become increasingly complex. The aim of this paper is to show how MITK evolved into a software system that is able to cover all steps of a clinical workflow including data retrieval, image analysis, diagnosis, treatment planning, intervention support, and treatment control. Methods: MITK provides modularization and extensibility on different levels. In addition to the original toolkit, a module system, micro services for small, system-wide features, a service-oriented architecture based on the Open Services Gateway initiative (OSGi) standard, and an extensible and configurable application framework allow MITK to be used, extended and deployed as needed. A refined software process was implemented to deliver high-quality software, ease the fulfillment of regulatory requirements, and enable teamwork in mixed-competence teams. Results: MITK has been applied by a worldwide community and integrated into a variety of solutions, either at the toolkit level or as an application framework with custom extensions. The MITK Workbench has been released as a highly extensible and customizable end-user application. Optional support for tool tracking, image-guided therapy, diffusion imaging as well as various external packages (e.g. CTK, DCMTK, OpenCV, SOFA, Python) is available. MITK has also been used in several FDA/CE-certified applications, which demonstrates the high-quality software and rigorous development process. Conclusions: MITK provides a versatile platform with a high degree of modularization and interoperability and is well suited to meet the challenging tasks of today's and tomorrow's clinically motivated research. \u00a9 2013 CARS.",
+          "date": "2013-01-01T00:00:00Z",
+          "citationCount": 354,
+          "authors": [
+            {
+              "name": "Nolden M."
+            },
+            {
+              "name": "Zelzer S."
+            },
+            {
+              "name": "Seitel A."
+            },
+            {
+              "name": "Wald D."
+            },
+            {
+              "name": "Muller M."
+            },
+            {
+              "name": "Franz A.M."
+            },
+            {
+              "name": "Maleike D."
+            },
+            {
+              "name": "Fangerau M."
+            },
+            {
+              "name": "Baumhauer M."
+            },
+            {
+              "name": "Maier-Hein L."
+            },
+            {
+              "name": "Maier-Hein K.H."
+            },
+            {
+              "name": "Meinzer H.-P."
+            },
+            {
+              "name": "Wolf I."
+            }
+          ],
+          "journal": "International Journal of Computer Assisted Radiology and Surgery"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "German Cancer Research Center (DKFZ)",
+        "email": null,
+        "url": "https://www.dkfz.de/de",
+        "orcidid": null,
+        "gridid": "grid.7497.d",
+        "rorid": "04cdgtt98",
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "sschaum",
+    "additionDate": "2023-06-26T12:38:15.108087Z",
+    "lastUpdate": "2025-11-28T09:27:43.812008Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ASHISR"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Lethe DICOM Anonymizer",
+    "description": "A DICOM Anonymization pipeline in a Docker container. This pipeline is designed to anonymize DICOM files according to the EUCAIM standard and includes the following steps:\n\nStep 1 (Optional): Perform OCR on DICOM pixel data to remove sensitive information (burned-in information).\nStep 2: Deidentify DICOM metadata using the RSNA CTP Anonymizer and the EUCAIM anonymization script. \nStep 3 (Optional): Deidentify clinical data provided in CSV files so that the referenced patient id is anonymized the same way CTP does in Step 2.",
+    "homepage": "https://harbor.eucaim.cancerimage.eu/harbor/projects/3/repositories/lethe-dicom-anonymizer/info-tab",
+    "biotoolsID": "lethe_dicom_anonymizer",
+    "biotoolsCURIE": "biotools:lethe_dicom_anonymizer",
+    "version": [
+      "0.9.12"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3283",
+            "term": "Anonymisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3424",
+              "term": "Raw image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3424",
+              "term": "Raw image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4044",
+        "term": "Data protection"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4012",
+        "term": "FAIR data"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "EUPL-1.1",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/cbml-forth/lethe_anon_pipeline",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/cbml-forth/lethe_anon_pipeline/blob/main/README.md",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Computational BioMedicine Laboratory, Foundation for Research and Technology Hellas (FORTH)",
+        "email": null,
+        "url": "https://www.ics.forth.gr/cbml/?lang=en",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "vkalokyri",
+    "additionDate": "2025-10-29T08:08:30.731334Z",
+    "lastUpdate": "2025-11-28T07:49:09.801303Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ssfak"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "CT Slice thickness harmonization",
+    "description": "This tool standardizes slice thickness in CT scans by resampling them to a common slice spacing. It is intended as a preprocessing step to harmonize CT data, improving consistency across scans acquired with varying slice thicknesses.",
+    "homepage": "https://quibim.com/products/qp-lung/",
+    "biotoolsID": "ct_slice_thickness_normalization",
+    "biotoolsCURIE": "biotools:ct_slice_thickness_normalization",
+    "version": [
+      "0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Data filtering"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3424",
+              "term": "Raw image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3424",
+              "term": "Raw image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "note": "The application accepts 4 parameters:\nThe input path to a DICOM directory\nThe output directory where harmonized DICOM will be saved.\nThe model to use (options: lung)\nThe type of input (options: series -folder containing .dcm files of a DICOM image- or study -folder containing series)",
+        "cmd": "jobman submit -i ct_slice_thickness_harmonization -- <INPUT_DIR> <OUTPUT_DIR> <MODEL> <INPUT_TYPE>"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Emerging",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/quibim",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://drive.google.com/file/d/12lCxh-RHZbAYjoyoPIcOB9qBXQgz5Fb3/view?usp=drive_link",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://quibim.com/products/qp-lung/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Quibim",
+        "email": null,
+        "url": "http://quibim.com",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Xavier Rafael-Palou",
+        "email": "xavierrafael@quibim.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Ana Jim\u00e9nez",
+        "email": "anajimenez@quibim.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "xrafael",
+    "additionDate": "2025-05-30T17:07:05.725785Z",
+    "lastUpdate": "2025-11-27T16:07:40.483173Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "celia_martin"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MRI Image intensity harmonization",
+    "description": "The purpose of this tool is to harmonize the intensity dynamic ranges of MR T2W prostate images through a deep learning model that transforms the input image into an harmonized one closer to a curated reference set of high-quality contrast MR T2W.\nprostate images.",
+    "homepage": "https://quibim.com/news/understanding-mri-image-harmonization/",
+    "biotoolsID": "mri_image_intensity_normalization",
+    "biotoolsCURIE": "biotools:mri_image_intensity_normalization",
+    "version": [
+      "0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Data filtering"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3442",
+              "term": "MRI image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3442",
+              "term": "MRI image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "note": "The application accepts 4 parameters:\n- The input path to a DICOM directory\n- The output directory where the harmonized DICOM will be saved.\n- The model to use (options: prostate)\n- The batch execution mode (options: series that is the folder with .dcm files of a DICOM image, or study which is the folder containing the series.",
+        "cmd": "jobman submit -i mri_image_intensity_harmonization -- <INPUT_DIR> <OUTPUT_DIR> <MODEL> <BATCH>"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": "Emerging",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/quibim/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://quibim.com/news/understanding-mri-image-harmonization/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://drive.google.com/file/d/19dagjHPCp8XUjwB02hNsBfD-QF19wAFS/view?usp=drive_link",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Quibim",
+        "email": null,
+        "url": "http://quibim.com",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Xavier Rafael-Palou",
+        "email": "xavierrafael@quibim.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Ana Jim\u00e9nez",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "xrafael",
+    "additionDate": "2025-05-30T16:38:57.306019Z",
+    "lastUpdate": "2025-11-27T16:06:53.546832Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "celia_martin"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "FTAG-Finder",
+    "description": "Families and TAG Finder: a Snakemake workflow to identify gene families and detect Tandemly Arrayed Genes.",
+    "homepage": "https://gitlab.com/sortion/FTAG-Finder",
+    "biotoolsID": "ftag-finder",
+    "biotoolsCURIE": "biotools:ftag-finder",
+    "version": [
+      "0.1.0"
+    ],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "blast",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "mmseqs2",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "diamond",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "biopython",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "mcl",
+        "type": "uses"
+      }
+    ],
+    "function": [],
+    "toolType": [
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0797",
+        "term": "Comparative genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "AWK",
+      "C",
+      "Bash",
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://gitlab.com/sortion/FTAG-Finder",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://gitlab.com/sortion/FTAG-Finder/-/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://gitlab.com/sortion/FTAG-Finder/-/releases",
+        "type": "Downloads page",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Car\u00e8ne Rizzon",
+        "email": null,
+        "url": "http://www.math-evry.cnrs.fr/members/crizzon/welcome",
+        "orcidid": "https://orcid.org/0000-0003-1194-4130",
+        "gridid": null,
+        "rorid": "03jca6281",
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Samuel Ortion",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0009-0001-0971-497X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer",
+          "Maintainer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "sortion",
+    "additionDate": "2025-11-27T10:42:10.165590Z",
+    "lastUpdate": "2025-11-27T10:42:10.168319Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "South Green Genome Hubs",
+    "description": "The South Green Genome Hub is a suite of crop-specific community portals to manage genomic datasets with focus on tropical and Mediterranean plants. Currently developed on Banana, Cacao, Coffee, Grass, Rice, Vanilla, Citrus and Sugarcane, genome hubs provide access to multiple datasets (e.g. assemblies, gene product information, metabolic pathways, gene families, transcriptomics and genetic markers).",
+    "homepage": "https://banana-genome-hub.southgreen.fr/",
+    "biotoolsID": "South_Green_Genome_Hubs",
+    "biotoolsCURIE": "biotools:South_Green_Genome_Hubs",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "tripal",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "banana_genome_hub",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "coffee_genome_hub",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "cocoa_genome_hub",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "rice_genome_hub",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "sugarcane_genome_hub",
+        "type": "includes"
+      },
+      {
+        "biotoolsID": "southgreen",
+        "type": "includedIn"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3208",
+            "term": "Genome visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0338",
+            "term": "Sequence database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2403",
+            "term": "Sequence analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0968",
+              "term": "Keyword"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2044",
+              "term": "Sequence"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3810",
+        "term": "Agricultural science"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0797",
+        "term": "Comparative genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "JavaScript",
+      "PHP"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [
+      "Genome Hub"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [
+      "Data",
+      "Tools"
+    ],
+    "elixirNode": [
+      "France"
+    ],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/SouthGreenPlatform/genomehubs",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://banana-genome-hub.southgreen.fr/content/term-service",
+        "type": [
+          "Terms of use"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/database/bat035",
+        "pmid": "23707967",
+        "pmcid": "PMC3662865",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "The banana genome hub",
+          "abstract": "",
+          "date": "2013-12-01T00:00:00Z",
+          "citationCount": 150,
+          "authors": [],
+          "journal": "Database"
+        }
+      },
+      {
+        "doi": "10.1093/nar/gku1108",
+        "pmid": "25392413",
+        "pmcid": "PMC4383925",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "The coffee genome hub: A resource for coffee genomes",
+          "abstract": "",
+          "date": "2015-01-28T00:00:00Z",
+          "citationCount": 52,
+          "authors": [],
+          "journal": "Nucleic Acids Research"
+        }
+      },
+      {
+        "doi": "10.1093/hr/uhac221",
+        "pmid": "36479579",
+        "pmcid": "PMC9720444",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "The banana genome hub: a community database for genomics in the Musaceae",
+          "abstract": "",
+          "date": "2022-01-01T00:00:00Z",
+          "citationCount": 29,
+          "authors": [],
+          "journal": "Horticulture Research"
+        }
+      },
+      {
+        "doi": "10.1016/j.xplc.2022.100330",
+        "pmid": "35617961",
+        "pmcid": "PMC9482989",
+        "type": [
+          "Usage"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "A chromosome-level, haplotype-phased Vanilla planifolia genome highlights the challenge of partial endoreplication for accurate whole-genome assembly",
+          "abstract": "",
+          "date": "2022-09-12T00:00:00Z",
+          "citationCount": 26,
+          "authors": [],
+          "journal": "Plant Communications"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Gaetan Droc",
+        "email": "droc@cirad.fr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-1849-1269",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Documentor",
+          "Provider",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Alexis Dereeper",
+        "email": "alexis.dereeper@ird.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Mathieu Rouard",
+        "email": "m.rouard@cgiar.org",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-1849-1269",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact",
+          "Maintainer",
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Valentin Guignon",
+        "email": "v.guignon@cgiar.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Chrisitine Tranchant",
+        "email": "christine.tranchant@ird.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "St\u00e9phanie Bocs",
+        "email": "stephanie.sidibe-bocs@cirad.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "mrouard",
+    "additionDate": "2020-02-26T09:24:43Z",
+    "lastUpdate": "2025-11-27T09:14:28.500250Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "gdroc",
+        "Droc"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "BioContextAI Registry",
+    "description": "The BioContextAI Registry is a community-driven catalog of Model Context Protocol (MCP) servers for agentic AI-supported biomedical research. It enables researchers and developers to discover, access, and contribute specialized tools and databases through a standardized protocol.",
+    "homepage": "https://biocontext.ai",
+    "biotoolsID": "biocontextai_registry",
+    "biotoolsCURIE": "biotools:biocontextai_registry",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Bioinformatics portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3391",
+        "term": "Omics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4010",
+        "term": "Open science"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": "BSD-3-Clause",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge (with restrictions)",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/biocontext-ai/registry",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://biocontext.ai/docs",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/s41587-025-02900-9",
+        "pmid": "41199021",
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "BioContextAI is a community hub for agentic biomedical systems",
+          "abstract": "",
+          "date": "2025-11-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [],
+          "journal": "Nature biotechnology"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "maltekuehl",
+    "additionDate": "2025-11-26T16:15:53.903274Z",
+    "lastUpdate": "2025-11-26T16:15:53.906155Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "RACLAHE",
+    "description": "RACLAHE (Region-Adaptive Contrast Limited Adaptive Histogram Equalization) is an image enhancement method specifically designed for improving CNN-based segmentation of the prostate and prostatic zones in T2-Weighted MR images.",
+    "homepage": "https://dzaridis.github.io/RACLAHE_Image_Enhancement_for_CNN_model_segmentation/",
+    "biotoolsID": "raclahe",
+    "biotoolsCURIE": "biotools:raclahe",
+    "version": [
+      "3.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0092",
+        "term": "Data visualisation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "EUPL-1.1",
+    "collectionID": [
+      "eucaim"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/dzaridis/RACLAHE_Image_Enhancement_for_CNN_model_segmentation/tree/main",
+        "type": [
+          "Repository"
+        ],
+        "note": "Official Git Repository of RACLAHE"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/dzaridis/RACLAHE_Image_Enhancement_for_CNN_model_segmentation/tree/main",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/s41598-023-27671-8",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Method"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Region-adaptive magnetic resonance image enhancement for improving CNN-based segmentation of the prostate and prostatic zones",
+          "abstract": "",
+          "date": "2023-12-01T00:00:00Z",
+          "citationCount": 19,
+          "authors": [],
+          "journal": "Scientific Reports"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "dimzaridis",
+    "additionDate": "2025-10-29T09:07:43.796224Z",
+    "lastUpdate": "2025-11-26T13:01:59.097081Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "trimAl",
+    "description": "Tool for the automated removal of spurious sequences or poorly aligned regions from a multiple sequence alignment.",
+    "homepage": "https://trimal.readthedocs.io",
+    "biotoolsID": "trimal",
+    "biotoolsCURIE": "biotools:trimal",
+    "version": [
+      "1.5.1",
+      "2.0-RC"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0492",
+            "term": "Multiple sequence alignment"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0863",
+              "term": "Sequence alignment"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1916",
+              "term": "Alignment"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1998",
+                "term": "phylipnon"
+              },
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              },
+              {
+                "uri": "http://edamontology.org/format_1982",
+                "term": "ClustalW format"
+              },
+              {
+                "uri": "http://edamontology.org/format_1997",
+                "term": "PHYLIP format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0160",
+        "term": "Sequence sites, features and motifs"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Windows",
+      "Linux"
+    ],
+    "language": [
+      "C++"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/inab/trimal",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/inab/trimal",
+        "type": "Source code",
+        "note": null,
+        "version": "1.5.1"
+      },
+      {
+        "url": "https://github.com/inab/trimal/tree/2.0_RC",
+        "type": "Source code",
+        "note": null,
+        "version": "2.0-RC"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://trimal.cgenomics.org/",
+        "type": [
+          "General"
+        ],
+        "note": "Old versions"
+      },
+      {
+        "url": "https://trimal.readthedocs.io",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/btp348",
+        "pmid": "19505945",
+        "pmcid": "PMC2712344",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "trimAl: A tool for automated alignment trimming in large-scale phylogenetic analyses",
+          "abstract": "",
+          "date": "2009-08-01T00:00:00Z",
+          "citationCount": 8679,
+          "authors": [],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Salvador Capella-Gutierrez",
+        "email": "salcagu@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "tgabaldon@crg.es",
+        "url": "http://gabaldonlab.crg.es/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "scapella",
+    "additionDate": "2017-04-15T08:42:53Z",
+    "lastUpdate": "2025-11-26T09:30:50.611915Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "nico_bsc",
+        "sergitobara"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GPCRVS",
+    "description": "Machine learning based webtool for predicting the activity of compounds and their interactions with G protein-coupled receptors (GPCRs).",
+    "homepage": "https://gpcrvs.chem.uw.edu.pl/",
+    "biotoolsID": "gpcrvs",
+    "biotoolsCURIE": "biotools:gpcrvs",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3332",
+        "term": "Computational chemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "gpcr"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://gpcrvs.chem.uw.edu.pl/result/example",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://gpcrvs.chem.uw.edu.pl/terms",
+        "type": [
+          "Terms of use"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://dlatek.chem.uw.edu.pl/pdf/GPCRVS_tutorial.pdf",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.3390/ijms26052160",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "GPCRVS - AI-driven Decision Support System for GPCR Virtual Screening",
+          "abstract": "",
+          "date": "2025-03-01T00:00:00Z",
+          "citationCount": 3,
+          "authors": [],
+          "journal": "International Journal of Molecular Sciences"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Dorota Latek",
+        "email": "dlatek@chem.uw.edu.pl",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-0429-0637",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "laasfeld",
+    "additionDate": "2025-11-20T09:46:36.870345Z",
+    "lastUpdate": "2025-11-26T09:19:02.835678Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "EUCAIM DICOM Anonymizer",
+    "description": "The EUCAIM DICOM Anonymizer  anonymizes a set of DICOM files. It supports both anonymization on a case-by-case scenario, meaning one DICOM Study at a time (single-mode) or on multiple cases concurrently (batch mode). Additionally it hashes and links clinical data.",
+    "homepage": "https://harbor.eucaim.cancerimage.eu/harbor/projects/3/repositories/eucaim-anonymizer/",
+    "biotoolsID": "eucaim_dicom_anonymizer",
+    "biotoolsCURIE": "biotools:eucaim_dicom_anonymizer",
+    "version": [
+      "0.12.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3283",
+            "term": "Anonymisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4044",
+        "term": "Data protection"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "C++"
+    ],
+    "license": "EUPL-1.1",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://drive.google.com/file/d/1sY_EWl3HHt3_t0sZjzGNqD8fU6FkRBaK/view?usp=sharing",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [],
+    "owner": "vpapageor",
+    "additionDate": "2025-04-14T16:46:40.806977Z",
+    "lastUpdate": "2025-11-25T14:55:20.655794Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "vkalokyri"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MADORA",
+    "description": "A web application for processing and visualization of statistics for bone marrow donors registry - especially statistics of donors, executed searches for suitable donor, the typing and harvests before transplantation.",
+    "homepage": "https://cds-madora.zcu.cz/",
+    "biotoolsID": "madora",
+    "biotoolsCURIE": "biotools:madora",
+    "version": [
+      "1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Deposition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0920",
+              "term": "Genotype/phenotype report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": "Bone marrow donors visualization",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3303",
+        "term": "Medicine"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3342",
+        "term": "Translational medicine"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "Czech Republic",
+      "ELIXIR-CZ"
+    ],
+    "maturity": "Emerging",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Czech Republic"
+    ],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.kky.zcu.cz/en/sw/madora",
+        "type": [
+          "Terms of use"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Lucie Houdov\u00e1",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "University of West Bohemia, Czech Republic",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "ELIXIR-CZ",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Consortium",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "TA CR",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Funding agency",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "ELIXIR-CZ",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": "georgiev@ntis.zcu.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": "georgiev@ntis.zcu.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-CZ",
+    "additionDate": "2016-09-19T22:15:15Z",
+    "lastUpdate": "2025-11-25T11:09:17.978948Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "fetter",
+        "fjani",
+        "katerinawolf"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "HANA",
+    "description": "Haplotype analyzer for the Czech population.",
+    "homepage": "https://cds-hana.zcu.cz/",
+    "biotoolsID": "hana",
+    "biotoolsCURIE": "biotools:hana",
+    "version": [
+      "1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": "Haplotype analyzer",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3303",
+        "term": "Medicine"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "Czech Republic",
+      "ELIXIR-CZ"
+    ],
+    "maturity": "Emerging",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Lucie Houdov\u00e1",
+        "email": "houdina@kky.zcu.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Milo\u0161 Fetter",
+        "email": "fetter@kky.zcu.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": "georgiev@kky.zcu.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "University of West Bohemia, Czech Republic",
+        "email": null,
+        "url": "http://ccy.zcu.cz",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "ELIXIR-CZ",
+        "email": null,
+        "url": "https://www.elixir-czech.cz/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Consortium",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "TA CR",
+        "email": null,
+        "url": "https://www.tacr.cz/index.php/en/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Funding agency",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": "georgiev@ntis.zcu.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Support"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": "georgiev@ntis.zcu.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-CZ",
+    "additionDate": "2016-09-19T22:07:51Z",
+    "lastUpdate": "2025-11-25T11:09:17.352610Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "fetter",
+        "fjani",
+        "katerinawolf"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "JASP",
+    "description": "JASP is an open-source statistics program that is free, friendly, and flexible. Armed with an easy-to-use GUI, JASP allows both classical and Bayesian analyses.",
+    "homepage": "https://jasp-stats.org/",
+    "biotoolsID": "jasp",
+    "biotoolsCURIE": "biotools:jasp",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3421",
+        "term": "Surgery"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0611",
+        "term": "Electron microscopy"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "AGPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://jasp-stats.org/download/",
+        "type": "Downloads page",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://jasp-stats.org/installation-guide/",
+        "type": [
+          "Installation instructions"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://jasp-stats.org/faq/",
+        "type": [
+          "FAQ"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.31234/OSF.IO/67DCB",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "Kigaard",
+    "additionDate": "2021-10-04T08:14:41.487821Z",
+    "lastUpdate": "2025-11-25T11:09:12.512597Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "n.m.palmblad@lumc.nl"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "XNAT-PIC",
+    "description": "XNAT for Preclinical Imaging Centers (XNAT-PIC) is a free and open-source Windows desktop application, which offers several tools to expand the XNAT core functionalities to support the preclinical imaging community and to promote open science practices. XNAT-PIC has been developed in collaboration with the University of Turin (UniTO) and the Institute of Biostructures and Bioimaging, National Research Council of Italy (IBB-CNR), and was supported by EU projects and Euro-BioImaging. https://www.eurobioimaging.eu/image-data-services/tool-development/preclinical-data-tools/",
+    "homepage": "https://www.cim.unito.it/website/research/research_xnat.php",
+    "biotoolsID": "xnat-pic",
+    "biotoolsCURIE": "biotools:xnat-pic",
+    "version": [
+      "v2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3553",
+            "term": "Image annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3434",
+            "term": "Conversion"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Data deposition"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Data management"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3379",
+        "term": "Preclinical and clinical studies"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4012",
+        "term": "FAIR data"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0219",
+        "term": "Data curation and archival"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [
+      "Python",
+      "MATLAB"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/cim-unito/XNAT-PIC",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://www.cim.unito.it/website/download/XNAT-PIC-2.0.0-win32.msi",
+        "type": "Software package",
+        "note": null,
+        "version": "v2.0"
+      }
+    ],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1007/s10278-022-00612-z",
+        "pmid": "35304674",
+        "pmcid": "PMC9485318",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "XNAT-PIC: Extending XNAT to Preclinical Imaging Centers",
+          "abstract": "",
+          "date": "2022-08-01T00:00:00Z",
+          "citationCount": 4,
+          "authors": [],
+          "journal": "Journal of Digital Imaging"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Dario Livio Longo",
+        "email": "dario.longo@unito.it",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-6906-9925",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Francesco Gammaraccio",
+        "email": "francesco.gammaraccio@unito.it",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Alessandro Paglialonga",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Sara Zullino",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-3066-9357",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Jennifer",
+    "additionDate": "2022-06-28T10:18:38.987687Z",
+    "lastUpdate": "2025-11-24T14:39:54.593440Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "Feriel"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "almondcv2",
+    "description": "Open RGB Imaging Workflow for Morphological and Morphometric Analysis",
+    "homepage": "https://github.com/jorgemasgomez/almondcv2",
+    "biotoolsID": "almondcv2",
+    "biotoolsCURIE": "biotools:almondcv2",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3810",
+        "term": "Agricultural science"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python",
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/jorgemasgomez/almondcv2",
+        "type": [
+          "Repository"
+        ],
+        "note": "Repository"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/jorgemasgomez/almondcv2",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2025.05.05.652179",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jorge Mas G\u00f3mez",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "jmgomez",
+    "additionDate": "2025-11-23T16:04:41.658509Z",
+    "lastUpdate": "2025-11-23T16:12:22.606390Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "telogator2",
+    "description": "A method for measuring allele-specific TL and characterizing telomere variant repeat (TVR) sequences from long reads.",
+    "homepage": "https://github.com/zstephens/telogator2",
+    "biotoolsID": "telogator2",
+    "biotoolsCURIE": "biotools:telogator2",
+    "version": [
+      "2.2.2"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "smeds",
+    "additionDate": "2025-11-21T18:58:29.336329Z",
+    "lastUpdate": "2025-11-21T18:58:29.340495Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PlaceBack",
+    "description": "This tool enables in silico design of synthetic promoters in yeast . It predicts optimal insertion sites for transcription factor binding sites (TFBSs) into native promoters with no prior experimental characterization of any of the sequences.",
+    "homepage": "https://www.kky.zcu.cz/en/Tools/placeback",
+    "biotoolsID": "placeback",
+    "biotoolsCURIE": "biotools:placeback",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2533",
+        "term": "DNA mutation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3895",
+        "term": "Synthetic biology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [
+      "Tools"
+    ],
+    "elixirNode": [
+      "Czech Republic"
+    ],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://www.kky.zcu.cz/en/Tools/placeback",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2025.08.27.672570",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Lukas Kuhajda",
+        "email": "kuhajdal@ntis.zcu.cz",
+        "url": null,
+        "orcidid": "https://orcid.org/0009-0009-0032-6493",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": "georgiev@kky.zcu.cz",
+        "url": null,
+        "orcidid": "https://orcid.org/0009-0008-2165-8561",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Tomas Honzik",
+        "email": "thonzik@ntis.zcu.cz",
+        "url": null,
+        "orcidid": "https://orcid.org/0009-0000-3593-4557",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Jan Svec",
+        "email": "honzas@kky.zcu.cz",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-8362-5927",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "University of West Bohiemia in Pilsen, Czech Republic",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "ELIXIR-CZ",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "e-INFRA CZ",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "Daniel Georgiev",
+        "email": "georgiev@kky.zcu.cz",
+        "url": null,
+        "orcidid": "https://orcid.org/0009-0008-2165-8561",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "kuhajdal",
+    "additionDate": "2025-11-21T13:20:20.022143Z",
+    "lastUpdate": "2025-11-21T13:20:20.024315Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Overall survival in neuroblastoma by GIBI230 (EUCAIM-SW-079_T-02-04-008)",
+    "description": "A machine learning-based tool to estimate the overall survival probability in patients with neuroblastoma, supporting clinical decision-making and prognosis.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "overall_survival_in_neuroblastoma",
+    "biotoolsCURIE": "biotools:overall_survival_in_neuroblastoma",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T11:02:38.369484Z",
+    "lastUpdate": "2025-11-20T17:09:35.072981Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Overall survival in glioblastoma multiforme (EUCAIM-SW-078_T-02-04-007)",
+    "description": "A machine learning model that predicts overall survival in patients with glioblastoma, using radiomic and clinical features.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "overall_survival_and_treatment_response_in_glioblastoma_multiforme",
+    "biotoolsCURIE": "biotools:overall_survival_and_treatment_response_in_glioblastoma_multiforme",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T11:01:13.461164Z",
+    "lastUpdate": "2025-11-20T17:09:24.165290Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Volumetry analysis (EUCAIM-SW-061_T-02-01-009)",
+    "description": "Performs volumetric analysis of brain structures by segmenting and calculating the volume of grey matter, white matter, and CSF. Results support studies on neurodegeneration, development, or disease progression.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "volumetry_analysis",
+    "biotoolsCURIE": "biotools:volumetry_analysis",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T10:58:25.526645Z",
+    "lastUpdate": "2025-11-20T17:09:10.150020Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Deep features extraction (EUCAIM-SW-059_T-02-01-007)",
+    "description": "Extracts deep features from MR images using pretrained neural networks. These features can be used for classification, clustering, or survival prediction tasks in medical imaging.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "deep_features_extraction",
+    "biotoolsCURIE": "biotools:deep_features_extraction",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T10:56:54.107090Z",
+    "lastUpdate": "2025-11-20T17:08:45.265170Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "R1 and T1 maps extraction (EUCAIM-SW-058_T-02-01-006)",
+    "description": "Computes R1 and T1 maps from MR images, showing the rate and time of longitudinal relaxation. These are key quantitative biomarkers for tissue characterization.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "r1_and_t1_maps_extraction",
+    "biotoolsCURIE": "biotools:r1_and_t1_maps_extraction",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T10:54:55.801249Z",
+    "lastUpdate": "2025-11-20T17:08:17.412984Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Diffusion maps extraction (EUCAIM-SW-057_T-02-01-005)",
+    "description": "Extracts diffusion-related maps (e.g., ADC, IVIM, Kurtosis) from DWI sequences to evaluate microstructural properties of tissues, commonly used in oncology and neurology.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "diffusion_maps_extraction",
+    "biotoolsCURIE": "biotools:diffusion_maps_extraction",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T10:53:18.816046Z",
+    "lastUpdate": "2025-11-20T17:07:39.619676Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "R2 maps extraction (EUCAIM-SW-056_T-02-01-004)",
+    "description": "Tool for calculating R2 maps from T2*-weighted images. These maps reflect tissue relaxation rates and can be used to assess tissue properties and detect abnormalities.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "r2_maps_extraction",
+    "biotoolsCURIE": "biotools:r2_maps_extraction",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T10:51:47.444616Z",
+    "lastUpdate": "2025-11-20T17:07:21.909370Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Radiomic features extraction (EUCAIM-SW-055_T-02-01-003)",
+    "description": "Implemented by GIBI230, this tool is a Docker-based software designed for extracting radiomic features from 3D medical images in NIfTI format using the PyRadiomics library (if DICOM images, the DICOM to NIFTI converter must be run before using this tool). It streamlines the radiomics calculation process by generating a structured CSV file containing all extracted variables from medical images.\nThe dockerized software enables users to configure parameters like filters, bin width, resampling spacing, and normalization settings can be specified. The output radiomic variables provide quantitative information for further analysis in medical imaging research and machine learning applications. \nSpecially important the parameter selection of the band width. For robust and reproducible results, a bin width of 5 is commonly recommended, but it should be adjusted based on image resolution, modality, and noise levels.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "gibi230_radiomic_features_extraction",
+    "biotoolsCURIE": "biotools:gibi230_radiomic_features_extraction",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1148/ryai.230208",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Reproducibility Analysis of Radiomic Features on T2-weighted MR Images after Processing and Segmentation Alterations in Neuroblastoma Tumors",
+          "abstract": "",
+          "date": "2024-07-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [],
+          "journal": "Radiology: Artificial Intelligence"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "pedromiguel_martinez_HULAFE",
+    "additionDate": "2024-12-23T12:44:47.964606Z",
+    "lastUpdate": "2025-11-20T17:07:08.487226Z",
+    "editPermission": {
+      "type": "group",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Perfusion maps extraction (EUCAIM-SW-054_T-02-01-002)",
+    "description": "This tool extracts perfusion maps from dynamic imaging data (e.g., DCE-MRI) using pharmacokinetic models or semi-quantitative methods. It supports the evaluation of blood flow and tissue vascularity.",
+    "homepage": "https://www.acim.lafe.san.gva.es/acim/?page_id=675&lang=es",
+    "biotoolsID": "perfusion_maps_extraction",
+    "biotoolsCURIE": "biotools:perfusion_maps_extraction",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.linkedin.com/company/grupo-de-investigaci%C3%B3n-biom%C3%A9dica-en-imagen/",
+        "type": [
+          "Social media"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GIBI230 - HULAFE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "casopon",
+    "additionDate": "2025-05-29T10:48:56.760940Z",
+    "lastUpdate": "2025-11-20T17:06:53.163988Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "pedromiguel_martinez_HULAFE"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GrapeMine",
+    "description": "An integrated database for grapevine data",
+    "homepage": "http://urgi.versailles.inra.fr/GrapeMine",
+    "biotoolsID": "GrapeMine",
+    "biotoolsCURIE": "biotools:GrapeMine",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1255",
+              "term": "Sequence features"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2353",
+              "term": "Ontology data"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3753",
+              "term": "Over-representation data"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3786",
+              "term": "Query script"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1255",
+              "term": "Sequence features"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal",
+      "Web service",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Data management"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Java",
+      "R",
+      "Python",
+      "JavaScript",
+      "Ruby",
+      "Perl"
+    ],
+    "license": "LGPL-2.1",
+    "collectionID": [],
+    "maturity": "Legacy",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://registry.intermine.org",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      },
+      {
+        "url": "http://intermine.org",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://intermine.readthedocs.org/en/latest/web-services/",
+        "type": [
+          "API documentation"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://flymine.readthedocs.io/en/latest/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/bts577",
+        "pmid": "23023984",
+        "pmcid": "PMC3516146",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "InterMine: A flexible data warehouse system for the integration and analysis of heterogeneous biological data",
+          "abstract": "",
+          "date": "2012-12-01T00:00:00Z",
+          "citationCount": 209,
+          "authors": [],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "InterMine",
+    "additionDate": "2019-11-27T10:46:35Z",
+    "lastUpdate": "2025-11-19T23:25:10.182839Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Tabular Data Curator",
+    "description": "A fully automated service which can be applied on any kind of tabular data (e.g. clinical) to automatically identify duplicated fields (lexically similar and/or highly correlated features), outliers, data inconsistencies. It can also deal with missing values through the application of data imputers.",
+    "homepage": "https://github.com/vpz4/TDC",
+    "biotoolsID": "tabular_data_curator",
+    "biotoolsCURIE": "biotools:tabular_data_curator",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Web API"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3572",
+        "term": "Data quality management"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "EUPL-1.1",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/vpz4/TDC",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://harbor.eucaim.cancerimage.eu/harbor/projects/3/repositories/tdc-app/artifacts-tab",
+        "type": "Container file",
+        "note": "EUCAIM baseline version",
+        "version": "v1.0.0"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://docs.google.com/document/d/1UfTeZeXi5TzUWsQox3HNRolkpCROcfn8/edit?usp=drive_link&ouid=105979482259582415027&rtpof=true&sd=true",
+        "type": [
+          "Training material"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/vpz4/TDC",
+        "type": [
+          "API documentation"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1016/j.compbiomed.2019.03.001",
+        "pmid": "30878889",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Medical data quality assessment: On the development of an automated framework for medical data curation",
+          "abstract": "",
+          "date": "2019-04-01T00:00:00Z",
+          "citationCount": 88,
+          "authors": [],
+          "journal": "Computers in Biology and Medicine"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "bpezoulas",
+    "additionDate": "2025-10-15T12:28:27.006057Z",
+    "lastUpdate": "2025-11-19T14:43:51.362843Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "LPSN",
+    "description": "The List of Prokaryotic names with Standing in Nomenclature (LPSN) provides comprehensive information on the nomenclature of prokaryotes and much more.",
+    "homepage": "https://lpsn.dsmz.de/",
+    "biotoolsID": "lpsn",
+    "biotoolsCURIE": "biotools:lpsn",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "pnu",
+        "type": "isNewVersionOf"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2429",
+            "term": "Mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0637",
+        "term": "Taxonomy"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3303",
+        "term": "Medicine"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://lpsn.dsmz.de/text/faq",
+        "type": [
+          "FAQ"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1099/ijsem.0.006943",
+        "pmid": "41129200",
+        "pmcid": "PMC12548757",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "List of Recommended Names for bacteria of medical importance: report of the Ad Hoc Committee on Mitigating Changes in Prokaryotic Nomenclature",
+          "abstract": "",
+          "date": "2025-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [],
+          "journal": "International Journal of Systematic and Evolutionary Microbiology"
+        }
+      },
+      {
+        "doi": "10.1093/nar/gkaf1110",
+        "pmid": "41160892",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.1093/nar/gkab902",
+        "pmid": "34634793",
+        "pmcid": "PMC8728197",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "TYGS and LPSN: A database tandem for fast and reliable genome-based classification and nomenclature of prokaryotes",
+          "abstract": "",
+          "date": "2022-01-07T00:00:00Z",
+          "citationCount": 1496,
+          "authors": [],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Leibniz Institute DSMZ - German Collection of Microorganisms and Cell Cultures",
+        "email": null,
+        "url": "https://www.dsmz.de",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "International Committee on Systematics of Prokaryotes (ICSP)",
+        "email": null,
+        "url": "https://the-icsp.org/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Consortium",
+        "typeRole": [
+          "Support"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mgoeker",
+    "additionDate": "2022-12-27T03:15:36.449191Z",
+    "lastUpdate": "2025-11-19T14:24:53.723427Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "mgoeker"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "TYGS",
+    "description": "Automated high-throughput platform for state-of-the-art genome-based taxonomy.",
+    "homepage": "https://tygs.dsmz.de",
+    "biotoolsID": "TYGS",
+    "biotoolsCURIE": "biotools:TYGS",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Web service",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0637",
+        "term": "Taxonomy"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0084",
+        "term": "Phylogeny"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3301",
+        "term": "Microbiology"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [],
+    "license": "Unlicense",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://tygs.dsmz.de/faqs",
+        "type": [
+          "FAQ"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkaf1110",
+        "pmid": "41160892",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      },
+      {
+        "doi": "10.1093/nar/gkab902",
+        "pmid": "34634793",
+        "pmcid": "PMC8728197",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "TYGS and LPSN: A database tandem for fast and reliable genome-based classification and nomenclature of prokaryotes",
+          "abstract": "",
+          "date": "2022-01-07T00:00:00Z",
+          "citationCount": 1496,
+          "authors": [],
+          "journal": "Nucleic Acids Research"
+        }
+      },
+      {
+        "doi": "10.1038/S41467-019-10210-3",
+        "pmid": "31097708",
+        "pmcid": "PMC6522516",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "TYGS is an automated high-throughput platform for state-of-the-art genome-based taxonomy",
+          "abstract": "",
+          "date": "2019-12-01T00:00:00Z",
+          "citationCount": 2403,
+          "authors": [],
+          "journal": "Nature Communications"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Markus G\u00f6ker",
+        "email": "markus.goeker@dsmz.de",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-5144-6200",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mgoeker",
+    "additionDate": "2019-08-09T13:13:30Z",
+    "lastUpdate": "2025-11-19T14:16:09.917238Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "mgoeker"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "NLmCED Filter",
+    "description": "The NLmCED (Non Local mean Coherence Enhancing Diffusion) filter is a denoising tool aimed to reduce Rician Noise in 3D MR images. It is a combination between two filters such as the Non-Local mean filter and the Anisotropic Diffusion tensor method with an estimator of Rician noise. The NLmCED filter can benefit from the noise reduction capabilities of the NLM filter while maintaining the edge-preserving characteristics of anisotropic diffusion.",
+    "homepage": "https://github.com/Feriel87/Denoising-CEST-MRI/tree/main/NLmCED_Filter",
+    "biotoolsID": "nlmced_filter",
+    "biotoolsCURIE": "biotools:nlmced_filter",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Data filtering"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3579",
+                "term": "JPG"
+              },
+              {
+                "uri": "http://edamontology.org/format_3626",
+                "term": "MAT"
+              },
+              {
+                "uri": "http://edamontology.org/format_3548",
+                "term": "DICOM format"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Python",
+      "MATLAB"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "collectionID": [
+      "EUCAIM"
+    ],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/FerielRamdhane/Denoising-CEST-MRI/tree/main/NLmCED_Filter",
+        "type": [
+          "Repository"
+        ],
+        "note": "Github Link"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://docs.google.com/document/d/1kxN0Jrn6xukAi6kVSmBdo1GmfkXNZ-5B/edit?usp=sharing&ouid=114076787312989347088&rtpof=true&sd=true",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1504/IJCVR.2018.090012",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "A new method for three-dimensional magnetic resonance images denoising",
+          "abstract": "",
+          "date": "2018-01-01T00:00:00Z",
+          "citationCount": 3,
+          "authors": [],
+          "journal": "International Journal of Computational Vision and Robotics"
+        }
+      },
+      {
+        "doi": "10.1002/mrm.28676",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Evaluation of a similarity anisotropic diffusion denoising approach for improving in vivo CEST-MRI tumor pH imaging",
+          "abstract": "",
+          "date": "2021-06-01T00:00:00Z",
+          "citationCount": 20,
+          "authors": [],
+          "journal": "Magnetic Resonance in Medicine"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Feriel Romdhane",
+        "email": "ferielromdhane@yahoo.fr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-5854-9341",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Feriel",
+    "additionDate": "2023-07-13T08:14:40.190855Z",
+    "lastUpdate": "2025-11-19T08:21:46.074848Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ACPred",
+    "description": "Computational Tool for the Prediction and Analysis of Anticancer Peptides.",
+    "homepage": "http://codes.bio/acpred/",
+    "biotoolsID": "ACPred",
+    "biotoolsCURIE": "biotools:ACPred",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0252",
+            "term": "Peptide immunogenicity prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "Unlicense",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/Shoombuatong2527/acpred",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/chaninlab/acpred-webserver",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.3390/MOLECULES24101973",
+        "pmid": "31121946",
+        "pmcid": "PMC6571645",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "ACPred: A computational tool for the prediction and analysis of anticancer peptides",
+          "abstract": "\u00a9 2019 MDPI AG. All rights reserved.Anticancer peptides (ACPs) have emerged as a new class of therapeutic agent for cancer treatment due to their lower toxicity as well as greater efficacy, selectivity and specificity when compared to conventional small molecule drugs. However, the experimental identification of ACPs still remains a time-consuming and expensive endeavor. Therefore, it is desirable to develop and improve upon existing computational models for predicting and characterizing ACPs. In this study, we present a bioinformatics tool called the ACPred, which is an interpretable tool for the prediction and characterization of the anticancer activities of peptides. ACPred was developed by utilizing powerful machine learning models (support vector machine and random forest) and various classes of peptide features. It was observed by a jackknife cross-validation test that ACPred can achieve an overall accuracy of 95.61% in identifying ACPs. In addition, analysis revealed the following distinguishing characteristics that ACPs possess: (i) hydrophobic residue enhances the cationic properties of \u03b1-helical ACPs resulting in better cell penetration; (ii) the amphipathic nature of the \u03b1-helical structure plays a crucial role in its mechanism of cytotoxicity; and (iii) the formation of disulfide bridges on \u03b2-sheets is vital for structural maintenance which correlates with its ability to kill cancer cells. Finally, for the convenience of experimental scientists, the ACPred web server was established and made freely available online.",
+          "date": "2019-01-01T00:00:00Z",
+          "citationCount": 42,
+          "authors": [
+            {
+              "name": "Schaduangrat N."
+            },
+            {
+              "name": "Nantasenamat C."
+            },
+            {
+              "name": "Prachayasittikul V."
+            },
+            {
+              "name": "Shoombuatong W."
+            }
+          ],
+          "journal": "Molecules"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Watshara Shoombuatong",
+        "email": "watshara.sho@mahidol.ac.th",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-3394-8709",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "hans",
+    "additionDate": "2019-08-09T13:07:09Z",
+    "lastUpdate": "2025-11-17T12:41:12.905009Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "ningning"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "LexicMap",
+    "description": "LexicMap is a nucleotide sequence alignment tool for efficiently querying gene, plasmid, viral, or long-read sequences (>100 bp) against up to millions of prokaryotic genomes.",
+    "homepage": "https://bioinf.shenwei.me/LexicMap/",
+    "biotoolsID": "lexicmap",
+    "biotoolsCURIE": "biotools:lexicmap",
+    "version": [
+      "v0.7.0",
+      "v0.6.1",
+      "v0.6.0",
+      "v0.5.0",
+      "v0.4.0",
+      "v0.3.0",
+      "v0.2.0",
+      "v0.1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [
+      "Other"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/shenwei356/LexicMap",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://bioinf.shenwei.me/LexicMap/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2024.08.30.610459",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Wei Shen",
+        "email": "shenwei356@gmail.com",
+        "url": "http://shenwei.me",
+        "orcidid": "https://orcid.org/0000-0002-8099-8258",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "smeds",
+    "additionDate": "2025-06-30T15:03:36.801398Z",
+    "lastUpdate": "2025-11-17T12:41:11.971171Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "shenwei356"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "protein-quest",
+    "description": "Python package to search/retrieve/filter proteins and protein structures.",
+    "homepage": "http://www.bonvinlab.org/protein-quest/",
+    "biotoolsID": "protein-quest",
+    "biotoolsCURIE": "biotools:protein-quest",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/haddocking/protein-quest",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/haddocking/protein-quest/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://pypi.org/project/protein-quest",
+        "type": "Software package",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://www.bonvinlab.org/protein-quest/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.5281/zenodo.16941288",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "sverhoeven",
+    "additionDate": "2025-11-17T10:03:13.644804Z",
+    "lastUpdate": "2025-11-17T10:05:01.348125Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "FPNuNet",
+    "description": "FPNuNet addresses these limitations through a frequency-aware prompt-guided architecture that integrates RGB and Hematoxylin-Eosin-Diaminobenzidine channels via a color fusion stem, processes features through SAM-based structural and ViT-based semantic encoders modulated by lightweight prompt adapters, and employs a progressive frequency-aware residual global fusion neck to aggregate multi-scale features. The network utilizes three collaborative decoder branches to jointly predict binary masks, horizontal-vertical vectors, and nuclear types, enabling robust performance across diverse IHC staining conditions. Experimental evaluation on the CD47-IHCNuSC dataset demonstrates that FPNuNet consistently outperforms state-of-the-art baselines in both segmentation accuracy and classification robustness.",
+    "homepage": "https://github.com/LuluQin766/FPNuNet",
+    "biotoolsID": "fpnunet",
+    "biotoolsCURIE": "biotools:fpnunet",
+    "version": [
+      "1.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "LuluQin766",
+    "additionDate": "2025-11-17T05:51:48.102275Z",
+    "lastUpdate": "2025-11-17T05:52:12.565968Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MetFusion",
+    "description": "Approach to combine the knowledge from spectral databases like MassBank with the multitude of candidates generated by fragmenters such as MetFrag.\nThe functionality of the original MetFusion application has been integrated into MetFrag, MetFusion itself has been deactivated.",
+    "homepage": "http://msbi.ipb-halle.de/MetFusion/",
+    "biotoolsID": "metfusion",
+    "biotoolsCURIE": "biotools:metfusion",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3214",
+            "term": "Spectral analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Legacy",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://msbi.ipb-halle.de/MetFusion/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1002/jms.3123",
+        "pmid": "23494783",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MetFusion: Integration of compound identification strategies",
+          "abstract": "",
+          "date": "2013-03-01T00:00:00Z",
+          "citationCount": 146,
+          "authors": [],
+          "journal": "Journal of Mass Spectrometry"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "mgerlich@ipb-halle.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "sneumann",
+    "additionDate": "2017-01-17T15:07:56Z",
+    "lastUpdate": "2025-11-16T16:31:08.158692Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "proteomics.bio.tools",
+        "recetox-specdatri"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MetFamily",
+    "description": "Web application designed for the identification of regulated metabolite families. This is possible on the basis of metabolite profiles for a set of MS\u00b9 features as well as one MS/MS spectrum for each MS\u00b9 feature. Group-discriminating MS\u00b9 features are identified using a PCA of metabolite profiles and metabolite families are identified using a HCA of MS/MS spectra. Regulated metabolite families are identified by considering group-discriminating MS\u00b9 features from corporate metabolite families.",
+    "homepage": "http://msbi.ipb-halle.de/MetFamily/",
+    "biotoolsID": "metfamily",
+    "biotoolsCURIE": "biotools:metfamily",
+    "version": [
+      "1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0226",
+            "term": "Annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3502",
+            "term": "Chemical similarity enrichment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3694",
+            "term": "Mass spectrum visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3731",
+            "term": "Sample comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2996",
+            "term": "Structure classification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0943",
+              "term": "Mass spectrometry spectra"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              },
+              {
+                "uri": "http://edamontology.org/format_4058",
+                "term": "mzTab-M"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2968",
+              "term": "Image"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              }
+            ]
+          }
+        ],
+        "note": "Output of MS-DIAL is recommended as input format. However, alternative data sources can also be used as described in the MetFamily input specification.\nPrincipal component analysis of MS1 data and hierarchical cluster analysis of MS/MS data can be exported.",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "Freeware",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://pubs.acs.org/doi/abs/10.1021/acs.analchem.6b01569",
+        "type": [
+          "User manual"
+        ],
+        "note": "Is available in the 'About' tab of the web app (http://msbi.ipb-halle.de/MetFamily/) and as supplement of the publication."
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1021/acs.analchem.6b01569",
+        "pmid": "27452369",
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Discovering regulated metabolite families in untargeted metabolomics studies",
+          "abstract": "",
+          "date": "2016-08-16T00:00:00Z",
+          "citationCount": 59,
+          "authors": [],
+          "journal": "Analytical Chemistry"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Treutler, Hendrik",
+        "email": "hendrik.treutler@ipb-halle.de",
+        "url": "http://www.ipb-halle.de/suche/?tx_solr[q]=treutler&tx_solr[filter][0]=type%3Atx_avonisintranet_domain_model_employees",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "sneumann",
+    "additionDate": "2017-04-13T11:46:05Z",
+    "lastUpdate": "2025-11-16T16:25:44.917122Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "Treutler"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  }
+]

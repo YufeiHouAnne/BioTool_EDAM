@@ -1,0 +1,6328 @@
+[
+  {
+    "name": "Mycobacterium leprae genome database",
+    "description": "Mycobacterium leprae genome database.",
+    "homepage": "http://genolist.pasteur.fr/Leproma/",
+    "biotoolsID": "leproma",
+    "biotoolsCURIE": "biotools:leproma",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1097",
+              "term": "Sequence accession (nucleic acid)"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0916",
+              "term": "Gene report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1026",
+              "term": "Gene symbol"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0916",
+              "term": "Gene report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "DRCAT"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://genolist.pasteur.fr/Leproma/help/general.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "DRCAT",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Documentor"
+        ],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "lmj@pasteur.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "DRCAT",
+    "additionDate": "2015-09-30T15:58:09Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GenoCanyon",
+    "description": "Whole-genome functional annotation approach based on unsupervised statistical learning.",
+    "homepage": "http://genocanyon.med.yale.edu/",
+    "biotoolsID": "genocanyon",
+    "biotoolsCURIE": "biotools:genocanyon",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0415",
+            "term": "Nucleic acid feature detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0362",
+            "term": "Genome annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0219",
+        "term": "Data submission, annotation and curation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_1775",
+        "term": "Function analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/genocanyon-predict-functional-non-coding-regions-in-human-genome.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://genocanyon.med.yale.edu/GenoCanyon_FAQ.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "26015273",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "A statistical framework to predict functional non-coding regions in the human genome through integrated analysis of annotation data",
+          "abstract": "Identifying functional regions in the human genome is a major goal in human genetics. Great efforts have been made to functionally annotate the human genome either through computational predictions, such as genomic conservation, or high-throughput experiments, such as the ENCODE project. These efforts have resulted in a rich collection of functional annotation data of diverse types that need to be jointly analyzed for integrated interpretation and annotation. Here we present GenoCanyon, a whole-genome annotation method that performs unsupervised statistical learning using 22 computational and experimental annotations thereby inferring the functional potential of each position in the human genome. With GenoCanyon, we are able to predict many of the known functional regions. The ability of predicting functional regions as well as its generalizable statistical framework makes GenoCanyon a unique and powerful tool for whole-genome annotation. The GenoCanyon web server is available at http://genocanyon.med.yale.edu.",
+          "date": "2015-05-27T00:00:00Z",
+          "citationCount": 63,
+          "authors": [
+            {
+              "name": "Lu Q."
+            },
+            {
+              "name": "Hu Y."
+            },
+            {
+              "name": "Sun J."
+            },
+            {
+              "name": "Cheng Y."
+            },
+            {
+              "name": "Cheung K.-H."
+            },
+            {
+              "name": "Zhao H."
+            }
+          ],
+          "journal": "Scientific Reports"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "hongyu.zhao@yale.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:45:20Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 1,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MultiGlycan",
+    "description": "Helps user to gather glycan profile information from LC-MS Spectra. It also reports quantity of specific glycan composition.",
+    "homepage": "http://darwin.informatics.indiana.edu/col/MultiGlycan/",
+    "biotoolsID": "multiglycan",
+    "biotoolsCURIE": "biotools:multiglycan",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3214",
+            "term": "Spectral analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3292",
+        "term": "Biochemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0219",
+        "term": "Data submission, annotation and curation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0601",
+        "term": "Protein modifications"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [
+      "C++",
+      "C#"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/multiglycan-0-9-2-2-annotation-of-glycomic-profiles-in-the-lc-ms-data.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://darwin.informatics.indiana.edu/col/MultiGlycan/download/MultiGlycan_ESI_Manual.pdf",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "23610369",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Automated annotation and quantification of glycans using liquid chromatography-mass spectrometry",
+          "abstract": "Summary: As a common post-translational modification, protein glycosylation plays an important role in many biological processes, and it is known to be associated with human diseases. Mass spectrometry (MS)-based glycomic profiling techniques have been developed to measure the abundances of glycans in complex biological samples and applied to the discovery of putative glycan biomarkers. To automate the annotation of glycomic profiles in the liquid chromatography-MS (LC-MS) data, we present here a user-friendly software tool, MultiGlycan, implemented in C# on Windows systems. We tested MultiGlycan by using several glycomic profiling datasets acquired using LC-MS under different preparations and show that MultiGlycan executes fast and generates robust and reliable results. \u00a9 The Author 2013.",
+          "date": "2013-07-01T00:00:00Z",
+          "citationCount": 28,
+          "authors": [
+            {
+              "name": "Yu C.-Y."
+            },
+            {
+              "name": "Mayampurath A."
+            },
+            {
+              "name": "Hu Y."
+            },
+            {
+              "name": "Zhou S."
+            },
+            {
+              "name": "Mechref Y."
+            },
+            {
+              "name": "Tang H."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Chuan-Yih Yu",
+        "email": "chuyu@indiana.edu",
+        "url": "http://darwin.informatics.indiana.edu/col/MultiGlycan/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Haixu Tang",
+        "email": "hatang@indiana.edu",
+        "url": "http://darwin.informatics.indiana.edu/col/MultiGlycan/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:51:59Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Omics Pipe",
+    "description": "Open-source, modular computational platform that automates best practice multi-omics data analysis pipelines published in Nature Protocols and other commonly used pipelines, such as GATK.",
+    "homepage": "http://sulab.org/tools/omics-pipe/",
+    "biotoolsID": "omics_pipe",
+    "biotoolsCURIE": "biotools:omics_pipe",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3760",
+            "term": "Service management"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2945",
+            "term": "Analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3391",
+        "term": "Omics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/omics-pipe-1-1-3-a-computational-framework-for-reproducible-next-generation-sequencing-analysis.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://sulab.org/tools/omics-pipe/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "25637560",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Omics Pipe: A community-based framework for reproducible multi-omics data analysis",
+          "abstract": "\u00a9 The Author 2015. Published by Oxford University Press. All rights reserved.Motivation: Omics Pipe (http://sulab.scripps.edu/omicspipe) is a computational framework that automates multi-omics data analysis pipelines on high performance compute clusters and in the cloud. It supports best practice published pipelines for RNA-seq, miRNA-seq, Exome-seq, Whole- Genome sequencing, ChIP-seq analyses and automatic processing of data from The Cancer Genome Atlas (TCGA). Omics Pipe provides researchers with a tool for reproducible, open source and extensible next generation sequencing analysis. The goal of Omics Pipe is to democratize next-generation sequencing analysis by dramatically increasing the accessibility and reproducibility of best practice computational pipelines, which will enable researchers to generate biologically meaningful and interpretable results. Results: Using Omics Pipe, we analyzed 100 TCGA breast invasive carcinoma paired tumor-normal datasets based on the latest UCSC hg19 RefSeq annotation. Omics Pipe automatically downloaded and processed the desired TCGA samples on a high throughput compute cluster to produce a results report for each sample. We aggregated the individual sample results and compared them to the analysis in the original publications. This comparison revealed high overlap between the analyses, as well as novel findings due to the use of updated annotations and methods. Availability and implementation: Source code for Omics Pipe is freely available on the web (https://bitbucket.org/sulab/omics-pipe). Omics Pipe is distributed as a standalone Python package for installation (https://pypi.python.org/pypi/omics-pipe) and as an Amazon Machine Image in Amazon Web Services Elastic Compute Cloud that contains all necessary third-party software dependencies and databases (https://pythonhosted.org/omics-pipe/AWS-installation.html).",
+          "date": "2015-06-01T00:00:00Z",
+          "citationCount": 41,
+          "authors": [
+            {
+              "name": "Fisch K.M."
+            },
+            {
+              "name": "Meissner T."
+            },
+            {
+              "name": "Gioia L."
+            },
+            {
+              "name": "Ducom J.-C."
+            },
+            {
+              "name": "Carland T.M."
+            },
+            {
+              "name": "Loguercio S."
+            },
+            {
+              "name": "Su A.I."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "blog@sulab.org",
+        "url": "http://sulab.org/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:53:15Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SeattleSNPs variation discovery resource",
+    "description": "Database for identifying, genotyping, and modelling the associations between single nucleotide polymorphisms (SNPs) in candidate genes and pathways that underlie inflammatory responses in humans.",
+    "homepage": "http://pga.gs.washington.edu/",
+    "biotoolsID": "seattlesnps",
+    "biotoolsCURIE": "biotools:seattlesnps",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1026",
+              "term": "Gene symbol"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0916",
+              "term": "Gene report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "DRCAT"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://pga.gs.washington.edu/protocols.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "DRCAT",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Documentor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Colleen Davis",
+        "email": "codavis@uw.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "DRCAT",
+    "additionDate": "2015-10-09T16:17:33Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SLIMarray",
+    "description": "Web application that allows microarray facilities to track inventories of arrays, hybridizations performed and charge accrued for services by their customers. Beyond just tracking these separate pieces of information, it provides added value by utilizing the relationships between them. For instance, when hybridizations are entered, transactions are automatically created to deduct used microarrays from the proper inventories and appropriate charges are recorded.",
+    "homepage": "http://slimarray.systemsbiology.net/",
+    "biotoolsID": "slimarray",
+    "biotoolsCURIE": "biotools:slimarray",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2409",
+            "term": "Data handling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Gene expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0219",
+        "term": "Data submission, annotation and curation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Ruby"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/slimarray-0-3-5-lightweight-software-microarray-facility-management.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://slimarray.systemsbiology.net/documentation.php",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "17147785",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "bmarzolf@systesmsbiology.org",
+        "url": "http://slimarray.systemsbiology.net/contact.php",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:59:47Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Nascent",
+    "description": "Completely automatic web-based tool and also a downloadable Java program, capable of modeling and generating protein interaction networks even for non-model organisms. The tool performs protein interaction network modeling through gene-name mapping, and outputs the resulting network in graphical form and also in computer-readable graph-forms, directly applicable by popular network modeling software.",
+    "homepage": "http://nascent.pitgroup.org/",
+    "biotoolsID": "nascent",
+    "biotoolsCURIE": "biotools:nascent",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2464",
+            "term": "Protein-protein interaction prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0637",
+        "term": "Taxonomy"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/nascent-1-2-protein-protein-physical-interaction-network-originating-tool.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://pitgroup.org/nascent/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "19707301",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "https://pitgroup.org/contact/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:52:39Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "FRESCO",
+    "description": "General open-source framework to compress large amounts of biological sequence data.",
+    "homepage": "https://www.informatik.hu-berlin.de/de/forschung/gebiete/wbi/resources#fresco",
+    "biotoolsID": "fresco",
+    "biotoolsCURIE": "biotools:fresco",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0335",
+            "term": "Formatting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3489",
+        "term": "Database management"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3316",
+        "term": "Computer science"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "C++"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/fresco-a-framework-for-referential-sequence-compression.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/hubsw/FRESCO",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "24524158",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "FRESCO: Referential compression of highly similar sequences",
+          "abstract": "In many applications, sets of similar texts or sequences are of high importance. Prominent examples are revision histories of documents or genomic sequences. Modern high-throughput sequencing technologies are able to generate DNA sequences at an ever-increasing rate. In parallel to the decreasing experimental time and cost necessary to produce DNA sequences, computational requirements for analysis and storage of the sequences are steeply increasing. Compression is a key technology to deal with this challenge. Recently, referential compression schemes, storing only the differences between a to-be-compressed input and a known reference sequence, gained a lot of interest in this field. In this paper, we propose a general open-source framework to compress large amounts of biological sequence data called Framework for REferential Sequence COmpression (FRESCO). Our basic compression algorithm is shown to be one to two orders of magnitudes faster than comparable related work, while achieving similar compression ratios. We also propose several techniques to further increase compression ratios, while still retaining the advantage in speed: 1) selecting a good reference sequence; and 2) rewriting a reference sequence to allow for better compression. In addition, we propose a new way of further boosting the compression ratios by applying referential compression to already referentially compressed files (second-order compression). This technique allows for compression ratios way beyond state of the art, for instance, 4,000:1 and higher for human genomes. We evaluate our algorithms on a large data set from three different species (more than 1,000 genomes, more than 3 TB) and on a collection of versions of Wikipedia pages. Our results show that real-time compression of highly similar sequences at high compression ratios is possible on modern hardware. \u00a9 2013 IEEE.",
+          "date": "2013-09-01T00:00:00Z",
+          "citationCount": 57,
+          "authors": [
+            {
+              "name": "Wandelt S."
+            },
+            {
+              "name": "Leser U."
+            }
+          ],
+          "journal": "IEEE/ACM Transactions on Computational Biology and Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "https://www.informatik.hu-berlin.de/de/forschung/gebiete/wbi/contact",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:43:08Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "OLYMPUS",
+    "description": "Automated hybrid clustering method in the field of time series gene expression analysis.",
+    "homepage": "http://biosignal.med.upatras.gr/wordpress/?page_id=173",
+    "biotoolsID": "olympus",
+    "biotoolsCURIE": "biotools:olympus",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2945",
+            "term": "Analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3301",
+        "term": "Microbiology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3324",
+        "term": "Infectious disease"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "MATLAB"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/olympus-hybrid-clustering-method-in-time-series-gene-expression.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://biosignal.med.upatras.gr/wordpress/olympus",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "23796450",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "OLYMPUS: An automated hybrid clustering method in time series gene expression. Case study: Host response after Influenza A (H1N1) infection",
+          "abstract": "The increasing flow of short time series microarray experiments for the study of dynamic cellular processes poses the need for efficient clustering tools. These tools must deal with three primary issues: first, to consider the multi-functionality of genes; second, to evaluate the similarity of the relative change of amplitude in the time domain rather than the absolute values; third, to cope with the constraints of conventional clustering algorithms such as the assignment of the appropriate cluster number. To address these, we propose OLYMPUS, a novel unsupervised clustering algorithm that integrates Differential Evolution (DE) method into Fuzzy Short Time Series (FSTS) algorithm with the scope to utilize efficiently the information of population of the first and enhance the performance of the latter. Our hybrid approach provides sets of genes that enable the deciphering of distinct phases in dynamic cellular processes.We proved the efficiency of OLYMPUS on synthetic as well as on experimental data. The discriminative power of OLYMPUS provided clusters, which refined the so far perspective of the dynamics of host response mechanisms to Influenza A (H1N1). Our kinetic model sets a timeline for several pathways and cell populations, implicated to participate in host response; yet no timeline was assigned to them (e.g. cell cycle, homeostasis). Regarding the activity of B cells, our approach revealed that some antibody-related mechanisms remain activated until day 60 post infection.The Matlab codes for implementing OLYMPUS, as well as example datasets, are freely accessible via the Web (http://biosignal.med.upatras.gr/wordpress/biosignal/). \u00a9 2013 Elsevier Ireland Ltd.",
+          "date": "2013-09-01T00:00:00Z",
+          "citationCount": 7,
+          "authors": [
+            {
+              "name": "Dimitrakopoulou K."
+            },
+            {
+              "name": "Vrahatis A.G."
+            },
+            {
+              "name": "Wilk E."
+            },
+            {
+              "name": "Tsakalidis A.K."
+            },
+            {
+              "name": "Bezerianos A."
+            }
+          ],
+          "journal": "Computer Methods and Programs in Biomedicine"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Prof. Anastasios Bezerianos",
+        "email": "bezer@upatras.gr",
+        "url": "http://biosignal.med.upatras.gr/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:52:59Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "OLS Dialog",
+    "description": "Java front end to the\u00a0Ontology Lookup Service\u00a0allowing easy access to an extensive list of biomedical ontologies.",
+    "homepage": "https://code.google.com/p/ols-dialog/",
+    "biotoolsID": "ols_dialog",
+    "biotoolsCURIE": "biotools:ols_dialog",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0219",
+        "term": "Data submission, annotation and curation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Java"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/ols-dialog-3-4-0-java-front-ontology-lookup-service.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/compomics/ols-dialog/blob/master/README.txt",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "20078892",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "OLS Dialog: An open-source front end to the Ontology Lookup Service",
+          "abstract": "Background: With the growing amount of biomedical data available in public databases it has become increasingly important to annotate data in a consistent way in order to allow easy access to this rich source of information. Annotating the data using controlled vocabulary terms and ontologies makes it much easier to compare and analyze data from different sources. However, finding the correct controlled vocabulary terms can sometimes be a difficult task for the end user annotating these data.Results: In order to facilitate the location of the correct term in the correct controlled vocabulary or ontology, the Ontology Lookup Service was created. However, using the Ontology Lookup Service as a web service is not always feasible, especially for researchers without bioinformatics support. We have therefore created a Java front end to the Ontology Lookup Service, called the OLS Dialog, which can be plugged into any application requiring the annotation of data using controlled vocabulary terms, making it possible to find and use controlled vocabulary terms without requiring any additional knowledge about web services or ontology formats.Conclusions: As a user-friendly open source front end to the Ontology Lookup Service, the OLS Dialog makes it straightforward to include controlled vocabulary support in third-party tools, which ultimately makes the data even more valuable to the biomedical community. \u00a9 2010 Barsnes et al; licensee BioMed Central Ltd.",
+          "date": "2010-01-17T00:00:00Z",
+          "citationCount": 10,
+          "authors": [
+            {
+              "name": "Barsnes H."
+            },
+            {
+              "name": "Cote R.G."
+            },
+            {
+              "name": "Eidhammer I."
+            },
+            {
+              "name": "Martens L."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Harald Barsnes",
+        "email": "harald.barsnes@ii.uib.no",
+        "url": "http://www.uib.no/rg/probe",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:52:58Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "NNPERM",
+    "description": "Neural network program for analysing case-control multi-locus genotype data using a permutation test.",
+    "homepage": "http://www.davecurtis.net/bvnorth/software.html",
+    "biotoolsID": "nnperm",
+    "biotoolsCURIE": "biotools:nnperm",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2945",
+            "term": "Analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3334",
+        "term": "Neurology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [
+      "C"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/nnperm-1-3-analyse-case-control-multi-locus-genotype-data.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.davecurtis.net/bvnorth/software.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "12914569",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Assessing optimal neural network architecture for identifying disease-associated multi-marker genotypes using a permutation test, and application to calpain 10 polymorphisms associated with diabetes",
+          "abstract": "Biallelic markers, such as single nucleotide polymorphisms (SNPs), provide greater information for localising disease loci when treated as multilocus haplotypes, but often haplotypes are not immediately available from multilocus genotypes in case-control studies. An artificial neural network allows investigation of association between disease phenotype and tightly linked markers without requiring haplotype phase and without modelling any evolutionary history for the disease-related haplotypes. The network assesses whether marker haplotypes differ between cases and controls to the extent that classification of disease status based on multi-marker genotypes is achievable. The network is \"trained\" to \"recognise\" affection status based on supplied marker genotypes, and then for each multi-marker genotype it produces outputs which aim to approximate the associated affection status. Next, the genotypes are permuted relative to affection status to produce many random datasets and the process of training and recording of outputs is repeated. The extent to which the ability to predict affection for the real dataset exceeds that for the random datasets measures the statistical significance of the association between multi-marker genotype and affection. This permutation test performs well with simulated case-control datasets, particularly when major gene effects are present. We have explored the effects of systematically varying different network parameters in order to identify their optimal values. We have applied the permutation test to 4 SNPs of the calpain 10 (CAPN10) gene typed in a case-control sample of subjects with type 2 diabetes, impaired glucose tolerance, and controls. We show that the neural network produces more highly significant evidence for association than do single marker tests corrected for the number of markers genotyped. The use of a permutation test could potentially allow conditional analyses which could incorporate known risk factors alongside marker genotypes. Permuting only the marker genotypes relative to affection status and these risk factors would allow the contribution of the markers to disease risk to be independently assessed. \u00a9 University College London 2003.",
+          "date": "2003-07-01T00:00:00Z",
+          "citationCount": 38,
+          "authors": [
+            {
+              "name": "North B.V."
+            },
+            {
+              "name": "Curtis D."
+            },
+            {
+              "name": "Cassell P.G."
+            },
+            {
+              "name": "Hitman G.A."
+            },
+            {
+              "name": "Sham P.C."
+            }
+          ],
+          "journal": "Annals of Human Genetics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.smd.qmul.ac.uk/statgen/bvnorth.html",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:52:27Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PCAtag",
+    "description": "Software that performs tSNP selection using principal component analysis (PCA).",
+    "homepage": "http://www-genepi.med.utah.edu/PCAtag/index.html",
+    "biotoolsID": "pcatag",
+    "biotoolsCURIE": "biotools:pcatag",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2945",
+            "term": "Analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2939",
+            "term": "Principal component plotting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3661",
+            "term": "SNP annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R",
+      "Java"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/pcatag-2-1-selecte-tagging-snps-principal-component-analysis.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www-genepi.med.utah.edu/PCAtag/readme.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "14691953",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Principal Component Analysis for Selection of Optimal SNP-Sets That Capture Intragenic Genetic Variation",
+          "abstract": "Candidate gene association studies often utilize one single nucleotide polymorphism (SNP) for analysis, with an initial report typically not being replicated by subsequent studies. The failure to replicate may result from incomplete or poor identification of disease-related variants or haplotypes, possibly due to naive SNP selection. A method for identification of linkage disequilibrium (LD) groups and selection of SNPs that capture sufficient intra-genic genetic diversity is described. We assume all SNPs with minor allele frequency above a pre-determined frequency have been identified. Principal component analysis (PCA) is applied to evaluate multivariate SNP correlations to infer groups of SNPs in LD (LD-groups) and to establish an optimal set of group-tagging SNPs (gtSNPs) that provide the most comprehensive coverage of intragenic diversity while minimizing the resources necessary to perform an informative association analysis. This PCA method differs from haplotype block (HB) and haplotype-tagging SNP (htSNP) methods, in that an LD-group of SNPs need not be a contiguous DNA fragment. Results of the PCA method compared well with existing htSNP methods while also providing advantages over those methods, including an indication of the optimal number of SNPs needed. Further, evaluation of the method over multiple replicates of simulated data indicated PCA to be a robust method for SNP selection. Our findings suggest that PCA may be a powerful tool for establishing an optimal SNP set that maximizes the amount of genetic variation captured for a candidate gene using a minimal number of SNPs. \u00a9 2003 Wiley-Liss, Inc.",
+          "date": "2004-01-01T00:00:00Z",
+          "citationCount": 80,
+          "authors": [
+            {
+              "name": "Horne B.D."
+            },
+            {
+              "name": "Camp N.J."
+            }
+          ],
+          "journal": "Genetic Epidemiology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www-genepi.med.utah.edu/genepi.html",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:53:45Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "NUCwave",
+    "description": "Bioinformatic tool that generates nucleosome occupation maps.",
+    "homepage": "http://nucleosome.usal.es/nucwave/",
+    "biotoolsID": "nucwave",
+    "biotoolsCURIE": "biotools:nucwave",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0432",
+            "term": "Nucleosome formation or exclusion sequence prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0097",
+        "term": "Nucleic acid structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3125",
+        "term": "DNA binding sites"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/nucwave-v1-generates-nucleosome-occupation-maps.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://nucleosome.usal.es/nucwave/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "25296770",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Comparative analysis of methods for genome-wide nucleosome cartography",
+          "abstract": "\u00a9 The Author 2014. Published by Oxford University Press.Nucleosomes contribute to compacting the genome into the nucleus and regulate the physical access of regulatory proteins to DNA either directly or through the epigenetic modifications of the histone tails. Precise mapping of nucleosome positioning across the genome is, therefore, essential to understanding the genome regulation. In recent years, several experimental protocols have been developed for this purpose that include the enzymatic digestion, chemical cleavage or immunoprecipitation of chromatin followed by next-generation sequencing of the resulting DNA fragments. Here, we compare the performance and resolution of these methods from the initial biochemical steps through the alignment of the millions of short-sequence reads to a reference genome to the final computational analysis to generate genome-wide maps of nucleosome occupancy. Because of the lack of a unified protocol to process data sets obtained through the different approaches, we have developed a new computational tool (NUCwave), which facilitates their analysis, comparison and assessment and will enable researchers to choose the most suitable method for any particular purpose. NUCwave is freely available at http://nucleosome.usal.es/nucwave along with a step-by-step protocol for its use.",
+          "date": "2014-01-01T00:00:00Z",
+          "citationCount": 18,
+          "authors": [
+            {
+              "name": "Quintales L."
+            },
+            {
+              "name": "Vazquez E."
+            },
+            {
+              "name": "Antequera F."
+            }
+          ],
+          "journal": "Briefings in Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "cpg@usal.es",
+        "url": "http://ibfg.es/en/francisco-antequera-en",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:52:34Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "UniGene gene-oriented nucleotide sequence clusters",
+    "description": "Each entry is a set of transcript (expressed sequence tag) sequences that appear to come from the same transcription locus (gene or expressed pseudogene), together with information on protein similarities, gene expression, cDNA clone reagents, and genomic location.",
+    "homepage": "http://www.ncbi.nlm.nih.gov/sites/entrez?db=UniGene",
+    "biotoolsID": "unigene",
+    "biotoolsCURIE": "biotools:unigene",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2594",
+              "term": "UniGene taxon"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1104",
+              "term": "Sequence cluster ID (UniGene)"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3134",
+              "term": "Gene transcript report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0623",
+        "term": "Gene and protein families"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "DRCAT"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.ncbi.nlm.nih.gov/UniGene/help.cgi",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "DRCAT",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Documentor"
+        ],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.ncbi.nlm.nih.gov/home/about/contact.shtml",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "DRCAT",
+    "additionDate": "2015-10-09T17:37:00Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Protomata",
+    "description": "Motif search and discovery in protein sequences.",
+    "homepage": "http://tools.genouest.org/tools/protomata/",
+    "biotoolsID": "protomata",
+    "biotoolsCURIE": "biotools:protomata",
+    "version": [
+      "2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0238",
+            "term": "Sequence motif discovery"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2976",
+              "term": "Protein sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1384",
+              "term": "Sequence alignment (protein)"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2554",
+                "term": "Alignment format (text)"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2071",
+              "term": "Sequence motif (protein)"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2068",
+                "term": "Sequence motif format"
+              }
+            ]
+          }
+        ],
+        "note": "Motif discovery",
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0239",
+            "term": "Sequence motif recognition"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2976",
+              "term": "Protein sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2071",
+              "term": "Sequence motif (protein)"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2068",
+                "term": "Sequence motif format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0858",
+              "term": "Sequence signature matches"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "note": "Motif search",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": "CECILL-2.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://tools.genouest.org/tools/protomata/help",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1007/11564096_50",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "A similar fragments merging approach to learn automata on proteins",
+          "abstract": "We propose here to learn automata for the characterization of proteins families to overcome the limitations of the position-specific characterizations classically used in Pattern Discovery. We introduce a new heuristic approach learning non-deterministic automata based on selection and ordering of significantly similar fragments to be merged and on physico-chemical properties identification. Quality of the characterization of the major intrinsic protein (MIP) family is assessed by leave-one-out cross-validation for a large range of models specificity. \u00a9 Springer-Verlag Berlin Heidelberg 2005.",
+          "date": "2005-12-01T00:00:00Z",
+          "citationCount": 7,
+          "authors": [
+            {
+              "name": "Coste F."
+            },
+            {
+              "name": "Kerbellec G."
+            }
+          ],
+          "journal": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "GenOuest",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "GenOuest",
+        "email": "support@genouest.org",
+        "url": "http://www.genouest.org",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "GenOuest",
+    "additionDate": "2015-01-21T15:12:20Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "AphidBase",
+    "description": "An aphid genome database.",
+    "homepage": "http://aphidbase.com/",
+    "biotoolsID": "aphidbase",
+    "biotoolsCURIE": "biotools:aphidbase",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0258",
+            "term": "Sequence alignment analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2044",
+              "term": "Sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0863",
+              "term": "Sequence alignment"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          }
+        ],
+        "note": "Blast",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://bipaa.genouest.org/is/aphidbase/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1111/j.1365-2583.2009.00930.x",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "AphidBase: A centralized bioinformatic resource for annotation of the pea aphid genome",
+          "abstract": "AphidBase is a centralized bioinformatic resource that was developed to facilitate community annotation of the pea aphid genome by the International Aphid Genomics Consortium (IAGC). The AphidBase Information System designed to organize and distribute genomic data and annotations for a large international community was constructed using open source software tools from the Generic Model Organism Database (GMOD). The system includes Apollo and GBrowse utilities as well as a wiki, blast search capabilities and a full text search engine. AphidBase strongly supported community cooperation and coordination in the curation of gene models during community annotation of the pea aphid genome. AphidBase can be accessed at http://www.aphidbase.com. \u00a9 2010 The Royal Entomological Society.",
+          "date": "2010-03-01T00:00:00Z",
+          "citationCount": 79,
+          "authors": [
+            {
+              "name": "Legeai F."
+            },
+            {
+              "name": "Shigenobu S."
+            },
+            {
+              "name": "Gauthier J.-P."
+            },
+            {
+              "name": "Colbourne J."
+            },
+            {
+              "name": "Rispe C."
+            },
+            {
+              "name": "Collin O."
+            },
+            {
+              "name": "Richards S."
+            },
+            {
+              "name": "Wilson A.C.C."
+            },
+            {
+              "name": "Murphy T."
+            },
+            {
+              "name": "Tagu D."
+            }
+          ],
+          "journal": "Insect Molecular Biology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "GenOuest",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "BIPAA platform",
+        "email": "bipaa@rennes.inra.fr",
+        "url": "http://www.inra.fr/bipaa",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "GenOuest",
+    "additionDate": "2015-01-21T15:12:24Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "TakeABreak",
+    "description": "A tool that can detect inversion breakpoints directly from raw NGS reads.",
+    "homepage": "http://colibread.inria.fr/software/takeabreak/",
+    "biotoolsID": "takeabreak",
+    "biotoolsCURIE": "biotools:takeabreak",
+    "version": [
+      "1.1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3197",
+            "term": "Genetic variation analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2975",
+              "term": "Nucleic acid sequence (raw)"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2182",
+                "term": "FASTQ-like format (text)"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2977",
+              "term": "Nucleic acid sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "note": "Detection of inversion breakpoints",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [
+      "GATB"
+    ],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://colibread.inria.fr/software/takeabreak/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1007/978-3-319-07953-0_10",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Mapping-free and assembly-free discovery of inversion breakpoints from raw NGS reads",
+          "abstract": "We propose a formal model and an algorithm for detecting inversion breakpoints without a reference genome, directly from raw NGS data. This model is characterized by a fixed size topological pattern in the de Bruijn Graph. We describe precisely the possible sources of false positives and false negatives and we additionally propose a sequence-based filter giving a good trade-off between precision and recall of the method. We implemented these ideas in a prototype called TakeABreak. Applied on simulated inversions in genomes of various complexity (from E. coli to a human chromosome dataset), TakeABreak provided promising results with a low memory footprint and a small computational time. \u00a9 2014 Springer International Publishing.",
+          "date": "2014-01-01T00:00:00Z",
+          "citationCount": 9,
+          "authors": [
+            {
+              "name": "Lemaitre C."
+            },
+            {
+              "name": "Ciortuz L."
+            },
+            {
+              "name": "Peterlongo P."
+            }
+          ],
+          "journal": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "GenOuest",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "Claire Lemaitre",
+        "email": "claire.lemaitre@inria.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "GenOuest",
+    "additionDate": "2015-01-21T15:12:24Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Commet",
+    "description": "This software provides a global similarity overview between all datasets of a large metagenomic project.",
+    "homepage": "https://colibread.inria.fr/software/commet/",
+    "biotoolsID": "commet",
+    "biotoolsCURIE": "biotools:commet",
+    "version": [
+      "1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2451",
+            "term": "Sequence comparison"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0848",
+              "term": "Raw sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2182",
+                "term": "FASTQ-like format (text)"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1636",
+              "term": "Heat map"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2333",
+                "term": "Binary format"
+              }
+            ]
+          }
+        ],
+        "note": "Global similarity overview between all datasets of a large metagenomic project",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/pierrepeterlongo/commet/blob/master/doc/commet_user_guide.pdf",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1109/BIBM.2014.6999135",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Commet: Comparing and combining multiple metagenomic datasets",
+          "abstract": "\u00a9 2014 IEEE.Metagenomics offers a way to analyze biotopes at the genomic level and to reach functional and taxonomical conclusions. The bio-analyzes of large metagenomic projects face critical limitations: complex metagenomes cannot be assembled and the taxonomical or functional annotations are much smaller than the real biological diversity. This motivated the development of de novo metagenomic read comparison approaches to extract information contained in metagenomic datasets. However, these new approaches do not scale up large metagenomic projects, or generate an important number of large intermediate and result files. We introduce Commet ('COmpare Multiple METagenomes'), a method that provides similarity overview between all datasets of large metagenomic projects. Directly from non-assembled reads, all against all comparisons are performed through an efficient indexing strategy. Then, results are stored as bit vectors, a compressed representation of read files, that can be used to further combine read subsets by common logical operations. Finally, Commet computes a clusterization of metagenomic datasets, which is visualized by dendrogram and heatmaps. Availability: http://github.com/pierrepeterlongo/commet",
+          "date": "2014-01-01T00:00:00Z",
+          "citationCount": 22,
+          "authors": [
+            {
+              "name": "Maillet N."
+            },
+            {
+              "name": "Collet G."
+            },
+            {
+              "name": "Vannier T."
+            },
+            {
+              "name": "Lavenier D."
+            },
+            {
+              "name": "Peterlongo P."
+            }
+          ],
+          "journal": "Proceedings - 2014 IEEE International Conference on Bioinformatics and Biomedicine, IEEE BIBM 2014"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "GenOuest",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "Pierre Peterlongo",
+        "email": "pierre.peterlongo@inria.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "GenOuest",
+    "additionDate": "2015-01-21T15:12:25Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "pheatmap",
+    "description": "A package for drawing pretty heatmaps in R. The ordinary heatmap function in R has several drawbacks when it comes to producing publication quality heatmaps. It is hard to produce pictures with consistent text, cell and overall sizes and shapes. The function pheatmap tries to alleviate the problems by offering more fine grained control over heatmap dimensions and appearance.",
+    "homepage": "http://cran.r-project.org/web/packages/pheatmap/",
+    "biotoolsID": "pheatmap",
+    "biotoolsCURIE": "biotools:pheatmap",
+    "version": [
+      "1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0531",
+            "term": "Heat map generation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3111",
+              "term": "Processed microarray data"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2082",
+              "term": "Matrix"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1636",
+              "term": "Heat map"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0092",
+        "term": "Data visualisation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://cran.r-project.org/web/packages/pheatmap/pheatmap.pdf",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "ELIXIR-EE",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "kolde@ut.ee",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2015-01-22T11:13:25Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "biojs-vis-wigexplorer",
+    "description": "Visualization a wig formatted file.",
+    "homepage": "https://github.com/anilthanki/biojs-vis-wigexplorer",
+    "biotoolsID": "biojs-vis-wigexplorer",
+    "biotoolsCURIE": "biotools:biojs-vis-wigexplorer",
+    "version": [
+      "0.0.3"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0092",
+        "term": "Data visualisation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "JavaScript"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/anilthanki/biojs-vis-wigexplorer",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.12688/f1000research.3-53.v3",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "wigExplorer, a BioJS component to visualise wig data",
+          "abstract": "\u00a9 2016 Thanki AS et al.Summary: wigExplorer is a BioJS component whose main purpose is to provide a platform for visualisation of wig-formatted data. Wig files are extensively used by genome browsers such as the UCSC Genome Browser. wigExplorer follows the BioJS standard specification, requiring a simple configuration and installation. wigExplorer provides an easy way to navigate the visible region of the canvas and allows interaction with other components via predefined events.",
+          "date": "2016-01-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Thanki A.S."
+            },
+            {
+              "name": "Jimenez R.C."
+            },
+            {
+              "name": "Kaithakottil G.G."
+            },
+            {
+              "name": "Corpas M."
+            },
+            {
+              "name": "Davey R.P."
+            }
+          ],
+          "journal": "F1000Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "BioJS",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "Anil S. Thanki",
+        "email": "anil.thanki@tgac.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "BioJS",
+    "additionDate": "2015-01-22T11:14:47Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "hpar",
+    "description": "A simple interface to and data from the Human Protein Atlas project.",
+    "homepage": "http://bioconductor.org/packages/release/bioc/html/hpar.html",
+    "biotoolsID": "hpar",
+    "biotoolsCURIE": "biotools:hpar",
+    "version": [
+      "1.16.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Deposition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0623",
+        "term": "Gene and protein families"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "Artistic-2.0",
+    "collectionID": [
+      "BioConductor"
+    ],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "http://bioconductor/packages/release/bioc/src/contrib/hpar_1.16.0.tar.gz",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "http://bioconductor.org/packages/release/bioc/html/hpar.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/nmeth.3252",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Orchestrating high-throughput genomic analysis with Bioconductor",
+          "abstract": "Bioconductor is an open-source, open-development software project for the analysis and comprehension of high-throughput data in genomics and molecular biology. The project aims to enable interdisciplinary research, collaboration and rapid development of scientific software. Based on the statistical programming language R, Bioconductor comprises 934 interoperable packages contributed by a large, diverse community of scientists. Packages cover a range of bioinformatic and statistical applications. They undergo formal initial review and continuous automated testing. We present an overview for prospective users and contributors.",
+          "date": "2015-01-01T00:00:00Z",
+          "citationCount": 1405,
+          "authors": [
+            {
+              "name": "Huber W."
+            },
+            {
+              "name": "Carey V.J."
+            },
+            {
+              "name": "Gentleman R."
+            },
+            {
+              "name": "Anders S."
+            },
+            {
+              "name": "Carlson M."
+            },
+            {
+              "name": "Carvalho B.S."
+            },
+            {
+              "name": "Bravo H.C."
+            },
+            {
+              "name": "Davis S."
+            },
+            {
+              "name": "Gatto L."
+            },
+            {
+              "name": "Girke T."
+            },
+            {
+              "name": "Gottardo R."
+            },
+            {
+              "name": "Hahne F."
+            },
+            {
+              "name": "Hansen K.D."
+            },
+            {
+              "name": "Irizarry R.A."
+            },
+            {
+              "name": "Lawrence M."
+            },
+            {
+              "name": "Love M.I."
+            },
+            {
+              "name": "MaCdonald J."
+            },
+            {
+              "name": "Obenchain V."
+            },
+            {
+              "name": "Oles A.K."
+            },
+            {
+              "name": "Pages H."
+            },
+            {
+              "name": "Reyes A."
+            },
+            {
+              "name": "Shannon P."
+            },
+            {
+              "name": "Smyth G.K."
+            },
+            {
+              "name": "Tenenbaum D."
+            },
+            {
+              "name": "Waldron L."
+            },
+            {
+              "name": "Morgan M."
+            }
+          ],
+          "journal": "Nature Methods"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Laurent Gatto",
+        "email": "lg390@cam.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "bioconductor_import",
+    "additionDate": "2017-01-17T14:59:44Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SAMSVM",
+    "description": "Applying the LIBSVM, a package of support vector machine, this tool was developed to correctly detect and filter the misaligned reads of SAM format. Such filtration can reduce false positives in alignment and the following variant analysis.",
+    "homepage": "http://sourceforge.net/projects/samsvm/",
+    "biotoolsID": "samsvm",
+    "biotoolsCURIE": "biotools:samsvm",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3187",
+            "term": "Sequence contamination filtering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2945",
+            "term": "Analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "C++"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/samsvm-a-tool-for-misalignment-filtration-on-sam-format-sequences-with-svm.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://sourceforge.net/projects/samsvm/?source=navbar",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "26419425",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SAMSVM: A tool for misalignment filtration of SAM-format sequences with support vector machine",
+          "abstract": "\u00a9 2015 Imperial College Press.Sequence alignment/map (SAM) formatted sequences [Li H, Handsaker B, Wysoker A et al., Bioinformatics 25(16):2078-2079, 2009.] have taken on a main role in bioinformatics since the development of massive parallel sequencing. However, because misalignment of sequences poses a significant problem in analysis of sequencing data that could lead to false positives in variant calling, the exclusion of misaligned reads is a necessity in analysis. In this regard, the multiple features of SAM-formatted sequences can be treated as vectors in a multi-dimension space to allow the application of a support vector machine (SVM). Applying the LIBSVM tools developed by Chang and Lin [Chang C-C, Lin C-J, ACM Trans Intell Syst Technol 2:1-27, 2011.] as a simple interface for support vector classification, the SAMSVM package has been developed in this study to enable misalignment filtration of SAM-formatted sequences. Cross-validation between two simulated datasets processed with SAMSVM yielded accuracies that ranged from 0.89 to 0.97 with F-scores ranging from 0.77 to 0.94 in 14 groups characterized by different mutation rates from 0.001 to 0.1, indicating that the model built using SAMSVM was accurate in misalignment detection. Application of SAMSVM to actual sequencing data resulted in filtration of misaligned reads and correction of variant calling.",
+          "date": "2015-12-01T00:00:00Z",
+          "citationCount": 11,
+          "authors": [
+            {
+              "name": "Yang J."
+            },
+            {
+              "name": "Ding X."
+            },
+            {
+              "name": "Sun X."
+            },
+            {
+              "name": "Tsang S.-Y."
+            },
+            {
+              "name": "Xue H."
+            }
+          ],
+          "journal": "Journal of Bioinformatics and Computational Biology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "https://sourceforge.net/u/jyangad86/profile/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:59:00Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SEMBA",
+    "description": "A program for analyzing the binding affinity of amyloid proteins. It uses an energy function that computes the Lennard-Jones, Coulomb, and solvation energies\nto determine the effect of a mutation on a protein\u2019s stability.",
+    "homepage": "http://amyloid.cs.mcgill.ca/semba.php",
+    "biotoolsID": "semba",
+    "biotoolsCURIE": "biotools:semba",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0331",
+            "term": "Protein modelling (mutation)"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2575",
+            "term": "Protein binding site prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3534",
+        "term": "Protein binding sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2533",
+        "term": "DNA mutation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/semba-single-residue-mutational-based-binding-affinity.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://amyloid.cs.mcgill.ca/semba.php",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "25777526",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Probing the binding affinity of amyloids to reduce toxicity of oligomers in diabetes",
+          "abstract": "\u00a9 The Author 2015. Published by Oxford University Press. All rights reserved.Motivation: Amyloids play a role in the degradation of \u03b2-cells in diabetes patients. In particular, short amyloid oligomers inject themselves into the membranes of these cells and create pores that disrupt the strictly controlled flow of ions through the membranes. This leads to cell death. Getting rid of the short oligomers either by a deconstruction process or by elongating them into longer fibrils will reduce this toxicity and allow the \u03b2-cells to live longer. Results: We develop a computational method to probe the binding affinity of amyloid structures and produce an amylin analog that binds to oligomers and extends their length. The binding and extension lower toxicity and \u03b2-cell death. The amylin analog is designed through a parsimonious selection of mutations and is to be administered with the pramlintide drug, but not to interact with it. The mutations (T9K L12K S28H T30K) produce a stable native structure, strong binding affinity to oligomers, and long fibrils. We present an extended mathematical model for the insulin-glucose relationship and demonstrate how affecting the concentration of oligomers with such analog is strictly coupled with insulin release and \u03b2-cell fitness.",
+          "date": "2015-07-15T00:00:00Z",
+          "citationCount": 4,
+          "authors": [
+            {
+              "name": "Smaoui M.R."
+            },
+            {
+              "name": "Orland H."
+            },
+            {
+              "name": "Waldispuhl J."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "jeromew@cs.mcgill.ca",
+        "url": "http://csb.cs.mcgill.ca/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:59:23Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PDBinout",
+    "description": "Open-source, Python-based tool for processing and conversion of various versions of PDB file format for biostructural applications.",
+    "homepage": "http://pdbinout.ibch.poznan.pl/",
+    "biotoolsID": "pdbinout",
+    "biotoolsCURIE": "biotools:pdbinout",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2409",
+            "term": "Data handling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_1317",
+        "term": "Structural biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2814",
+        "term": "Protein structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Data management"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/pdbinout-1-0-2-processing-and-conversion-of-various-versions-of-pdb-file-format.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://pdbinout.ibch.poznan.pl/tutorial.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "24350306",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Personalization of structural PDB files",
+          "abstract": "PDB format is most commonly applied by various programs to define three-dimensional structure of biomolecules. However, the programs often use different versions of the format. Thus far, no comprehensive solution for unifying the PDB formats has been developed. Here we present an open-source, Python-based tool called PDBinout for processing and conversion of various versions of PDB file format for biostructural applications. Moreover, PDBinout allows to create one's own PDB versions. PDBinout is freely available under the LGPL licence at http://pdbinout.ibch.poznan.pl.",
+          "date": "2013-01-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Wozniak T."
+            },
+            {
+              "name": "Adamiak R.W."
+            }
+          ],
+          "journal": "Acta Biochimica Polonica"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Adamiak RW",
+        "email": "adamiakr@ibch.poznan.pl",
+        "url": "http://www.ibch.poznan.pl/adamiak/staff/wozniak_tomasz.html",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:53:52Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Restauro-G",
+    "description": "An open-source rapid genome re-annotation software system , specialized for bacterial genomes. Restauro-G re-annotates a genome by similarity searches utilizing the BLAST-Like Alignment Tool, referring to protein databases such as UniProt KB, NCBI nr, NCBI COGs, Pfam, and PSORTb. Re-annotation by Restauro-G achieved over 98% accuracy for most bacterial chromosomes in comparison with the original manually curated annotation of EMBL releases.",
+    "homepage": "http://restauro-g.iab.keio.ac.jp/",
+    "biotoolsID": "restauro-g",
+    "biotoolsCURIE": "biotools:restauro-g",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0362",
+            "term": "Genome annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0219",
+        "term": "Data submission, annotation and curation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3301",
+        "term": "Microbiology"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Perl"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/restauro-g-1-0-genome-re-annotation-system-comparative-genomics.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://restauro-g.iab.keio.ac.jp/doc.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      },
+      {
+        "url": "http://restauro-g.iab.keio.ac.jp/sup.html",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "17572364",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Restauro-G: A Rapid Genome Re-Annotation System for Comparative Genomics",
+          "abstract": "Annotations of complete genome sequences submitted directly from sequencing projects are diverse in terms of annotation strategies and update frequencies. These inconsistencies make comparative studies difficult. To allow rapid data preparation of a large number of complete genomes, automation and speed are important for genome re-annotation. Here we introduce an open-source rapid genome re-annotation software system, Restauro-G, specialized for bacterial genomes. Restauro-G re-annotates a genome by similarity searches utilizing the BLAST-Like Alignment Tool, referring to protein databases such as UniProt KB, NCBI nr, NCBI COGs, Pfam, and PSORTb. Re-annotation by Restauro-G achieved over 98% accuracy for most bacterial chromosomes in comparison with the original manually curated annotation of EMBL releases. Restauro-G was developed in the generic bioinformatics workbench G-language Genome Analysis Environment and is distributed at http://restauro-g.iab.keio.ac.jp/under the GNU General Public License. \u00a9 2007 Beijing Genomics Institute.",
+          "date": "2007-06-15T00:00:00Z",
+          "citationCount": 4,
+          "authors": [
+            {
+              "name": "Tamaki S."
+            },
+            {
+              "name": "Arakawa K."
+            },
+            {
+              "name": "Kono N."
+            },
+            {
+              "name": "Tomita M."
+            }
+          ],
+          "journal": "Genomics, Proteomics and Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "coela@g-language.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "gaou@g-language.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:58:39Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "biojs-io-annots",
+    "description": "Parser for annotation files.",
+    "homepage": "https://github.com/greenify/biojs-io-annots",
+    "biotoolsID": "biojs-io-annots",
+    "biotoolsCURIE": "biotools:biojs-io-annots",
+    "version": [
+      "0.0.4"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0335",
+            "term": "Formatting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Data management"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "JavaScript"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/wilzbach/msa-annots",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.7554/eLife.07009",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Anatomy of BioJS, an open source community for the life sciences",
+          "abstract": "BioJS is an open source software project that develops visualization tools for different types of biological data. Here we report on the factors that influenced the growth of the BioJS user and developer community, and outline our strategy for building on this growth. The lessons we have learned on BioJS may also be relevant to other open source software projects.",
+          "date": "2015-07-08T00:00:00Z",
+          "citationCount": 4,
+          "authors": [
+            {
+              "name": "Yachdav G."
+            },
+            {
+              "name": "Goldberg T."
+            },
+            {
+              "name": "Wilzbach S."
+            },
+            {
+              "name": "Dao D."
+            },
+            {
+              "name": "Shih I."
+            },
+            {
+              "name": "Choudhary S."
+            },
+            {
+              "name": "Crouch S."
+            },
+            {
+              "name": "Franz M."
+            },
+            {
+              "name": "Garcia A."
+            },
+            {
+              "name": "Garcia L.J."
+            },
+            {
+              "name": "Gruning B.A."
+            },
+            {
+              "name": "Inupakutika D."
+            },
+            {
+              "name": "Sillitoe I."
+            },
+            {
+              "name": "Thanki A.S."
+            },
+            {
+              "name": "Vieira B."
+            },
+            {
+              "name": "Villaveces J.M."
+            },
+            {
+              "name": "Schneider M.V."
+            },
+            {
+              "name": "Lewis S."
+            },
+            {
+              "name": "Pettifer S."
+            },
+            {
+              "name": "Rost B."
+            },
+            {
+              "name": "Corpas M."
+            }
+          ],
+          "journal": "eLife"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "BioJS",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      },
+      {
+        "name": "greenify",
+        "email": "greeenify@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "BioJS",
+    "additionDate": "2015-01-22T11:14:55Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MSS",
+    "description": "R program for the analysis of genome-wide association data.",
+    "homepage": "http://www.csjfann.ibms.sinica.edu.tw/eag/programlist/MSS/MSS.html",
+    "biotoolsID": "mss",
+    "biotoolsCURIE": "biotools:mss",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2945",
+            "term": "Analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3517",
+        "term": "GWAS study"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/mss-v1-analysis-genome-wide-association-data.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.csjfann.ibms.sinica.edu.tw/eag/programlist/MSS/MSS.html",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "22807216",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Using Maximal Segmental Score in Genome-Wide Association Studies",
+          "abstract": "Genome-wide association studies (GWAS) have become the method of choice for identifying disease susceptibility genes in common disease genetics research. Despite successes in these studies, much of the heritability remains unexplained due to lack of power and low resolution. High-density genotyping arrays can now screen more than 5 million genetic markers. As a result, multiple comparison has become an important issue especially in the era of next-generation sequencing. We propose to use a two-stage maximal segmental score procedure (MSS) which uses region-specific empirical P-values to identify genomic segments most likely harboring the disease gene. We develop scoring systems based on Fisher's P-value combining method to convert locus-specific significance levels into region-specific scores. Through simulations, our result indicated that MSS increased the power to detect genetic association as compared with conventional methods provided type I error was at 5%. We demonstrated the application of MSS on a publicly available case-control dataset of Parkinson's disease and replicated the findings in the literature. MSS provides an efficient exploratory tool for high-density association data in the current era of next-generation sequencing. R source codes to implement the MSS procedure are freely available at http://www.csjfann.ibms.sinica.edu.tw/EAG/program/programlist.htm. \u00a9 2012 Wiley Periodicals, Inc.",
+          "date": "2012-09-01T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Lin Y.-C."
+            },
+            {
+              "name": "Hsiao C.-L."
+            },
+            {
+              "name": "Hsieh A.-R."
+            },
+            {
+              "name": "Lian I.-B."
+            },
+            {
+              "name": "Fann C.S."
+            }
+          ],
+          "journal": "Genetic Epidemiology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Cathy S. J. Fann",
+        "email": "sheena@iis.sinica.edu.tw",
+        "url": "http://www.csjfann.ibms.sinica.edu.tw/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T18:50:14Z",
+    "lastUpdate": "2018-12-10T12:58:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Genomatix Mining Station (GMS)",
+    "description": "Mapping of NGS reads onto genomes, transcriptomes and splice-junction libraries. It is a client-server based solution and can be controlled through an intuitive GUI or via command-line. It covers different tasks such as, as genomic positioning, SNP detection, splice analyses and genomic enrichments.",
+    "homepage": "http://www.genomatix.de/en/index.html",
+    "biotoolsID": "gms",
+    "biotoolsCURIE": "biotools:gms",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0484",
+            "term": "SNP detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3198",
+            "term": "Read mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Workbench"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3169",
+        "term": "ChIP-seq"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Java",
+      "C++"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1089/gen.32.15.12",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Big data requires big solutions",
+          "abstract": "",
+          "date": "2012-12-10T00:00:00Z",
+          "citationCount": 2,
+          "authors": [
+            {
+              "name": "Marusina K."
+            }
+          ],
+          "journal": "Genetic Engineering and Biotechnology News"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Contact list",
+        "email": null,
+        "url": "http://www.genomatix.de/company/contact.html",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:14:48Z",
+    "lastUpdate": "2018-12-10T12:58:48Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Golden Helix",
+    "description": "Bioinformatic software provider and analytic service provider.",
+    "homepage": "http://www.goldenhelix.com",
+    "biotoolsID": "golden_helix",
+    "biotoolsCURIE": "biotools:golden_helix",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3208",
+            "term": "Genome visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3225",
+            "term": "Variant classification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3187",
+            "term": "Sequence contamination filtering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3791",
+            "term": "Collapsing methods"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3218",
+            "term": "Sequencing quality control"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3173",
+        "term": "Epigenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "General",
+        "email": "info@goldenhelix.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Customer Support",
+        "email": "support@goldenhelix.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:14:57Z",
+    "lastUpdate": "2018-12-10T12:58:48Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Volume Browser",
+    "description": "Volume Browser created at the Pittsburgh Supercomputing Center (PSC) enables you to view large three dimensional images (datasets) over the internet. You can interact with with the image to view from any angle, or slice through it to see inside. You can also trace and label sections of the image. The PSC Volume Browser is a breathrough in 3D imaging because it allows you to view uncompressed datasets from a desktop computer that wouldn\u2019t have the capability view such data on its own.",
+    "homepage": "http://www.nrbsc.org/vb/index.php",
+    "biotoolsID": "volume_browser",
+    "biotoolsCURIE": "biotools:volume_browser",
+    "version": [
+      "2.0.393"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/volume-browser-2-0-393-view-dimensional-images-internet.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.nrbsc.org/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:14:11Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 1,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "abi2link",
+    "description": "abi2link is designed to create linkage files out of ABI genotype and phenotype files.",
+    "homepage": "http://www.imbs-luebeck.de/imbs/node/40",
+    "biotoolsID": "abi2link",
+    "biotoolsCURIE": "biotools:abi2link",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0335",
+            "term": "Formatting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Linkage"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/abi2link-create-linkage-files-abi-genotype-phenotype-file.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.imbs-luebeck.de/imbs/node/147",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:14:26Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 1,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "eBLOCKS",
+    "description": "eBLOCKS is a database of 80,000 conserved protein regions from 20,000 aligned protein families assembled using PSI-BLAST. eBLOCKs lets you compare new proteins to this database of conserved sequences using either eMOTIFs or eMATRICES made from eBLOCKs.",
+    "homepage": "http://motif.stanford.edu/distributions/eblocks/index.html",
+    "biotoolsID": "eblocks",
+    "biotoolsCURIE": "biotools:eblocks",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2479",
+            "term": "Protein sequence analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequences"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0623",
+        "term": "Protein families"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/eblocks-database-conserved-protein-regions.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://motif.stanford.edu/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:14:45Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "eQTNMiner",
+    "description": "eQTNMiner (expression quantitative trait nucleotide Miner) is a computational package to carry out high-resolution mapping of quantitative trait loci (QTL) for high-dimensional genomic features like gene expression, epigenetic modifications, etc\u2026 and much more.",
+    "homepage": "http://eqtnminer.sourceforge.net/",
+    "biotoolsID": "eqtnminer",
+    "biotoolsCURIE": "biotools:eqtnminer",
+    "version": [
+      "2.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2429",
+            "term": "Mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/eqtnminer-2-0-0-high-resolution-mapping-quantitative-trait-loci.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://fr.linkedin.com/pub/jean-baptiste-veyrieras/34/63/837",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:14:46Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 1,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "methylSpectrum",
+    "description": "methylSpectrum is a software for deconvolution of DNA methylation array data into source contributions from distinct cell types. The major application of this software is to determine the composition of white blood cells (WBCs) from DNA methylation array data assayed in whole blood",
+    "homepage": "http://people.oregonstate.edu/~housemae/software/",
+    "biotoolsID": "methylspectrum",
+    "biotoolsCURIE": "biotools:methylspectrum",
+    "version": [
+      "v2"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3629",
+            "term": "Deconvolution"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "DNA methylation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Methylation array"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/methylspectrum-v2-dna-methylation-as-a-surrogate-for-cell-mixture.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://people.oregonstate.edu/~housemae/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:15:15Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 1,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "CompreheNGSive",
+    "description": "compreheNGSive is an interactive visualization of the end results of the next-generation sequencing pipeline.",
+    "homepage": "https://github.com/alex-r-bigelow/compreheNGSive",
+    "biotoolsID": "comprehengsive",
+    "biotoolsCURIE": "biotools:comprehengsive",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "LGPL-2.1",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Alex Bigelow",
+        "email": null,
+        "url": "http://alex-r-bigelow.github.io/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:14:09Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GPS-SUMO",
+    "description": "GPS-SUMO (small ubiquitin-like modifiers) is a tool for the prediction of sumoylation sites and SUMO-interaction motifs in proteins.",
+    "homepage": "http://sumosp.biocuckoo.org",
+    "biotoolsID": "gps-sumo",
+    "biotoolsCURIE": "biotools:gps-sumo",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3092",
+            "term": "Protein feature detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0417",
+            "term": "Protein post-translation modification site prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2492",
+            "term": "Protein interaction prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2575",
+            "term": "Protein binding site prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3510",
+        "term": "Protein sites, features and motifs"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0160",
+        "term": "Sequence sites, features and motifs"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0078",
+        "term": "Proteins"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0166",
+        "term": "Protein structural motifs and surfaces"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gku383",
+        "pmid": "24880689",
+        "pmcid": "PMC4086084",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "GPS-SUMO: A tool for the prediction of sumoylation sites and SUMO-interaction motifs",
+          "abstract": "Small ubiquitin-like modifiers (SUMOs) regulate a variety of cellular processes through two distinct mechanisms, including covalent sumoylation and non-covalent SUMO interaction. The complexity of SUMO regulations has greatly hampered the large-scale identification of SUMO substrates or interaction partners on a proteome-wide level. In this work, we developed a new tool called GPS-SUMO for the prediction of both sumoylation sites and SUMO-interaction motifs (SIMs) in proteins. To obtain an accurate performance, a new generation group-based prediction system (GPS) algorithm integrated with Particle Swarm Optimization approach was applied. By critical evaluation and comparison, GPS-SUMO was demonstrated to be substantially superior against other existing tools and methods. With the help of GPS-SUMO, it is now possible to further investigate the relationship between sumoylation and SUMO interaction processes. A web service of GPS-SUMO was implemented in PHP + JavaScript and freely available at http://sumosp.biocuckoo.org. \u00a9 2014 The Author(s).",
+          "date": "2014-07-01T00:00:00Z",
+          "citationCount": 233,
+          "authors": [
+            {
+              "name": "Zhao Q."
+            },
+            {
+              "name": "Xie Y."
+            },
+            {
+              "name": "Zheng Y."
+            },
+            {
+              "name": "Jiang S."
+            },
+            {
+              "name": "Liu W."
+            },
+            {
+              "name": "Mu W."
+            },
+            {
+              "name": "Liu Z."
+            },
+            {
+              "name": "Zhao Y."
+            },
+            {
+              "name": "Xue Y."
+            },
+            {
+              "name": "Ren J."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jian Ren",
+        "email": "renjian.sysu@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Yu Xue",
+        "email": "xueyu@hust.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-05-16T12:28:12Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PRI-CAT",
+    "description": "PRI-CAT is a web-based workflow tool for the management and analysis of plant ChIP-seq experiments, with focus on Arabidopsis. Secondary analysis can be performed with the aid of GALAXY.",
+    "homepage": "http://www.ab.wur.nl/pricat",
+    "biotoolsID": "pri-cat",
+    "biotoolsCURIE": "biotools:pri-cat",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2945",
+            "term": "Analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3169",
+        "term": "ChIP-seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0780",
+        "term": "Plant biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3656",
+        "term": "Immunoprecipitation experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3489",
+        "term": "Database management"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "21609962",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "PRI-CAT: A web-tool for the analysis, storage and visualization of plant ChIP-seq experiments",
+          "abstract": "Although several tools for the analysis of ChIP-seq data have been published recently, there is a growing demand, in particular in the plant research community, for computational resources with which such data can be processed, analyzed, stored, visualized and integrated within a single, user-friendly environment. To accommodate this demand, we have developed PRI-CAT (Plant Research International ChIP-seq analysis tool), a web-based workflow tool for the management and analysis of ChIP-seq experiments. PRI-CAT is currently focused on Arabidopsis, but will be extended with other plant species in the near future. Users can directly submit their sequencing data to PRI-CAT for automated analysis. A QuickLoad server compatible with genome browsers is implemented for the storage and visualization of DNA-binding maps. Submitted datasets and results can be made publicly available through PRI-CAT, a feature that will enable community-based integrative analysis and visualization of ChIP-seq experiments. Secondary analysis of data can be performed with the aid of GALAXY, an external framework for tool and data integration. PRI-CAT is freely available at http://www.ab.wur.nl/pricat. No login is required. \u00a9 2011 The Author(s).",
+          "date": "2011-07-01T00:00:00Z",
+          "citationCount": 15,
+          "authors": [
+            {
+              "name": "Muino J.M."
+            },
+            {
+              "name": "Hoogstraat M."
+            },
+            {
+              "name": "Van Ham R.C.H.J."
+            },
+            {
+              "name": "Van Dijk A.D.J."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jens Allmer",
+        "email": "jens.allmer@wur.nl",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "ELIXIR-EE",
+    "additionDate": "2017-02-14T09:34:45Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GeneWall Genome Browser",
+    "description": "A native genome browser for the iPad/iPhone.The genome at your fingertips (literally): Tap, scroll and pinch your way through the chromosomes, genes and genomic data.",
+    "homepage": "http://www.wobblebase.com/#",
+    "biotoolsID": "genewall_genome_browser",
+    "biotoolsCURIE": "biotools:genewall_genome_browser",
+    "version": [
+      "3.0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3208",
+            "term": "Genome visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0092",
+        "term": "Data visualisation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/genewall-genome-browser-1-2-genome-browser-ipadiphone.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.wobblebase.com/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:07:10Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "LINKMFEX",
+    "description": "A set of programs will allow you to analyze the segregation results from pairwise sets of loci in outbred families for possible linkage relationships. The same input data file may be used to analyze linkage relationships among loci using either parent as the mapping parent.",
+    "homepage": "http://www.uoguelph.ca/~rdanzman/software.htm",
+    "biotoolsID": "linkmfex",
+    "biotoolsCURIE": "biotools:linkmfex",
+    "version": [
+      "2.4"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0283",
+            "term": "Linkage analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/linkmfex-2-4-linkage-analysis-package-outcrossed-families-male-female-exchange-mapping-parent.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.uoguelph.ca/~rdanzman/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:08:13Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SeqAssem 200807- Molecular Sequence Assembly",
+    "description": "Molecular sequence assembly software, proof-reading of trace file data, contig building.",
+    "homepage": "http://www.sequentix.de/software_seqassem.php",
+    "biotoolsID": "seqassem",
+    "biotoolsCURIE": "biotools:seqassem",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3572",
+        "term": "Data quality management"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/seqassem-200807-molecular-sequence-assembly.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.sequentix.de/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:12:13Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GENALICE MAP",
+    "description": "Ultra-fast Next-Generation Sequencing (NGS) read alignment and variant calling solution.",
+    "homepage": "http://www.genalice.com/",
+    "biotoolsID": "genalice_map",
+    "biotoolsCURIE": "biotools:genalice_map",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3198",
+            "term": "Read mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Workbench"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "GENALICE BV",
+        "email": "info@genalice.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:14:44Z",
+    "lastUpdate": "2018-12-10T12:58:47Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "mCSM-AB",
+    "description": "Web server for predicting antibody-antigen affinity changes upon mutation with graph-based signatures",
+    "homepage": "http://bleoberis.bioc.cam.ac.uk/mcsm_ab/",
+    "biotoolsID": "mcsm-ab",
+    "biotoolsCURIE": "biotools:mcsm-ab",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2949",
+            "term": "Protein interaction analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0804",
+        "term": "Immunology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2275",
+        "term": "Molecular modelling"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2830",
+        "term": "Immunoproteins, genes and antigens"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/mcsm-ab-predicting-antibody-antigen-affinity-changes.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://biosig.unimelb.edu.au/mcsm_ab/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      },
+      {
+        "url": "http://biosig.unimelb.edu.au/mcsm_ab/help",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": "27216816",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "mCSM-AB: a web server for predicting antibody-antigen affinity changes upon mutation with graph-based signatures",
+          "abstract": "\u00a9 The Author(s) 2016. Published by Oxford University Press on behalf of Nucleic Acids Research.Computational methods have traditionally struggled to predict the effect of mutations in antibody-antigen complexes on binding affinity. This has limited their usefulness during antibody engineering and development, and their ability to predict biologically relevant escape mutations. Here we present mCSM-AB, a user-friendly web server for accurately predicting antibody-antigen affinity changes upon mutation which relies on graph-based signatures. We show that mCSM-AB performs better than comparable methods that have been previously used for antibody engineering. mCSM-AB web server is available at http://structure.bioc.cam.ac.uk/mcsm_ab.",
+          "date": "2016-07-08T00:00:00Z",
+          "citationCount": 46,
+          "authors": [
+            {
+              "name": "Pires D.E."
+            },
+            {
+              "name": "Ascher D.B."
+            }
+          ],
+          "journal": "Nucleic acids research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Dr. Douglas E. V. Pires",
+        "email": "douglas.pires@cpqrr.fiocruz.br",
+        "url": "http://bleoberis.bioc.cam.ac.uk/mcsm_ab/contact",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Dr. David B. Ascher",
+        "email": "dascher@svi.edu.au",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-08-03T19:06:45Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 1,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Flux",
+    "description": "FluxCapacitor s a computer program to predict splice form abundancies from reads of an RNA-seq experiment.  FluxSimulator can generate simulated data for testing RNA-seq pipelines",
+    "homepage": "http://sammeth.net/confluence/dashboard.action",
+    "biotoolsID": "flux",
+    "biotoolsCURIE": "biotools:flux",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Suite"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Flux Support",
+        "email": null,
+        "url": "https://jira.atlassian.com/projects/CONFSERVER/issues/CONFSERVER-45693?filter=allopenissues",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:14:37Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 1,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SCALCE",
+    "description": "SCALCE (ske?lz) is fast FASTQ compression utility that utilizes locally consistent parsing for better compression rate. It achieves around 2X more compression than gzip alone.",
+    "homepage": "http://scalce.sourceforge.net",
+    "biotoolsID": "scalce",
+    "biotoolsCURIE": "biotools:scalce",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0335",
+            "term": "Formatting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "C"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/bioinformatics/bts593",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "SCALCE: Boosting sequence compression algorithms using locally consistent encoding",
+          "abstract": "Motivation: The high throughput sequencing (HTS) platforms generate unprecedented amounts of data that introduce challenges for the computational infrastructure. Datamanagement, storage and analysis have become major logistical obstacles for those adopting the new platforms. The requirement for large investment for this purpose almost signalled the end of the Sequence Read Archive hosted at the National Center for Biotechnology Information (NCBI), which holds most of the sequence data generated world wide. Currently, most HTS data are compressed through general purpose algorithms such as gzip. These algorithms are not designed for compressing data generated by theHTSplatforms; for example, they do not take advantage of the specific nature of genomic sequence data, that is, limited alphabet size and high similarity among reads. Fast and efficient compression algorithms designed specifically forHTS data should be able to address some of the issues in data management, storage and communication. Such algorithms would also help with analysis provided they offer additional capabilities such as random access to any read and indexing for efficient sequence similarity search. Here we present SCALCE, a 'boosting' scheme based on Locally Consistent Parsing technique which reorganizes the reads in a way that results in a higher compression speed and compression rate, independent of the compression algorithm in use and without using a reference genome. Results: Our tests indicate that SCALCE can improve the compression rate achieved through gzip by a factor of 4.19-when the goal is to compress the reads alone. In fact, on SCALCE reordered reads gzip running time can improve by a factor of 15.06 on a standard PC with a single core and 6 GB memory. Interestingly even the running time of SCALCE \\+ gzip improves that of gzip alone by a factor of 2.09. When compared with the recently published BEETL, which aims to sort the (inverted) reads in lexicographic order for improving bzip2 SCALCE\\+gzip provides up to 2.01 times better compression while improving the running time by a factor of 5.17. SCALCE also provides the option to compress the quality scores as well as the read names in addition to the reads themselves. This is achieved by compressing the quality scores through order-3 Arithmetic Coding (AC) and the read names through gzip through the reordering SCALCE provides on the reads. This way, in comparison with gzip compression of the unordered FASTQ files (including reads, read names and quality scores), SCALCE (together with gzip and arithmetic encoding) can provide up to 3.34 improvement in the compression rate and 1.26 improvement in running time. \u00a9 The Author 2012. Published by Oxford University Press. All rights reserved.",
+          "date": "2012-12-01T00:00:00Z",
+          "citationCount": 94,
+          "authors": [
+            {
+              "name": "Hach F."
+            },
+            {
+              "name": "Numanagic I."
+            },
+            {
+              "name": "Alkan C."
+            },
+            {
+              "name": "Sahinalp S.C."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "SVALCE Support",
+        "email": "inumanag@sfu.oh",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "SVALCE Support",
+        "email": "fhach@sfu.oh",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "seqwiki_import",
+    "additionDate": "2017-01-13T13:16:13Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Affymetrix_Error_Rate",
+    "description": "Affymetrix_Error_Rate is a simple program that identifies the error rate in files of Affymetrix microarray SNP data",
+    "homepage": "http://dna.leeds.ac.uk/AffyErrorRate/",
+    "biotoolsID": "affymetrix_error_rate",
+    "biotoolsCURIE": "biotools:affymetrix_error_rate",
+    "version": [
+      "20111004"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Microarray data analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "SNP"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/affymetrix_error_rate-20111004-identify-error-rate-files-affymetrix-microarray-snp-data.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://dna.leeds.ac.uk/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:03:08Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "CIST",
+    "description": "CIST (Confidence Intervals for SAGE Tags )is a Windows program for the analysis of gene expression data generated using SAGE (Serial Analysis of Gene Expression).",
+    "homepage": "http://www.marksgeneticsoftware.net/CIST.HTM",
+    "biotoolsID": "cist",
+    "biotoolsCURIE": "biotools:cist",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Microarray data analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/cist-analysis-gene-expression-data-generated-sage.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.marksgeneticsoftware.net/index.html",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:04:39Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "EditGDS",
+    "description": "EditGDS is a visual tool for browsing and editing Genomic Data Structure (GDS) files",
+    "homepage": "http://corearray.sourceforge.net/",
+    "biotoolsID": "editgds",
+    "biotoolsCURIE": "biotools:editgds",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3096",
+            "term": "Editing"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/editgds-1-0-visual-tool-browsing-editing-gds-files.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://www.linkedin.com/pub/xiuwen-zheng/5/322/945",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:06:03Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "FAssign",
+    "description": "FAssign (Fuzzy Assignment) is new algorithm for the protein secondary structure assignment, using fuzzy logic based on backbone angles.",
+    "homepage": "http://bs.ipm.ir/softwares/fassign/",
+    "biotoolsID": "fassign",
+    "biotoolsCURIE": "biotools:fassign",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0319",
+            "term": "Protein secondary structure assignment"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2479",
+            "term": "Protein sequence analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2488",
+            "term": "Protein secondary structure"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3542",
+        "term": "Protein secondary structure"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/fassign-protein-secondary-structure-assignment.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://bs.ipm.ac.ir/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:06:15Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PSODA",
+    "description": "The PSODA project provides an open-source phylogenetic search tool that reads the same data file format as PAUP*",
+    "homepage": "http://dna.cs.byu.edu/psoda/",
+    "biotoolsID": "psoda",
+    "biotoolsCURIE": "biotools:psoda",
+    "version": [
+      "0.96"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2421",
+            "term": "Search"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/psoda-0-96-phylogenetic-search-tool.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://dna.cs.byu.edu/about.shtml",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:10:35Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ParaSAM",
+    "description": "ParaSAM is a high performance parallel processing implementation of the SAM (Significance Analysis of Microarrays) algorithm. The permutations are divided across the multiple nodes. The computational workload is divided among multiple CPUs and the main memory of all participating computers is utilized to avoid caching operations to the disk, which significantly decrease algorithm execution time.",
+    "homepage": "http://www.diacomp.org/shared/showBioSoftware.aspx?id=3",
+    "biotoolsID": "parasam",
+    "biotoolsCURIE": "biotools:parasam",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Microarray data analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2409",
+            "term": "Processing"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarrays"
+      }
+    ],
+    "operatingSystem": [
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "http://www.mybiosoftware.com/parasam-parallel-version-sam-algorithm.html",
+        "type": [
+          "Software catalogue"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [
+      {
+        "name": null,
+        "email": null,
+        "url": "http://bioanalysis.genomics.mcg.edu/paraSAM/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mbs_import",
+    "additionDate": "2017-12-18T00:10:44Z",
+    "lastUpdate": "2018-12-10T12:58:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  }
+]

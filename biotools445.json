@@ -1,0 +1,5948 @@
+[
+  {
+    "name": "TopoStats",
+    "description": "An AFM image analysis program to batch process data and obtain statistics from images.\n\nImage progessing is performed using the 'pygwytracing' script.\n\nThe algorithm searches recursively for files within a user-defined directory. This search also excludes any files of the format \u2018_cs\u2019 which are cropped files exported by the Nanoscope Analysis software. AFM images are loaded using gwyddion functions and topography data is automatically selected using the choosechannels function. The pixel size and dimensions of each image are determined using the imagedetails function, which allows all inputs to be specified in real, i.e. nanometre values, in place of pixel values. This is especially important for datasets with changing resolution.",
+    "homepage": "https://github.com/afmstats/TopoStats",
+    "biotoolsID": "topostats",
+    "biotoolsCURIE": "biotools:topostats",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3096",
+            "term": "Editing"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3047",
+        "term": "Molecular biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "LGPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/afm-spm/TopoStats",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.09.23.309609",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Alice L. B. Pyne",
+        "email": "a.l.pyne@sheffield.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T10:45:36Z",
+    "lastUpdate": "2021-03-02T09:59:13Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "mutyper",
+    "description": "Assigning and summarizing mutation types for analyzing germline mutation spectra.\n\nA Python package and command line utility for annotating the local ancestral sequence context of biallelic SNPs.\n\nSee documentation for install and usage information.\n\nAncestral \\(k\\)-mer Mutation Types for SNP Data \u2014 mutyper documentation.\n\nPairs well with the package mushi, which performs mutation spectrum history inference.\n\nAncestral k-mer mutation types for SNP data.",
+    "homepage": "https://harrispopgen.github.io/mutyper",
+    "biotoolsID": "mutyper",
+    "biotoolsCURIE": "biotools:mutyper",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3661",
+            "term": "SNP annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3436",
+            "term": "Aggregation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0484",
+            "term": "SNP detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2533",
+        "term": "DNA mutation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3943",
+        "term": "Paleogenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3056",
+        "term": "Population genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3299",
+        "term": "Evolutionary biology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/harrispopgen/mutyper",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.07.01.183392",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "William S. DeWitt",
+        "email": "wsdewitt@uw.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:58:09Z",
+    "lastUpdate": "2021-03-02T08:34:53Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MutSpace",
+    "description": "Cancer mutational signatures representation by large-scale context embedding.\n\nMutSpace is a method aiming to address the computational challenge to consider large-scale sequence context for mutational signatures.",
+    "homepage": "https://github.com/ma-compbio/MutSpace",
+    "biotoolsID": "mutspace",
+    "biotoolsCURIE": "biotools:mutspace",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0363",
+            "term": "Reverse complement"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3452",
+        "term": "Tomography"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA433",
+        "pmid": "32657413",
+        "pmcid": "PMC7355300",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Cancer mutational signatures representation by large-scale context embedding",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press.Motivation: The accumulation of somatic mutations plays critical roles in cancer development and progression. However, the global patterns of somatic mutations, especially non-coding mutations, and their roles in defining molecular subtypes of cancer have not been well characterized due to the computational challenges in analysing the complex mutational patterns. Results: Here, we develop a new algorithm, called MutSpace, to effectively extract patient-specific mutational features using an embedding framework for larger sequence context. Our method is motivated by the observation that the mutation rate at megabase scale and the local mutational patterns jointly contribute to distinguishing cancer subtypes, both of which can be simultaneously captured by MutSpace. Simulation evaluations show that MutSpace can effectively characterize mutational features from known patient subgroups and achieve superior performance compared with previous methods. As a proof-of-principle, we apply MutSpace to 560 breast cancer patient samples and demonstrate that our method achieves high accuracy in subtype identification. In addition, the learned embeddings from MutSpace reflect intrinsic patterns of breast cancer subtypes and other features of genome structure and function. MutSpace is a promising new framework to better understand cancer heterogeneity based on somatic mutations. Availability and implementation: Source code of MutSpace can be accessed at: https://github.com/ma-compbio/ MutSpace.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Zhang Y."
+            },
+            {
+              "name": "Xiao Y."
+            },
+            {
+              "name": "Yang M."
+            },
+            {
+              "name": "Ma J."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jian Ma",
+        "email": "jianma@cs.cmu.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:05:04Z",
+    "lastUpdate": "2021-03-02T08:34:22Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "mutSignatures",
+    "description": "An R Package for Extraction and Analysis of Cancer Mutational Signatures.\n\nmutSignatures R package - dev version - 2.1.\n\nDecipher Mutational Signatures from Somatic Mutational Catalogs.\n\nCancer cells accumulate DNA mutations as result of DNA damage and DNA repair processes.",
+    "homepage": "https://CRAN.R-project.org/package=mutSignatures",
+    "biotoolsID": "mutsignatures",
+    "biotoolsCURIE": "biotools:mutsignatures",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/dami82/mutSignatures",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.03.15.992826",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Damiano Fantini",
+        "email": "vania.vidimar@northwestern.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Vania Vidimar",
+        "email": "damiano.fantini@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T08:04:27Z",
+    "lastUpdate": "2021-03-02T08:33:57Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "mutSigMapper",
+    "description": "An R package to map spectra to mutational signatures based on shot-noise modeling.\n\nR package mutSigMapper aims to resolve a critical shortcoming of existing software for mutational signature analysis, namely that of finding parsimonious and biologically plausible exposures. By implementing a shot-noise-based model to generate spectral ensembles, this package addresses this gap and provides a quantitative, non-parametric assessment of statistical significance for the association between mutational signatures and observed spectra.",
+    "homepage": "https://github.com/juliancandia/mutSigMapper",
+    "biotoolsID": "mutsigmapper",
+    "biotoolsCURIE": "biotools:mutsigmapper",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3860",
+            "term": "Spectrum calculation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.10.12.336404",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Juli\u00e1n Candia",
+        "email": "julian.candia@nih.gov",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T11:20:09Z",
+    "lastUpdate": "2021-03-02T08:33:37Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MutRank",
+    "description": "An R shiny web-application for exploratory targeted mutual rank-based coexpression analyses integrated with user-provided supporting information.\n\nTranscriptomic data can uncover complex biological processes in part through the improved understanding of gene coexpression patterns.",
+    "homepage": "https://github.com/eporetsky/MutRank",
+    "biotoolsID": "mutrank",
+    "biotoolsCURIE": "biotools:mutrank",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3929",
+            "term": "Metabolic pathway prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3463",
+            "term": "Expression correlation analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1812",
+            "term": "Parsing"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0780",
+        "term": "Plant biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3407",
+        "term": "Endocrinology and metabolism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.7717/PEERJ.10264",
+        "pmid": "33240618",
+        "pmcid": "PMC7659623",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MutRank: an R shiny web-application for exploratory targeted mutual rank-based coexpression analyses integrated with user-provided supporting information",
+          "abstract": "Copyright 2020 Poretsky and HuffakerThe rapid assignment of genotypes to phenotypes has been a historically challenging process. The discovery of genes encoding biosynthetic pathway enzymes for defined plant specialized metabolites has been informed and accelerated by the detection of gene clusters. Unfortunately, biosynthetic pathway genes are commonly dispersed across chromosomes or reside in genes clusters that provide little predictive value. More reliably, transcript abundance of genes underlying biochemical pathways for plant specialized metabolites display significant coregulation. By rapidly identifying highly coexpressed transcripts, it is possible to efficiently narrow candidate genes encoding pathway enzymes and more easily predict both functions and functional associations. Mutual Rank (MR)-based coexpression analyses in plants accurately demonstrate functional associations for many specialized metabolic pathways; however, despite the clear predictive value of MR analyses, the application is uncommonly used to drive new pathway discoveries. Moreover, many coexpression databases aid in the prediction of both functional associations and gene functions, but lack customizability for refined hypothesis testing. To facilitate and speed flexible MR-based hypothesis testing, we developed MutRank, an R Shiny web-application for coexpression analyses. MutRank provides an intuitive graphical user interface with multiple customizable features that integrates user-provided data and supporting information suitable for personal computers. Tabular and graphical outputs facilitate the rapid analyses of both unbiased and user-defined coexpression results that accelerate gene function predictions. We highlight the recent utility of MR analyses for functional predictions and discoveries in defining two maize terpenoid antibiotic pathways. Beyond applications in biosynthetic pathway discovery, MutRank provides a simple, customizable and user-friendly interface to enable coexpression analyses relating to a breadth of plant biology inquiries. Data and code are available at GitHub: https://github.com/eporetsky/MutRank.",
+          "date": "2020-11-09T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Poretsky E."
+            },
+            {
+              "name": "Huffaker A."
+            }
+          ],
+          "journal": "PeerJ"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Alisa Huffaker",
+        "email": "ahuffaker@ucsd.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T11:44:34Z",
+    "lastUpdate": "2021-03-02T08:33:14Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MutEnricher",
+    "description": "A flexible toolset for somatic mutation enrichment analysis of tumor whole genomes.\n\nAuthor: Anthony R. Soltis (anthony.soltis.ctr@usuhs.edu, anthonyrsoltis@gmail.com).\n\nInstitution: Uniformed Services University of the Health Sciences, Bethesda, MD.\n\nMutEnricher is a flexible toolset that performs somatic mutation enrichment analysis of both protein-coding and non-coding genomic loci from whole genome sequencing (WGS) data, implemented in Python and usable with Python 2 and 3.\n\nLicense: MIT License, see License.",
+    "homepage": "https://github.com/asoltis/MutEnricher",
+    "biotoolsID": "mutenricher",
+    "biotoolsCURIE": "biotools:mutenricher",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3501",
+            "term": "Enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/asoltis/mutenricher",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/S12859-020-03695-Z",
+        "pmid": "32736515",
+        "pmcid": "PMC7393734",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MutEnricher: a flexible toolset for somatic mutation enrichment analysis of tumor whole genomes",
+          "abstract": "\u00a9 2020 The Author(s).Background: Analysis of somatic mutations from tumor whole exomes has fueled discovery of novel cancer driver genes. However, ~ 98% of the genome is non-coding and includes regulatory elements whose normal cellular functions can be disrupted by mutation. Whole genome sequencing (WGS), on the other hand, allows for identification of non-coding somatic variation and expanded estimation of background mutation rates, yet fewer computational tools exist for specific interrogation of this space. Results: We present MutEnricher, a flexible toolset for investigating somatic mutation enrichment in both coding and non-coding genomic regions from WGS data. MutEnricher contains two distinct modules for these purposes that provide customizable options for calculating sample- and feature-specific background mutation rates. Additionally, both MutEnricher modules calculate feature-level and local, or \"hotspot,\"somatic mutation enrichment statistics. Conclusions: MutEnricher is a flexible software package for investigating somatic mutation enrichment that is implemented in Python, is freely available, can be efficiently parallelized, and is highly configurable to researcher's specific needs. MutEnricher is available online at https://github.com/asoltis/MutEnricher.",
+          "date": "2020-07-31T00:00:00Z",
+          "citationCount": 2,
+          "authors": [
+            {
+              "name": "Soltis A.R."
+            },
+            {
+              "name": "Dalgard C.L."
+            },
+            {
+              "name": "Pollard H.B."
+            },
+            {
+              "name": "Wilkerson M.D."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Anthony R. Soltis",
+        "email": "anthony.soltis.ctr@usuhs.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Matthew D. Wilkerson",
+        "email": "matthew.wilkerson.ctr@usuhs.edu",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-2727-0230",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:18:21Z",
+    "lastUpdate": "2021-03-02T08:31:53Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MutCombinator",
+    "description": "Identification of mutated peptides allowing combinatorial mutations using nucleotide-based graph search.\n\nMutCombinator - Combinatorial mutation search.\n\nMutCombinator enables us to practically identify mutated peptides from tandem mass spectra allowing combinatorial mutations during the database search. It uses an upgraded version of a variant graph, keeping track of frame information. The variant graph is indexed by nine nucleotides for fast access. Combinations of point mutations are considered, and also it can be practically applied together with a large mutation database such as COSMIC.",
+    "homepage": "https://prix.hanyang.ac.kr/download/mutcombinator.jsp",
+    "biotoolsID": "mutcombinator",
+    "biotoolsCURIE": "biotools:mutcombinator",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3646",
+            "term": "Peptide database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3643",
+            "term": "Tag-based peptide identification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3644",
+            "term": "de Novo sequencing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3227",
+            "term": "Variant calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0398",
+            "term": "Protein molecular weight calculation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3922",
+        "term": "Proteogenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Java"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA504",
+        "pmid": "32657416",
+        "pmcid": "PMC7355298",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MutCombinator: Identification of mutated peptides allowing combinatorial mutations using nucleotide-based graph search",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press.Motivation: Proteogenomics has proven its utility by integrating genomics and proteomics. Typical approaches use data from next-generation sequencing to infer proteins expressed. A sample-specific protein sequence database is often adopted to identify novel peptides from matched mass spectrometry-based proteomics; nevertheless, there is no software that can practically identify all possible forms of mutated peptides suggested by various genomic information sources. Results: We propose MutCombinator, which enables us to practically identify mutated peptides from tandem mass spectra allowing combinatorial mutations during the database search. It uses an upgraded version of a variant graph, keeping track of frame information. The variant graph is indexed by nine nucleotides for fast access. Using MutCombinator, we could identify more mutated peptides than previous methods, because combinations of point mutations are considered and also because it can be practically applied together with a large mutation database such as COSMIC. Furthermore, MutCombinator supports in-frame search for coding regions and three-frame search for non-coding regions.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Choi S."
+            },
+            {
+              "name": "Paek E."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Eunok Paek",
+        "email": "eunokpaek@hanyang.ac.kr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:01:01Z",
+    "lastUpdate": "2021-03-02T08:30:55Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Mutation Maker",
+    "description": "Open Source Oligo Design Platform for Protein Engineering.\n\nApplication for mutagenic primer design. Facilitates development of biocatalysts (Green Chemistry) and new therapeutic proteins.\n\nMutation Maker, An Open Source Oligo Design Software For Mutagenesis and De Novo Gene Synthesis Experiments.",
+    "homepage": "https://github.com/Merck/Mutation_Maker",
+    "biotoolsID": "mutation_maker",
+    "biotoolsCURIE": "biotools:mutation_maker",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0308",
+            "term": "PCR primer design"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3237",
+            "term": "Primer removal"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0632",
+        "term": "Probes and primers"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3314",
+        "term": "Chemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3299",
+        "term": "Evolutionary biology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "JavaScript"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.06.26.171819",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Danny A. Bitton",
+        "email": "danny.bitton@merck.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:35:55Z",
+    "lastUpdate": "2021-03-02T08:29:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MutaRNA",
+    "description": "Analysis and visualization of mutation-induced changes in RNA structure.\n\nMutaRNA (Mutational Analysis of RNAs) predicts and visualizes the mutation-induced structure changes of a single-nucleotide polymorphism (SNP) in an RNA sequence. This covers changes in the accessibility (single-strandedness) of the molecule, its intra-molecular base pairing potential and its the base pairing probabilities. Combined with evaluation results of tools like remuRNA and RNAsnp, MutaRNA enables a detailed evaluation of a mutation's effects on RNA structure formation.",
+    "homepage": "http://rna.informatik.uni-freiburg.de/MutaRNA",
+    "biotoolsID": "mutarna",
+    "biotoolsCURIE": "biotools:mutarna",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0570",
+            "term": "Structure visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2441",
+            "term": "RNA structure prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0490",
+            "term": "Dot plot plotting"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0099",
+        "term": "RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0097",
+        "term": "Nucleic acid structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0082",
+        "term": "Structure prediction"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/NAR/GKAA331",
+        "pmid": "32392303",
+        "pmcid": "PMC7319544",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MutaRNA: Analysis and visualization of mutation-induced changes in RNA structure",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press on behalf of Nucleic Acids Research.RNA molecules fold into complex structures as a result of intramolecular interactions between their nucleotides. The function of many non-coding RNAs and some cis-regulatory elements of messenger RNAs highly depends on their fold. Single-nucleotide variants (SNVs) and other types of mutations can disrupt the native function of an RNA element by altering its base pairing pattern. Identifying the effect of a mutation on an RNA's structure is, therefore, a crucial step in evaluating the impact of mutations on the post-transcriptional regulation and function of RNAs within the cell. Even though a single nucleotide variation can have striking impacts on the structure formation, interpreting and comparing the impact usually needs expertise and meticulous efforts. Here, we present MutaRNA, a web server for visualization and interpretation of mutation-induced changes on the RNA structure in an intuitive and integrative fashion. To this end, probabilities of base pairing and position-wise unpaired probabilities of wildtype and mutated RNA sequences are computed and compared. Differential heatmap-like dot plot representations in combination with circular plots and arc diagrams help to identify local structure abberations, which are otherwise hidden in standard outputs. Eventually, MutaRNA provides a comprehensive and comparative overview of the mutation-induced changes in base pairing potentials and accessibility.",
+          "date": "2021-01-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [
+            {
+              "name": "Miladi M."
+            },
+            {
+              "name": "Raden M."
+            },
+            {
+              "name": "Diederichs S."
+            },
+            {
+              "name": "Backofen R."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Milad Miladi",
+        "email": "miladim@cs.uni-freiburg.de",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-0173-3009",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Rolf Backofen",
+        "email": "backofen@informatik.uni-freiburg.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:03:39Z",
+    "lastUpdate": "2021-03-02T08:28:31Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "muTarget",
+    "description": "A platform linking gene expression changes and mutation status in solid tumors.\n\nconnect mutation status to gene expression changes in solid tumours.\n\nmuTarget is a cancer biomarker / target discovery tool with two major functions.",
+    "homepage": "http://www.mutarget.com",
+    "biotoolsID": "mutarget",
+    "biotoolsCURIE": "biotools:mutarget",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3223",
+            "term": "Differential gene expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2495",
+            "term": "Expression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2640",
+        "term": "Oncology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3360",
+        "term": "Biomarkers"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1002/IJC.33283",
+        "pmid": "32875562",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "muTarget: A platform linking gene expression changes and mutation status in solid tumors",
+          "abstract": "\u00a9 2020 The Authors. International Journal of Cancer published by John Wiley & Sons Ltd on behalf of Union for International Cancer Control.Large oncology repositories have paired genomic and transcriptomic data for all patients. We used these data to perform two independent analyses: to identify gene expression changes related to a gene mutation and to identify mutations altering the expression of a selected gene. All data processing steps were performed in the R statistical environment. RNA-sequencing and mutation data were acquired from The Cancer Genome Atlas (TCGA). The DESeq2 algorithm was applied for RNA-seq normalization, and transcript variants were annotated with AnnotationDbi. MuTect2-identified somatic mutation data were utilized, and the MAFtools Bioconductor program was used to summarize the data. The Mann-Whitney U test was used for differential expression analysis. The established database contains 7876 solid tumors from 18 different tumor types with both somatic mutation and RNA-seq data. The utility of the approach is presented via three analyses in breast cancer: gene expression changes related to TP53 mutations, gene expression changes related to CDH1 mutations and mutations resulting in altered progesterone receptor (PGR) expression. The breast cancer database was split into equally sized training and test sets, and these data sets were analyzed independently. The highly significant overlap of the results (chi-square statistic = 16 719.7 and P <.00001) validates the presented pipeline. Finally, we set up a portal at http://www.mutarget.com enabling the rapid identification of novel mutational targets. By linking somatic mutations and gene expression, it is possible to identify biomarkers and potential therapeutic targets in different types of solid tumors. The registration-free online platform can increase the speed and reduce the development cost of novel personalized therapies.",
+          "date": "2021-01-15T00:00:00Z",
+          "citationCount": 5,
+          "authors": [
+            {
+              "name": "Nagy A."
+            },
+            {
+              "name": "Gyorffy B."
+            }
+          ],
+          "journal": "International Journal of Cancer"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Bal\u00e1zs Gy\u0151rffy",
+        "email": "gyorffy.balazs@med.semmelweis-univ.hu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:54:05Z",
+    "lastUpdate": "2021-03-02T08:27:54Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MuStARD",
+    "description": "Multi-branch Convolutional Neural Network for Identification of Small Non-coding RNA genomic loci.\n\nMuStARD - autoMated SmAll Rna Detection.",
+    "homepage": "http://gitlab.com/RBP_Bioinformatics/mustard",
+    "biotoolsID": "mustard",
+    "biotoolsCURIE": "biotools:mustard",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3792",
+            "term": "miRNA expression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0443",
+            "term": "trans-regulatory element prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3222",
+            "term": "Peak calling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0659",
+        "term": "Functional, regulatory and non-coding RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://gitlab.com/RBP_Bioinformatics/mustard_paper",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1038/S41598-020-66454-3",
+        "pmid": "32528107",
+        "pmcid": "PMC7289789",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Multi-branch Convolutional Neural Network for Identification of Small Non-coding RNA genomic loci",
+          "abstract": "\u00a9 2020, The Author(s).Genomic regions that encode small RNA genes exhibit characteristic patterns in their sequence, secondary structure, and evolutionary conservation. Convolutional Neural Networks are a family of algorithms that can classify data based on learned patterns. Here we present MuStARD an application of Convolutional Neural Networks that can learn patterns associated with user-defined sets of genomic regions, and scan large genomic areas for novel regions exhibiting similar characteristics. We demonstrate that MuStARD is a generic method that can be trained on different classes of human small RNA genomic loci, without need for domain specific knowledge, due to the automated feature and background selection processes built into the model. We also demonstrate the ability of MuStARD for inter-species identification of functional elements by predicting mouse small RNAs (pre-miRNAs and snoRNAs) using models trained on the human genome. MuStARD can be used to filter small RNA-Seq datasets for identification of novel small RNA loci, intra- and inter- species, as demonstrated in three use cases of human, mouse, and fly pre-miRNA prediction. MuStARD is easy to deploy and extend to a variety of genomic classification questions. Code and trained models are freely available at gitlab.com/RBP_Bioinformatics/mustard.",
+          "date": "2020-12-01T00:00:00Z",
+          "citationCount": 4,
+          "authors": [
+            {
+              "name": "Georgakilas G.K."
+            },
+            {
+              "name": "Grioni A."
+            },
+            {
+              "name": "Liakos K.G."
+            },
+            {
+              "name": "Chalupova E."
+            },
+            {
+              "name": "Plessas F.C."
+            },
+            {
+              "name": "Alexiou P."
+            }
+          ],
+          "journal": "Scientific Reports"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Panagiotis Alexiou",
+        "email": "panagiotis.alexiou@ceitec.muni.cz",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:32:24Z",
+    "lastUpdate": "2021-03-02T08:26:25Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Mustache",
+    "description": "Multi-scale Detection of Chromatin Loops from Hi-C and Micro-C Maps using Scale-Space Representation.\n\nMustache (Multi-scale Detection of Chromatin Loops from Hi-C and Micro-C Maps using Scale-Space Representation) is a tool by Abbas Roayaei Ardakany, Halil Tuvan Gezer, Stefano Lonardi and Ferhat Ay (ferhatay@lji.org).",
+    "homepage": "https://github.com/ay-lab/mustache",
+    "biotoolsID": "mustache",
+    "biotoolsCURIE": "biotools:mustache",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0481",
+            "term": "Loop modelling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3222",
+            "term": "Peak calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3173",
+        "term": "Epigenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3169",
+        "term": "ChIP-seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.02.24.963579",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Stefano Lonardi",
+        "email": "ferhatay@lji.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Ferhat Ay",
+        "email": "stelo@cs.ucr.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T07:36:21Z",
+    "lastUpdate": "2021-03-02T08:25:58Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MusiteDeep",
+    "description": "A deep-learning based webserver for protein post-translational modification site prediction and visualization.\n\nMusiteDeep is a deep-learning based webserver for protein post-translational modification site (PTM) prediction and visualization.\n\nThe MusiteDeep web server is available at http://www.musite.net. This repository contains the stand-alone tools in python to run MusiteDeep on a local machine:.",
+    "homepage": "https://www.musite.net",
+    "biotoolsID": "musitedeep",
+    "biotoolsCURIE": "biotools:musitedeep",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0417",
+            "term": "PTM site prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3755",
+            "term": "PTM localisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0415",
+            "term": "Nucleic acid feature detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0480",
+            "term": "Side chain modelling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0601",
+        "term": "Protein modifications"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/duolinwang/MusiteDeep_web",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/NAR/GKAA275",
+        "pmid": "32324217",
+        "pmcid": "PMC7319475",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MusiteDeep: A deep-learning based webserver for protein post-translational modification site prediction and visualization",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press on behalf of Nucleic Acids Research.MusiteDeep is an online resource providing a deep-learning framework for protein post-translational modification (PTM) site prediction and visualization. The predictor only uses protein sequences as input and no complex features are needed, which results in a real-time prediction for a large number of proteins. It takes less than three minutes to predict for 1000 sequences per PTM type. The output is presented at the amino acid level for the user-selected PTM types. The framework has been benchmarked and has demonstrated competitive performance in PTM site predictions by other researchers. In this webserver, we updated the previous framework by utilizing more advanced ensemble techniques, and providing prediction and visualization for multiple PTMs simultaneously for users to analyze potential PTM cross-talks directly. Besides prediction, users can interactively review the predicted PTM sites in the context of known PTM annotations and protein 3D structures through homology-based search. In addition, the server maintains a local database providing pre-processed PTM annotations from Uniport/Swiss-Prot for users to download. This database will be updated every three months. The MusiteDeep server is available at https://www.musite.net. The stand-alone tools for locally using MusiteDeep are available at https://github.com/duolinwang/MusiteDeep web.",
+          "date": "2021-01-01T00:00:00Z",
+          "citationCount": 13,
+          "authors": [
+            {
+              "name": "Wang D."
+            },
+            {
+              "name": "Liu D."
+            },
+            {
+              "name": "Yuchi J."
+            },
+            {
+              "name": "He F."
+            },
+            {
+              "name": "Jiang Y."
+            },
+            {
+              "name": "Cai S."
+            },
+            {
+              "name": "Li J."
+            },
+            {
+              "name": "Xu D."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Dong Xu",
+        "email": "xudong@missouri.edu",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4809-0514",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T08:31:33Z",
+    "lastUpdate": "2021-03-02T08:23:37Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MuscleAtlasExplorer",
+    "description": "A web service for studying gene expression in human skeletal muscle.\n\nMuscleAtlasExplorer(BETA)2.",
+    "homepage": "https://mae.crc.med.lu.se/mae2",
+    "biotoolsID": "muscleatlasexplorer",
+    "biotoolsCURIE": "biotools:muscleatlasexplorer",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0571",
+            "term": "Expression data visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3463",
+            "term": "Expression correlation analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/DATABASE/BAAA111",
+        "pmid": "33338203",
+        "pmcid": "PMC7747357",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MuscleAtlasExplorer: A web service for studying gene expression in human skeletal muscle",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press.MuscleAtlasExplorer is a freely available web application that allows for the exploration of gene expression data from human skeletal muscle. It draws from an extensive publicly available dataset of 1654 skeletal muscle expression microarray samples. Detailed, manually curated, patient phenotype data, with information such as age, sex, BMI and disease status, are combined with skeletal muscle gene expression to provide insights into gene function in skeletal muscle. It aims to facilitate easy exploration of the data using powerful data visualization functions, while allowing for sample selection, in-depth inspection and further analysis using external tools.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Asplund O."
+            },
+            {
+              "name": "Rung J."
+            },
+            {
+              "name": "Groop L."
+            },
+            {
+              "name": "Rashmi Prasad B."
+            },
+            {
+              "name": "Hansson O."
+            }
+          ],
+          "journal": "Database"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Olof Asplund",
+        "email": "Olof.Asplund@med.lu.se",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T12:20:49Z",
+    "lastUpdate": "2021-03-02T08:21:08Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MUM",
+    "description": "Accurate detection of all SV types through whole-genome alignment.\n\nMUM&Co is a simple bash script that uses Whole Genome Alignment information provided by MUMmer (v3 and v4) to detect variants.\n\nDeletions (novel and mobile), insertions (novel and mobile) and tandem duplications (>50bp).",
+    "homepage": "https://github.com/SAMtoBAM/MUMandCo",
+    "biotoolsID": "mum",
+    "biotoolsCURIE": "biotools:mum",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3182",
+            "term": "Genome alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0524",
+            "term": "De-novo assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3216",
+            "term": "Scaffolding"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3175",
+        "term": "DNA structural variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0780",
+        "term": "Plant biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Shell",
+      "Bash"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA115",
+        "pmid": "32096823",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MUM&Co: Accurate detection of all SV types through whole-genome alignment",
+          "abstract": "\u00a9 2020 The Author(s). Published by Oxford University Press. All rights reserved.MUM&Co is a single bash script to detect structural variations (SVs) utilizing whole-genome alignment (WGA). Using MUMmer's nucmer alignment, MUM&Co can detect insertions, deletions, tandem duplications, inversions and translocations greater than 50 bp. Its versatility depends upon the WGA and therefore benefits from contiguous de-novo assemblies generated by third generation sequencing technologies. Benchmarked against five WGA SV-calling tools, MUM&Co outperforms all tools on simulated SVs in yeast, plant and human genomes and performs similarly in two real human datasets. Additionally, MUM&Co is particularly unique in its ability to find inversions in both simulated and real datasets. Lastly, MUM&Co's primary output is an intuitive tabulated file containing a list of SVs with only necessary genomic details.",
+          "date": "2020-05-01T00:00:00Z",
+          "citationCount": 2,
+          "authors": [
+            {
+              "name": "O'Donnell S."
+            },
+            {
+              "name": "Fischer G."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Gilles Fischer",
+        "email": "gilles.fischer@sorbonne-universite.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T07:35:21Z",
+    "lastUpdate": "2021-03-02T08:19:56Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "multiTFA",
+    "description": "A Python package for multi-variate Thermodynamics-based Flux Analysis.\n\nWe present multiTFA, a multivariate thermodynamics-based metabolic flux analysis package for Python. The framework takes advantage of the reactions' Gibbs free energy covariance matrix to tightly constrain metabolic models using thermodynamic constraints. It represents an improvement over a previous thermodynamic metabolic flux analysis (tMFA) method.",
+    "homepage": "https://github.com/biosustain/multitfa",
+    "biotoolsID": "multitfa",
+    "biotoolsCURIE": "biotools:multitfa",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3660",
+            "term": "Metabolic network modelling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3407",
+        "term": "Endocrinology and metabolism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.12.01.407387",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Lars Keld Nielsen",
+        "email": "lars.nielsen@uq.edu.au",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T12:20:20Z",
+    "lastUpdate": "2021-03-02T08:19:06Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MultiPaths",
+    "description": "A Python framework for analyzing multi-layer biological networks using diffusion algorithms.\n\nA Python package for analyzing harmonized biological networks through diffusion algorithms.\n\nsystems-biology knowledge-graph network-analysis diffusion-network network-biology.\n\nResults of the MultiPaths publication.\n\nA Python package for network analysis through diffusion label propagation algorithms.",
+    "homepage": "https://github.com/multipaths",
+    "biotoolsID": "multipaths",
+    "biotoolsCURIE": "biotools:multipaths",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3927",
+            "term": "Network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3929",
+            "term": "Metabolic pathway prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3368",
+        "term": "Biomaterials"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.08.12.243766",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "daniel.domingo.fernandez@scai.fraunhofer.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:35:33Z",
+    "lastUpdate": "2021-03-02T08:18:28Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "multicrispr",
+    "description": "gRNA design for prime editing and parallel targeting of thousands of targets.\n\nMulti-locus multi-purpose Crispr/Cas design.",
+    "homepage": "https://gitlab.gwdg.de/loosolab/software/multicrispr",
+    "biotoolsID": "multicrispr",
+    "biotoolsCURIE": "biotools:multicrispr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3096",
+            "term": "Editing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3436",
+            "term": "Aggregation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3511",
+        "term": "Nucleic acid sites, features and motifs"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0632",
+        "term": "Probes and primers"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://loosolab.pages.gwdg.de/software/multicrispr/index.html",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://s3.mpi-bn.mpg.de/minio/data-multicrispr-2020/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://gitlab.gwdg.de/loosolab/software/multicrispr.git",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.04.15.042861",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Mario Looso",
+        "email": "mario.looso@mpi-bn.mpg.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T08:34:13Z",
+    "lastUpdate": "2021-03-02T08:16:29Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "multi-template matching",
+    "description": "A versatile tool for object-localization in microscopy images.\n\nObject-recognition using multiple templates in python.\n\nMulti-Template Matching for object-detection.",
+    "homepage": "https://github.com/multi-template-matching",
+    "biotoolsID": "multi-template_matching",
+    "biotoolsCURIE": "biotools:multi-template_matching",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3552",
+            "term": "Microscope image visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2421",
+            "term": "Database search"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Plug-in"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3473",
+        "term": "Data mining"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3500",
+        "term": "Zoology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://imagej.nih.gov/ij/plugins/template-matching.html",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://multi-template-matching.github.io/Multi-Template-Matching/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/S12859-020-3363-7",
+        "pmid": "32024462",
+        "pmcid": "PMC7003318",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Multi-template matching: A versatile tool for object-localization in microscopy images",
+          "abstract": "\u00a9 2020 The Author(s).Background: The localization of objects of interest is a key initial step in most image analysis workflows. For biomedical image data, classical image-segmentation methods like thresholding or edge detection are typically used. While those methods perform well for labelled objects, they are reaching a limit when samples are poorly contrasted with the background, or when only parts of larger structures should be detected. Furthermore, the development of such pipelines requires substantial engineering of analysis workflows and often results in case-specific solutions. Therefore, we propose a new straightforward and generic approach for object-localization by template matching that utilizes multiple template images to improve the detection capacity. Results: We provide a new implementation of template matching that offers higher detection capacity than single template approach, by enabling the detection of multiple template images. To provide an easy-to-use method for the automatic localization of objects of interest in microscopy images, we implemented multi-template matching as a Fiji plugin, a KNIME workflow and a python package. We demonstrate its application for the localization of entire, partial and multiple biological objects in zebrafish and medaka high-content screening datasets. The Fiji plugin can be installed by activating the Multi-Template-Matching and IJ-OpenCV update sites. The KNIME workflow is available on nodepit and KNIME Hub. Source codes and documentations are available on GitHub (https://github.com/multi-template-matching). Conclusion: The novel multi-template matching is a simple yet powerful object-localization algorithm, that requires no data-pre-processing or annotation. Our implementation can be used out-of-the-box by non-expert users for any type of 2D-image. It is compatible with a large variety of applications including, for instance, analysis of large-scale datasets originating from automated microscopy, detection and tracking of objects in time-lapse assays, or as a general image-analysis step in any custom processing pipelines. Using different templates corresponding to distinct object categories, the tool can also be used for classification of the detected regions.",
+          "date": "2020-02-05T00:00:00Z",
+          "citationCount": 4,
+          "authors": [
+            {
+              "name": "Thomas L.S.V."
+            },
+            {
+              "name": "Gehrig J."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Laurent S. V. Thomas",
+        "email": "l.thomas@acquifer.de",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-7686-3249",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Jochen Gehrig",
+        "email": "j.gehrig@acquifer.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T07:34:55Z",
+    "lastUpdate": "2021-03-02T08:15:05Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Multi-Scattering",
+    "description": "Online accelerated Monte Carlo simulation of light transport through scattering media.\n\nSimulating light propagation in turbid media.\n\nWelcome to \"Multi-Scattering\" a freely accessible online software for the modeling of light propagation in scattering and absorbing media. Possible applications of the model are the prediction of photon transport in tissues, blood samples, clouds, smoke, fog, turbid liquids, spray systems, etc. As the simulations are run from a computer server at the Department of Physics at Lund University, any researcher can log in and use it freely without any programming skills or requirements for any software/hardware installations.",
+    "homepage": "https://multi-scattering.com/",
+    "biotoolsID": "multi-scattering",
+    "biotoolsCURIE": "biotools:multi-scattering",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3454",
+            "term": "Phasing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3318",
+        "term": "Physics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1364/OE.404005",
+        "pmid": "33379594",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Multi-Scattering software: Part I: Online accelerated Monte Carlo simulation of light transport through scattering media",
+          "abstract": "\u00a9 2020 Optical Society of America.In this article we present and describe an online freely accessible software called Multi-Scattering for the modeling of light propagation in scattering and absorbing media. Part II of this article series focuses on the validation of the model by rigorously comparing the simulated results with experimental data. The model is based on the use of the Monte Carlo method, where billions of photon packets are being tracked through simulated cubic volumes. Simulations are accelerated by the use of general-purpose computing on graphics processing units, reducing the computation time by a factor up to 200x in comparison with a single central processing unit thread. By using four graphic cards on a single computer, the simulation speed increases by a factor of 800x. For an anisotropy factor g = 0.86, this enables the transport path of one billion photons to be computed in 10 seconds for optical depth OD= 10 and in 20 minutes for OD= 500. Another feature of Multi-Scattering is the integration and implementation of the Lorenz-Mie theory in the software to generate the scattering phase functions from spherical particles. The simulations are run from a computer server at Lund University, allowing researchers to log in and use it freely without any prior need for programming skills or specific software/hardware installations. There are countless types of scattering media in which this model can be used to predict light transport, including medical tissues, blood samples, clouds, smoke, fog, turbid liquids, spray systems, etc. An example of simulation results is given here for photon propagation through a piece of human head. The software also includes features for modeling image formation by inserting a virtual collecting lens and a detection matrix which simulate a camera objective and a sensor array respectively. The user interface for setting-up simulations and for displaying the corresponding results is found at: https://multi-scattering.com/.",
+          "date": "2020-12-07T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Jonsson J."
+            },
+            {
+              "name": "Berrocal E."
+            }
+          ],
+          "journal": "Optics Express"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T12:17:34Z",
+    "lastUpdate": "2021-03-02T08:14:30Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Multi_Locus_View",
+    "description": "An Extensible Web Based Tool for the Analysis of Genomic Data.\n\nMulti Locus View (MLV) is a web based tool for analysing and visualising Next Generation Sequencing data sets. By allowing intuitive filtering and visualisation of multiple genomic locations, it allows the user to quickly drill down and annotate regions of interest. A Public version can be accessed here.",
+    "homepage": "https://github.com/Hughes-Genome-Group/mlv",
+    "biotoolsID": "multi_locus_view",
+    "biotoolsCURIE": "biotools:multi_locus_view",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3208",
+            "term": "Genome visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3935",
+            "term": "Dimensionality reduction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3222",
+            "term": "Peak calling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3169",
+        "term": "ChIP-seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "JavaScript"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.06.15.151837",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Stephen Taylor",
+        "email": "stephen.taylor@imm.ox.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:33:54Z",
+    "lastUpdate": "2021-03-02T08:13:37Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MULocDeep",
+    "description": "A deep-learning framework for protein subcellular and suborganellar localization prediction with residue-level interpretation.\n\nMULocDeep is a deep learning model for protein localization prediction at both sub-cellular level and sub-organellar level. It also has the ability to interpret localization mechanism at a amino acid resolution. Users can go to our webserver at xxx.xxx for localiztion prediction and visualization. This repository is for running MuLocDeep locally.\n\nA protein localization prediction tool at sub-cellular and sub-organellar levels.\n\nMULocDeep: An Interpretable Deep Learning Model for Protein Localization Prediction at the Sub-organelle Resolution (in submission).",
+    "homepage": "http://www.mu-loc.org/",
+    "biotoolsID": "mulocdeep",
+    "biotoolsCURIE": "biotools:mulocdeep",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2489",
+            "term": "Subcellular localisation prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0267",
+            "term": "Protein secondary structure prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0418",
+            "term": "Protein signal peptide detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0140",
+        "term": "Protein targeting and localisation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2830",
+        "term": "Immunoproteins and antigens"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0780",
+        "term": "Plant biology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/yuexujiang/MULocDeep",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.21203/RS.3.RS-40744/V1",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:51:46Z",
+    "lastUpdate": "2021-03-02T08:12:46Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MUFFIN",
+    "description": "Metagenomics workflow for hybrid assembly, differential coverage binning, transcriptomics and pathway analysis (MUFFIN).\n\nMUFFIN is a hybrid assembly and differential binning workflow for metagenomics, transcriptomics and pathway analysis.",
+    "homepage": "https://github.com/RVanDamme/MUFFIN",
+    "biotoolsID": "muffin",
+    "biotoolsCURIE": "biotools:muffin",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3460",
+            "term": "Taxonomic classification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3928",
+            "term": "Pathway analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0362",
+            "term": "Genome annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3798",
+            "term": "Read binning"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3170",
+        "term": "RNA-Seq"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.02.08.939843",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Renaud Van Damme",
+        "email": "renaud.van.damme@slu.se",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T07:44:42Z",
+    "lastUpdate": "2021-03-02T08:11:44Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MU-PseUDeep",
+    "description": "A deep learning method for prediction of pseudouridine sites.\n\nDeep Learning Prediction and Analysis for Pseudouridine Sites.\n\nPrediction of Pseudouridine Sites using deep learning.\n\nDeep learning model architecture for pseudouridine RNA modification prediction.\n\nDeep learning method for Pseudouridine site prediction.",
+    "homepage": "https://github.com/smk5g5/MU-PseUDeep",
+    "biotoolsID": "mu-pseudeep",
+    "biotoolsCURIE": "biotools:mu-pseudeep",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0278",
+            "term": "RNA secondary structure prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2575",
+            "term": "Binding site prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0417",
+            "term": "PTM site prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0099",
+        "term": "RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3534",
+        "term": "Protein binding sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1016/J.CSBJ.2020.07.010",
+        "pmid": "32774783",
+        "pmcid": "PMC7387732",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MU-PseUDeep: A deep learning method for prediction of pseudouridine sites",
+          "abstract": "\u00a9 2020 The Author(s)Pseudouridine synthase binds to uridine sites and catalyzes the conversion of uridine to pseudouridine (\u03a8). This binding takes place in a specific context and in the conformation of nucleotides. Most machine-learning methods for \u03a8 site classification use nucleotide frequency as a feature, which may not fully depict the relevant conformation around a \u03a8 site. Using the power of deep learning and raw sequence, as well as secondary structure features, our tool MU-PseUDeep is designed to capture both the sequence and secondary structure context, which inputs the raw RNA sequence and the predicted secondary structure to two sets of convolutional neural networks. It has shown considerable improvement in \u03a8 site prediction over existing tools, XG-PseU, PseUI, and iRNA-PseU for both balanced and imbalanced datasets. To the best of our knowledge, this is the most accurate tool for \u03a8 site prediction. We also used MU-PseUDeep to scan the human transcriptome, which shows that the genes with predicted \u03a8 sites are enriched in nucleotide and protein binding, as well as in neurodegeneration pathways. The tool is open source, available at https://github.com/smk5g5/MU-PseUDeep.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Khan S.M."
+            },
+            {
+              "name": "He F."
+            },
+            {
+              "name": "Wang D."
+            },
+            {
+              "name": "Chen Y."
+            },
+            {
+              "name": "Xu D."
+            }
+          ],
+          "journal": "Computational and Structural Biotechnology Journal"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Dong Xu",
+        "email": "xudong@missouri.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:34:40Z",
+    "lastUpdate": "2021-03-02T08:10:58Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MU-Net",
+    "description": "Automated joint skull-stripping and segmentation with Multi-Task U-Net in large mouse brain MRI databases.\n\nMulti-task U-Net for the simultaneous segmentation and skull-stripping of mouse brain MRI This convolutional neural network is designed to perform skull-stripping and region segmentation on mouse brain MRI. A jupyter notebook going over the deails of this project and the training procedure is available here.",
+    "homepage": "https://github.com/Hierakonpolis/MU-Net",
+    "biotoolsID": "mu-net",
+    "biotoolsCURIE": "biotools:mu-net",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3444",
+        "term": "MRI"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3304",
+        "term": "Neurobiology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.02.25.964015",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Riccardo De Feo",
+        "email": "riccardo.defeo@uniroma1.it",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T07:32:59Z",
+    "lastUpdate": "2021-03-02T08:09:48Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MTSplice",
+    "description": "MTSplice predicts effects of genetic variants on tissue-specific splicing.",
+    "homepage": "https://gitlab.cmm.in.tum.de/gagneurlab/mtsplice",
+    "biotoolsID": "mtsplice",
+    "biotoolsCURIE": "biotools:mtsplice",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3096",
+            "term": "Editing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0331",
+            "term": "Variant effect prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0433",
+            "term": "Splice site prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3226",
+            "term": "Variant prioritisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0264",
+            "term": "Alternative splicing prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3320",
+        "term": "RNA splicing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.06.07.138453",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jun Cheng",
+        "email": "chengju@in.tum.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Julien Gagneur",
+        "email": "gagneur@in.tum.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:37:31Z",
+    "lastUpdate": "2021-03-02T08:09:09Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MTPA",
+    "description": "A time course analysis with functional near-infrared spectroscopy.\n\nIn the data analysis of functional near-infrared spectroscopy (fNIRS), linear model frameworks, especially the mass univariate analysis (MUA), are often performed when researchers consider examining the difference between conditions at each sampled time point.",
+    "homepage": "https://github.com/PsyChiLin/MTPAinR",
+    "biotoolsID": "mtpa",
+    "biotoolsCURIE": "biotools:mtpa",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3658",
+            "term": "Statistical inference"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library",
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0593",
+        "term": "NMR"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3452",
+        "term": "Tomography"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3318",
+        "term": "Physics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.3758/S13428-019-01344-9",
+        "pmid": "32026386",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Multi-time-point analysis: A time course analysis with functional near-infrared spectroscopy",
+          "abstract": "\u00a9 2020, The Psychonomic Society, Inc.In the data analysis of functional near-infrared spectroscopy (fNIRS), linear model frameworks, in particular mass univariate analysis, are often used when researchers consider examining the difference between conditions at each sampled time point. However, some statistical issues, such as assumptions of linearity, autocorrelation and multiple comparison problems, influence statistical inferences when mass univariate analysis is used on fNIRS time course data. In order to address these issues, the present study proposes a novel perspective, multi-time-point analysis (MTPA), to discriminate signal differences between conditions by combining temporal information from multiple time points in fNIRS. In addition, MTPA adopts the random forest algorithm from the statistical learning domain, followed by a series of cross-validation procedures, providing reasonable power for detecting significant time points and ensuring generalizability. Using a real fNIRS data set, the proposed MTPA outperformed mass univariate analysis in detecting more time points, showing significant differences between experimental conditions. Finally, MTPA was also able to make comparisons between different areas, leading to a novel viewpoint of fNIRS time course analysis and providing additional theoretical implications for future fNIRS studies. The data set and all source code are available for researchers to replicate the analyses and to adapt the program for their own needs in future fNIRS studies.",
+          "date": "2020-08-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Yu C.-L."
+            },
+            {
+              "name": "Chen H.-C."
+            },
+            {
+              "name": "Yang Z.-Y."
+            },
+            {
+              "name": "Chou T.-L."
+            }
+          ],
+          "journal": "Behavior Research Methods"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Tai-Li Chou",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T07:40:56Z",
+    "lastUpdate": "2021-03-02T08:08:14Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "mtDNAcombine",
+    "description": "Tools to combine sequences from multiple studies.\n\nThis vignette describes the mtDNAcombine package, an R library designed to support comparative analyses of Bayesian Skyline Plot (BSP) population histories based on mtDNA sequence data from multiple studies.",
+    "homepage": "https://github.com/EvolEcolGroup/mtDNAcombine",
+    "biotoolsID": "mtdnacombine",
+    "biotoolsCURIE": "biotools:mtdnacombine",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3192",
+            "term": "Sequence trimming"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3431",
+            "term": "Deposition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0487",
+            "term": "Haplotype mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0610",
+        "term": "Ecology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3299",
+        "term": "Evolutionary biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.03.31.017806",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Eleanor F. Miller",
+        "email": "em618@cam.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T08:45:37Z",
+    "lastUpdate": "2021-03-02T08:06:01Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MT-SCCALR",
+    "description": "Identifying diagnosis-specific genotype-phenotype associations via joint multitask sparse canonical correlation analysis and classification.\n\nMulti-task sparse canonical correlation analysis and logistic regression.\n\nIdentifying diagnosis-specific genotype-phenotype associations via joint multi-task sparse canonical correlation analysis and classification, accepted by ISMB 2020.",
+    "homepage": "https://github.com/dulei323/MTSCCALR",
+    "biotoolsID": "mt-sccalr",
+    "biotoolsCURIE": "biotools:mt-sccalr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Script",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3384",
+        "term": "Medical imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2885",
+        "term": "DNA polymorphism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0637",
+        "term": "Taxonomy"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "MATLAB"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA434",
+        "pmid": "32657360",
+        "pmcid": "PMC7355274",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Identifying diagnosis-specific genotype-phenotype associations via joint multitask sparse canonical correlation analysis and classification",
+          "abstract": "\u00a9 The Author(s) 2020. Published by Oxford University Press.Motivation: Brain imaging genetics studies the complex associations between genotypic data such as single nucleotide polymorphisms (SNPs) and imaging quantitative traits (QTs). The neurodegenerative disorders usually exhibit the diversity and heterogeneity, originating from which different diagnostic groups might carry distinct imaging QTs, SNPs and their interactions. Sparse canonical correlation analysis (SCCA) is widely used to identify bi-multivariate genotype-phenotype associations. However, most existing SCCA methods are unsupervised, leading to an inability to identify diagnosis-specific genotype-phenotype associations. Results: In this article, we propose a new joint multitask learning method, named MT-SCCALR, which absorbs the merits of both SCCA and logistic regression. MT-SCCALR learns genotype-phenotype associations of multiple tasks jointly, with each task focusing on identifying one diagnosis-specific genotype-phenotype pattern. Meanwhile, MT-SCCALR cannot only select relevant SNPs and imaging QTs for each diagnostic group alone, but also allows the selection of those shared by multiple diagnostic groups. We derive an efficient optimization algorithm whose convergence to a local optimum is guaranteed. Compared with two state-of-the-art methods, MT-SCCALR yields better or similar canonical correlation coefficients and classification performances. In addition, it owns much better discriminative canonical weight patterns of great interest than competitors. This demonstrates the power and capability of MTSCCAR in identifying diagnostically heterogeneous genotype-phenotype patterns, which would be helpful to understand the pathophysiology of brain disorders. Availability and implementation: The software is publicly available at https://github.com/dulei323/MTSCCALR.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 4,
+          "authors": [
+            {
+              "name": "Du L."
+            },
+            {
+              "name": "Liu F."
+            },
+            {
+              "name": "Liu K."
+            },
+            {
+              "name": "Yao X."
+            },
+            {
+              "name": "Risacher S.L."
+            },
+            {
+              "name": "Han J."
+            },
+            {
+              "name": "Guo L."
+            },
+            {
+              "name": "Saykin A.J."
+            },
+            {
+              "name": "Shen L."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Lei Du",
+        "email": "dulei@nwpu.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Li Shen",
+        "email": "Li.Shen@pennmedicine.upenn.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:12:36Z",
+    "lastUpdate": "2021-03-02T08:05:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "m6Areader",
+    "description": "Epitranscriptome Target Prediction and Functional Characterization of a sequence-based N6-methyladenosine (m6A) modification site predictor.\n\nAmong the various types of RNA modification, the methylation of adenosine at the N6 position (m6A) is characterized as the most abundant post-transcriptional modification in mRNA.",
+    "homepage": "http://m6areader.rnamd.com",
+    "biotoolsID": "m6areader",
+    "biotoolsCURIE": "biotools:m6areader",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0417",
+            "term": "PTM site prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2575",
+            "term": "Binding site prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3794",
+        "term": "RNA immunoprecipitation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.3389/FCELL.2020.00741",
+        "pmid": "32850851",
+        "pmcid": "PMC7431669",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "m6A Reader: Epitranscriptome Target Prediction and Functional Characterization of N6-Methyladenosine (m6A) Readers",
+          "abstract": "\u00a9 Copyright \u00a9 2020 Zhen, Wu, Zhang, Chen, Song, Xu, Tang, Wei and Meng.N6-methyladenosine (m6A) is the most abundant post-transcriptional modification in mRNA, and regulates critical biological functions via m6A reader proteins that bind to m6A-containing transcripts. There exist multiple m6A reader proteins in the human genome, but their respective binding specificity and functional relevance under different biological contexts are not yet fully understood due to the limitation of experimental approaches. An in silico study was devised to unveil the target specificity and regulatory functions of different m6A readers. We established a support vector machine-based computational framework to predict the epitranscriptome-wide targets of six m6A reader proteins (YTHDF1-3, YTHDC1-2, and EIF3A) based on 58 genomic features as well as the conventional sequence-derived features. Our model achieved an average AUC of 0.981 and 0.893 under the full-transcript and mature mRNA model, respectively, marking a substantial improvement in accuracy compared to the sequence encoding schemes tested. Additionally, the distinct biological characteristics of each individual m6A reader were explored via the distribution, conservation, Gene Ontology enrichment, cellular components and molecular functions of their target m6A sites. A web server was constructed for predicting the putative binding readers of m6A sites to serve the research community, and is freely accessible at: http://m6areader.rnamd.com.",
+          "date": "2020-08-11T00:00:00Z",
+          "citationCount": 3,
+          "authors": [
+            {
+              "name": "Zhen D."
+            },
+            {
+              "name": "Wu Y."
+            },
+            {
+              "name": "Zhang Y."
+            },
+            {
+              "name": "Chen K."
+            },
+            {
+              "name": "Song B."
+            },
+            {
+              "name": "Xu H."
+            },
+            {
+              "name": "Tang Y."
+            },
+            {
+              "name": "Wei Z."
+            },
+            {
+              "name": "Meng J."
+            }
+          ],
+          "journal": "Frontiers in Cell and Developmental Biology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Kunqi Chen",
+        "email": "kunqi.chen@liverpool.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:33:06Z",
+    "lastUpdate": "2021-03-02T08:04:38Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Msuite",
+    "description": "A High-Performance and Versatile DNA Methylation Data-Analysis Toolkit.\n\nMsuite: Multi-mode DNA methylation data analysis suite.\n\nMsuite is written in Perl and R for Linux/Unix platform. To run Msuite you need a Linux/Unix machine with Bash 4 (or higher), Perl 5.10 (or higher) and R 2.10 (or higher) installed.",
+    "homepage": "https://github.com/hellosunking/Msuite/",
+    "biotoolsID": "msuite",
+    "biotoolsCURIE": "biotools:msuite",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3919",
+            "term": "Methylation calling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3186",
+            "term": "Bisulfite mapping"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2428",
+            "term": "Validation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3196",
+            "term": "Genotyping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Suite",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3295",
+        "term": "Epigenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3674",
+        "term": "Methylated DNA immunoprecipitation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3365",
+        "term": "Data architecture, analysis and design"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3518",
+        "term": "Microarray experiment"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "C++",
+      "Perl",
+      "Shell"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1016/J.PATTER.2020.100127",
+        "pmid": "33294868",
+        "pmcid": "PMC7691389",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Msuite: A High-Performance and Versatile DNA Methylation Data-Analysis Toolkit",
+          "abstract": "\u00a9 2020 The AuthorsDNA methylation is a pervasive and important epigenetic regulator in mammalian genome. For DNA methylome profiling, emerging bisulfite-free methods have demonstrated desirable superiority over the conventional bisulfite-treatment-based approaches, although current analysis software could not make full use of their advantages. In this work, we present Msuite, an easy-to-use, all-in-one data-analysis toolkit. Msuite implements a unique 4-letter analysis mode specifically optimized for emerging protocols; it also integrates quality controls, methylation call, and data visualizations. Msuite demonstrates substantial performance improvements over current state-of-the-art tools as well as fruitful functionalities, thus holding the potential to serve as an optimal toolkit to facilitate DNA methylome studies. Source codes and testing datasets for Msuite are freely available at https://github.com/hellosunking/Msuite/. \u00a9 2020 The AuthorsEmerging bisulfite-free assays for DNA methylome profiling have raised new requirements for data-analysis tools. Here, we present Msuite, an all-in-one package for DNA methylation data analysis with a unique 4-letter analysis mode for bisulfite-free protocols. Msuite has integrated quality control, read alignment, methylation call, and data visualization, and thus could serve as an optimal toolkit for DNA methylation studies. \u00a9 2020 The AuthorsDNA methylation is an essential epigenetic modification responsible for many biological regulation pathways. Despite the fact that various high-throughput methods have been developed for base-resolution DNA methylome profiling, DNA methylation data analysis remains a complex and challenging task. Here, we present Msuite, which has integrated quality control, read alignment, methylation call, and fruitful data-visualization functionalities, aiming to offer an all-in-one package for most of the current DNA methylation profiling assays. Msuite also provides dedicated support for emerging bisulfite-free protocols and outperforms the current tools in terms of higher accuracy and lower computational resource requirement. Hence, Msuite could serve as the optimal toolkit for DNA methylation data analysis as well as facilitating the popularization of emerging bisulfite-free protocols.",
+          "date": "2020-11-13T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Sun K."
+            },
+            {
+              "name": "Li L."
+            },
+            {
+              "name": "Ma L."
+            },
+            {
+              "name": "Zhao Y."
+            },
+            {
+              "name": "Deng L."
+            },
+            {
+              "name": "Wang H."
+            },
+            {
+              "name": "Sun H."
+            }
+          ],
+          "journal": "Patterns"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Kun Sun",
+        "email": "sunkun@szbl.ac.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T12:12:00Z",
+    "lastUpdate": "2021-03-02T08:03:31Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "mstree",
+    "description": "A Multispecies Coalescent Approach for Estimating Ancestral Population Size and Divergence Time during Speciation with Gene Flow.\n\nMStree: A model-flexible approach for estimating parameters during speciation with gene flow.\n\nMStree is an open-source software for estimating ancestral population sizes and species divergence times during speciation with gene flow.",
+    "homepage": "https://github.com/liujunfengtop/MStree/",
+    "biotoolsID": "mstree",
+    "biotoolsCURIE": "biotools:mstree",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "C"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/GBE/EVAA087",
+        "pmid": "32365209",
+        "pmcid": "PMC7259675",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Mstree: A Multispecies Coalescent Approach for Estimating Ancestral Population Size and Divergence Time during Speciation with Gene Flow",
+          "abstract": "\u00a9 2020 The Author(s) 2020. Published by Oxford University Press on behalf of the Society for Molecular Biology and Evolution.Gene flow between species may cause variations in branch length and topology of gene tree, which are beyond the expected variations from ancestral processes. These additional variations make it difficult to estimate parameters during speciation with gene flow, as the pattern of these additional variations differs with the relationship between isolation and migration. As far as we know, most methods rely on the assumption about the relationship between isolation and migration by a given model, such as the isolation-with-migration model, when estimating parameters during speciation with gene flow. In this article, we develop a multispecies coalescent approach which does not rely on any assumption about the relationship between isolation and migration when estimating parameters and is called mstree. mstree is available at https://github.com/liujunfengtop/MStree/ and uses some mathematical inequalities among several factors, which include the species divergence time, the ancestral population size, and the number of gene trees, to estimate parameters during speciation with gene flow. Using simulations, we show that the estimated values of ancestral population sizes and species divergence times are close to the true values when analyzing the simulation data sets, which are generated based on the isolation-with-initial-migration model, secondary contact model, and isolation-with-migration model. Therefore, our method is able to estimate ancestral population sizes and speciation times in the presence of different modes of gene flow and may be helpful to test different theories of speciation.",
+          "date": "2020-03-27T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Liu J."
+            },
+            {
+              "name": "Liu Q."
+            },
+            {
+              "name": "Yang Q."
+            }
+          ],
+          "journal": "Genome Biology and Evolution"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Junfeng Liu",
+        "email": "liujunfeng@big.ac.cn",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-2651-4654",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Qingzhu Yang",
+        "email": "yangqz@mail.tsinghua.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T09:05:24Z",
+    "lastUpdate": "2021-03-02T08:03:00Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "MST-backbone-GM",
+    "description": "Phylogeny inference under the general Markov model using MST-backbone.\n\nPhylogeny inference via maximum likelihood is NP-hard. Current methods make simplifying assumptions such as stationarity, homogeneity, and time-reversibility for computational ease. The stationarity assumption is violated by empirical observations of GC content evolution, and might systematically bias phylogeny inference.",
+    "homepage": "https://github.com/prabhavk/mst-backbone-sem-gm",
+    "biotoolsID": "mst-backbone-gm",
+    "biotoolsCURIE": "biotools:mst-backbone-gm",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0324",
+            "term": "Phylogenetic analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3625",
+            "term": "Relation extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0084",
+        "term": "Phylogeny"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3524",
+        "term": "Simulation experiment"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "C++"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.06.30.180315",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Prabhav Kalaghatgi",
+        "email": "prabhav.kalaghatgi@molgen.mpg.de",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Niclaskn",
+    "additionDate": "2021-01-18T10:12:39Z",
+    "lastUpdate": "2021-03-02T08:02:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DPCfam",
+    "description": "DPCfam is a method for unsupervised protein family classification.",
+    "homepage": "https://gitlab.com/ETRu/dpcfam",
+    "biotoolsID": "dpcfam",
+    "biotoolsCURIE": "biotools:dpcfam",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0300",
+            "term": "Sequence profile alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0362",
+            "term": "Genome annotation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0623",
+        "term": "Gene and protein families"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0736",
+        "term": "Protein folds and structural domains"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "C++"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://gitlab.com/ETRu/dpcfam",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.07.30.224592",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "marco.punta@icr.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T10:29:26Z",
+    "lastUpdate": "2021-03-01T20:16:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "dowser",
+    "description": "Dowser is part of the Immcantation analysis framework for Adaptive Immune Receptor Repertoire sequencing (AIRR-seq). Dowser provides a set of tools for performing phylogenetic analysis on B cell receptor repertoires. It supports building and visualizing trees using multiple methods, and implements statistical tests for discrete trait analysis of B cell migration, differentiation, and isotype switching.",
+    "homepage": "https://bitbucket.org/kleinstein/dowser",
+    "biotoolsID": "dowser",
+    "biotoolsCURIE": "biotools:dowser",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0324",
+            "term": "Phylogenetic analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3446",
+            "term": "Cell migration analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3400",
+        "term": "Allergy, clinical immunology and immunotherapeutics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2229",
+        "term": "Cell biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2830",
+        "term": "Immunoproteins and antigens"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "AGPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.05.30.124446",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Steven H. Kleinstein",
+        "email": "steven.kleinstein@yale.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T09:33:26Z",
+    "lastUpdate": "2021-03-01T20:10:57Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DoubleRecViz",
+    "description": "DoubleRecViz is a tool for visualizing double reconciliations between phylogenetic trees at three levels: transcript, gene and species. It displays reconciled gene trees embedded in species trees and reconciled transcript trees embedded in gene trees, with annotations on the nodes of the trees corresponding to the underlying co-evolutionary events.",
+    "homepage": "https://doublerecviz.cobius.usherbrooke.ca",
+    "biotoolsID": "doublerecviz",
+    "biotoolsCURIE": "biotools:doublerecviz",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3947",
+            "term": "Phylogenetic tree reconciliation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0567",
+            "term": "Phylogenetic tree visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0326",
+            "term": "Phylogenetic tree editing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3478",
+            "term": "Phylogenetic reconstruction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0203",
+        "term": "Gene expression"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3512",
+        "term": "Gene transcripts"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "C++"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/UdeS-CoBIUS/DoubleRecViz",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/BIOINFORMATICS/BTAA882",
+        "pmid": "33051656",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "DoubleRecViz: A web-based tool for visualizing transcript-gene-species tree reconciliation",
+          "abstract": "\u00a9The Author(s) 2020. Published by Oxford University Press._tit.Motivation: A phylogenetic tree reconciliation is a mapping of one phylogenetic tree onto another which represents the co-evolution of two sets of taxa (e.g. parasite-host co-evolution, gene-species co-evolution). The reconciliation framework was extended to allow modeling the co-evolution of three sets of taxa such as transcript-gene-species co-evolutions. Several web-based tools have been developed for the display and manipulation of phylogenetic trees and co-phylogenetic trees involving two trees, but there currently exists no tool for visualizing the joint reconciliation between three phylogenetic trees. Results: Here, we present DoubleRecViz, a web-based tool for visualizing double reconciliations between phylogenetic trees at three levels: transcript, gene and species. DoubleRecViz extends the RecPhyloXML model-developed for gene-species tree reconciliation-to represent joint transcript-gene and gene-species tree reconciliations. It is implemented using the Dash library, which is a toolbox that provides dynamic visualization functionalities for web data visualization in Python. Availability and implementation: DoubleRecViz is available through a web server at https://doublerecviz.cobius.ush erbrooke.ca. The source code and information about installation procedures are also available at https://github.com/ UdeS-CoBIUS/DoubleRecViz.",
+          "date": "2021-07-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Kuitche E."
+            },
+            {
+              "name": "Qi Y."
+            },
+            {
+              "name": "Tahiri N."
+            },
+            {
+              "name": "Parmer J."
+            },
+            {
+              "name": "Ouangraoua A."
+            }
+          ],
+          "journal": "Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "A\u00efda Ouangraoua",
+        "email": "aida.ouangraoua@usherbrooke.ca",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T11:12:06Z",
+    "lastUpdate": "2021-03-01T20:08:31Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DOUBLER",
+    "description": "DOUBLER is a tool for Unified Representation Learning of Biological Entities and Documents for Predicting Protein\u2013Disease Relationships.",
+    "homepage": "https://github.com/nle-sztyler/research-doubler",
+    "biotoolsID": "doubler",
+    "biotoolsCURIE": "biotools:doubler",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3280",
+            "term": "Named-entity and concept recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3625",
+            "term": "Relation extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3432",
+            "term": "Clustering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.10.27.357202",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Timo Sztyler",
+        "email": "timo.sztyler@neclab.eu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T11:36:58Z",
+    "lastUpdate": "2021-03-01T20:04:54Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DosePredict",
+    "description": "DosePredict is a Shiny-based graphical user interface software that can be used for the conduct of dose predictions.",
+    "homepage": "http://www.DosePredict.com",
+    "biotoolsID": "dosepredict",
+    "biotoolsCURIE": "biotools:dosepredict",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3799",
+            "term": "Quantification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0244",
+            "term": "Simulation analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3375",
+        "term": "Drug metabolism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3373",
+        "term": "Drug development"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0202",
+        "term": "Pharmacology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3336",
+        "term": "Drug discovery"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://mokour.shinyapps.io/DosePredict/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/malekokour1/DosePredict",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1002/JCPH.1649",
+        "pmid": "32542731",
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "DosePredict: A Shiny Application for Generalized Pharmacokinetics-Based Dose Predictions",
+          "abstract": "\u00a9 2020, The American College of Clinical PharmacologyIn drug development, dose prediction is a routinely conducted quantitative data analysis. It involves combining available relevant preclinical and/or clinical data to conduct modeling and simulation analyses where various dose prediction scenarios are usually considered. As further data emerges during drug development, dose prediction may undergo several rounds of refinement. In this article, I present DosePredict, a Shiny-based graphical user interface software that can be used for the conduct of dose predictions. DosePredict is built based on pharmacokinetic (PK) models, including 1-, 2-, and 3-compartment models. The user specifies the desired PK model and then provides input parameter values and variables associated with the evaluated dose prediction scenario. On that basis, DosePredict conducts stochastic simulations for a specified number of subjects and follows that by providing detailed PK and dose prediction outputs. An HTML report can then be generated in which all the input parameters and variables and all the output plots and tables are captured. DosePredict is deployed through the Shiny server. A Shiny dose prediction software, DosePredict, was developed to assist scientists involved in the drug discovery and development process in their dose prediction analyses. This software comes as a step forward in developing individualized solutions as it provides a comprehensive dose prediction analysis. The software allows for expediting the analysis process in a reproducible manner, therefore allowing exploration of various scenarios in a timely fashion.",
+          "date": "2020-11-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Okour M."
+            }
+          ],
+          "journal": "Journal of Clinical Pharmacology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Malek Okour BDS, PhD",
+        "email": "Malek.f.okour@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T09:35:39Z",
+    "lastUpdate": "2021-03-01T20:00:11Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DomFun",
+    "description": "DomFun is a system to assign functions to unknown proteins using a systemic approach without considering their sequence but their domains associated with functional systems. It uses associations calculated between protein domains and functional annotations as training dataset and performs predictions over proteins (using UniProt identifiers) by finding their domains and if they have been associated with functional annotations (in GO molecular functions, biological processes, KEGG and Reactome pathway terms).",
+    "homepage": "https://rubygems.org/gems/DomFun",
+    "biotoolsID": "domfun",
+    "biotoolsCURIE": "biotools:domfun",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0303",
+            "term": "Fold recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_1777",
+            "term": "Protein function prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3928",
+            "term": "Pathway analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0736",
+        "term": "Protein folds and structural domains"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0108",
+        "term": "Protein expression"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Ruby",
+      "R"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/ElenaRojano/DomFun",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.21203/RS.3.RS-90024/V1",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T11:22:52Z",
+    "lastUpdate": "2021-03-01T19:56:59Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "dom2vec",
+    "description": "dom2vec is tool for unsupervised protein domain embeddings capture domains structure and function providing data-driven insights into collocations in domain architectures.",
+    "homepage": "https://github.com/damianosmel/dom2vec",
+    "biotoolsID": "dom2vec",
+    "biotoolsCURIE": "biotools:dom2vec",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0303",
+            "term": "Fold recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0269",
+            "term": "Transmembrane protein prediction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0337",
+            "term": "Visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0218",
+        "term": "Natural language processing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0736",
+        "term": "Protein folds and structural domains"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0821",
+        "term": "Enzymes"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "Shell"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.03.17.995498",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Damianos P. Melidis",
+        "email": "damianosmel@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T08:07:55Z",
+    "lastUpdate": "2021-03-01T19:53:35Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DolphinNext",
+    "description": "DolphinNext is a web server for distributed data processing of high throughput genomics.",
+    "homepage": "https://dolphinnext.umassmed.edu/",
+    "biotoolsID": "dolphinnext",
+    "biotoolsCURIE": "biotools:dolphinnext",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Web application",
+      "Suite"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/UMMS-Biocore/dolphinnext",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": null,
+        "pmid": null,
+        "pmcid": "PMC6938066",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Alper Kucukural",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T07:45:18Z",
+    "lastUpdate": "2021-03-01T19:47:39Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DODO",
+    "description": "DODO is a graph database to facilitate access and interaction with disease and phenotype ontologies. The aim of DODO is to allow an easier way to interact and explore disease ontologies and their identifiers. The database is build on Neo4j and incorporates different ontologies with an accompagnying R package that allows easy access, exploration, and definition of disease concepts of interest. It can work as the intermediate player to facilitate access and exhaustive extraction of information from other life science databases without the need to harmonize these up front.",
+    "homepage": "https://github.com/Elysheba/DO",
+    "biotoolsID": "dodo",
+    "biotoolsCURIE": "biotools:dodo",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_1812",
+            "term": "Parsing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3280",
+            "term": "Named-entity and concept recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Ontology"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0634",
+        "term": "Pathology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/Elysheba/DODO",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://hub.docker.com/repository/docker/elysheba/public-dodo",
+        "type": "Container file",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://hub.docker.com/repository/docker/elysheba/dodo",
+        "type": "Container file",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.12688/F1000RESEARCH.25144.1",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Liesbeth Fran\u00e7ois",
+        "email": "francois.liesbeth@gmail.com",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T10:27:48Z",
+    "lastUpdate": "2021-03-01T19:43:37Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DockThor-VS",
+    "description": "DockThor-VS web server to provide a virtual screening (VS) platform with curated structures of potential therapeutic targets from SARS-CoV-2 incorporating genetic information regarding relevant non-synonymous variations. The web server facilitates repurposing VS experiments providing curated libraries of currently available drugs on the market.",
+    "homepage": "http://www.dockthor.lncc.br",
+    "biotoolsID": "dockthor-vs",
+    "biotoolsCURIE": "biotools:dockthor-vs",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3938",
+            "term": "Virtual screening"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3899",
+            "term": "Protein-protein docking"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3891",
+            "term": "Essential dynamics"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2275",
+        "term": "Molecular modelling"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0209",
+        "term": "Medicinal chemistry"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0199",
+        "term": "Genetic variation"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3930",
+        "term": "Immunogenetics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.21203/RS.3.RS-96789/V1",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T11:18:07Z",
+    "lastUpdate": "2021-03-01T19:40:33Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Docker4Circ",
+    "description": "It is  a new work-flow designed for a comprehensive analysis of circRNAs composed of: the circRNAs prediction, their classification and annotation using public databases, the back-splicing sequence reconstruction, the internal alternative structure definition, the alignment-free circRNAs quantification from RNA-Seq reads, and their differential expression analysis.\nDocker4Circ was specifically designed for making easier and more accessible circRNA analysis thanks to its containerization and an available user-friendly Java GUI Interface. Furthermore, Docker4Circ ensures a reproducible analysis because all its tasks were embedded into an docker image following guideline provided by Reproducible\nBioinformatics Project (RBP, http://reproducible-bioinformatics.org/).",
+    "homepage": "https://github.com/kendomaniac/docker4seq",
+    "biotoolsID": "Docker4Circ",
+    "biotoolsCURIE": "biotools:Docker4Circ",
+    "version": [
+      "version 1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3053",
+        "term": "Genetics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "R",
+      "C++"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Italy"
+    ],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.3390/IJMS21010293",
+        "pmid": "31906249",
+        "pmcid": "PMC6982331",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Docker4circ: A framework for the reproducible characterization of circRNAs from RNA-seq data",
+          "abstract": "\u00a9 2019 by the authors. Licensee MDPI, Basel, Switzerland.Recent improvements in cost-effectiveness of high-throughput technologies has allowed RNA sequencing of total transcriptomes suitable for evaluating the expression and regulation of circRNAs, a relatively novel class of transcript isoforms with suggested roles in transcriptional and post-transcriptional gene expression regulation, as well as their possible use as biomarkers, due to their deregulation in various human diseases. A limited number of integrated workflows exists for prediction, characterization, and differential expression analysis of circRNAs, none of them complying with computational reproducibility requirements. We developed Docker4Circ for the complete analysis of circRNAs from RNA-Seq data. Docker4Circ runs a comprehensive analysis of circRNAs in human and model organisms, including: circRNAs prediction; classification and annotation using six public databases; back-splice sequence reconstruction; internal alternative splicing of circularizing exons; alignment-free circRNAs quantification from RNA-Seq reads; and differential expression analysis. Docker4Circ makes circRNAs analysis easier and more accessible thanks to: (i) its R interface; (ii) encapsulation of computational tasks into docker images; (iii) user-friendly Java GUI Interface availability; and (iv) no need of advanced bash scripting skills for correct use. Furthermore, Docker4Circ ensures a reproducible analysis since all its tasks are embedded into a docker image following the guidelines provided by Reproducible Bioinformatics Project.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 5,
+          "authors": [
+            {
+              "name": "Ferrero G."
+            },
+            {
+              "name": "Licheri N."
+            },
+            {
+              "name": "Tarrero L.C."
+            },
+            {
+              "name": "De Intinis C."
+            },
+            {
+              "name": "Miano V."
+            },
+            {
+              "name": "Calogero R.A."
+            },
+            {
+              "name": "Cordero F."
+            },
+            {
+              "name": "De Bortoli M."
+            },
+            {
+              "name": "Beccuti M."
+            }
+          ],
+          "journal": "International Journal of Molecular Sciences"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Marco Beccuti",
+        "email": "beccuti@di.unito.it",
+        "url": "http://www.di.unito.it/~beccuti/",
+        "orcidid": "https://orcid.org/0000-0001-6125-9460",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": "Assistant professor at University of Turin."
+      },
+      {
+        "name": "Raffaele Calogero",
+        "email": "raffaele.calogero@unito.it",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": "Professor at University of Turin."
+      },
+      {
+        "name": "Francesca Cordero",
+        "email": "fcordero@di.unito.it",
+        "url": "http://www.di.unito.it/~fcordero/",
+        "orcidid": "https://orcid.org/0000-0002-3143-3330",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": "Assistant professor at University of Turin."
+      },
+      {
+        "name": "ELIXIR-ITA-TORINO",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Support"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "beccuti",
+    "additionDate": "2019-02-18T16:16:47Z",
+    "lastUpdate": "2021-03-01T19:36:47Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "rcaloger"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "DNNBrain",
+    "description": "DNNBrain is a unifying toolbox for mapping deep neural networks and brains.",
+    "homepage": "https://github.com/BNUCNL/dnnbrain",
+    "biotoolsID": "dnnbrain",
+    "biotoolsCURIE": "biotools:dnnbrain",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2429",
+            "term": "Mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library",
+      "Suite"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3304",
+        "term": "Neurobiology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3315",
+        "term": "Mathematics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0632",
+        "term": "Probes and primers"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://dnnbrain.readthedocs.io/en/latest/install.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2020.07.05.188847",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Zonglei Zhen",
+        "email": "zhenzonglei@bnu.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Jia Liu",
+        "email": "liujia@bnu.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T10:12:55Z",
+    "lastUpdate": "2021-03-01T19:28:56Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DNMSO",
+    "description": "DNMSO is an ontology for representing de novo sequencing results from Tandem-MS data. For the identification and sequencing of proteins, mass spectrometry (MS) has become the tool of choice and as such drives proteomics.",
+    "homepage": "https://github.com/savastakan/dnmso",
+    "biotoolsID": "dnmso",
+    "biotoolsCURIE": "biotools:dnmso",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3644",
+            "term": "de Novo sequencing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3646",
+            "term": "Peptide database search"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3767",
+            "term": "Protein identification"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Ontology"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Java"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://savastakan.github.io/dnmso/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.7717/PEERJ.10216",
+        "pmid": "33150092",
+        "pmcid": "PMC7585381",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "DNMSO; an ontology for representing de novo sequencing results from Tandem- MS data",
+          "abstract": "\u00a9 2020 Takan and Allmer.For the identification and sequencing of proteins, mass spectrometry (MS) has become the tool of choice and, as such, drives proteomics. MS/MS spectra need to be assigned a peptide sequence for which two strategies exist. Either database search or de novo sequencing can be employed to establish peptide spectrum matches. For database search, mzIdentML is the current community standard for data representation. There is no community standard for representing de novo sequencing results, but we previously proposed the de novo markup language (DNML). At the moment, each de novo sequencing solution uses different data representation, complicating downstream data integration, which is crucial since ensemble predictions may be more useful than predictions of a single tool. We here propose the de novo MS Ontology (DNMSO), which can, for example, provide many-to-many mappings between spectra and peptide predictions. Additionally, an application programming interface (API) that supports any file operation necessary for de novo sequencing from spectra input to reading, writing, creating, of the DNMSO format, as well as conversion from many other file formats, has been implemented. This API removes all overhead from the production of de novo sequencing tools and allows developers to concentrate on algorithm development completely.",
+          "date": "2020-10-21T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Takan S."
+            },
+            {
+              "name": "Allmer J."
+            }
+          ],
+          "journal": "PeerJ"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Sava\u015f Takan",
+        "email": "savastakan@iyte.edu.tr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T12:02:08Z",
+    "lastUpdate": "2021-03-01T19:25:27Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DNMFilter_Indel",
+    "description": "DNMFilter_Indel is a machine learning based tool designed to filter out false positive de novo indels obtained by any computational approaches from whole genome or exome sequencing data. It can be used as either a stand-alone tool to detect de novo indels or coupled with other commonly used de novo indel detection tool to improve specificity.",
+    "homepage": "https://github.com/yongzhuang/DNMFilter_Indel",
+    "biotoolsID": "dnmfilter_indel",
+    "biotoolsCURIE": "biotools:dnmfilter_indel",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3644",
+            "term": "de Novo sequencing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0452",
+            "term": "Indel detection"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3695",
+            "term": "Filtering"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3676",
+        "term": "Exome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3673",
+        "term": "Whole genome sequencing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0622",
+        "term": "Genomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Java"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/S12859-020-03900-Z",
+        "pmid": "33323105",
+        "pmcid": "PMC7739476",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Filtering de novo indels in parent-offspring trios",
+          "abstract": "\u00a9 2020, The Author(s).Background: Identification of de novo indels from whole genome or exome sequencing data of parent-offspring trios is a challenging task in human disease studies and clinical practices. Existing computational approaches usually yield high false positive rate. Results: In this study, we developed a gradient boosting approach for filtering de novo indels obtained by any computational approaches. Through application on the real genome sequencing data, our approach showed it could significantly reduce the false positive rate of de novo indels without a significant compromise on sensitivity. Conclusions: The software DNMFilter_Indel was written in a combination of Java and R and freely available from the website at https://github.com/yongzhuang/DNMFilter_Indel.",
+          "date": "2020-12-01T00:00:00Z",
+          "citationCount": 0,
+          "authors": [
+            {
+              "name": "Liu Y."
+            },
+            {
+              "name": "Liu J."
+            },
+            {
+              "name": "Wang Y."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Yadong Wang",
+        "email": "ydwang@hit.edu.cn",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T12:35:35Z",
+    "lastUpdate": "2021-03-01T19:22:01Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "dNMF",
+    "description": "Deformable non-negative matrix factorization (dNMF) framework that jointly optimizes registration with signal demixing.",
+    "homepage": "https://github.com/amin-nejat/dNMF",
+    "biotoolsID": "dnmf",
+    "biotoolsCURIE": "biotools:dnmf",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3659",
+            "term": "Regression analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3382",
+        "term": "Imaging"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3500",
+        "term": "Zoology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2020.07.07.192120",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Amin Nejatbakhsh",
+        "email": "mn2822@columbia.edu",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T10:02:41Z",
+    "lastUpdate": "2021-03-01T19:18:55Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "DNAscent",
+    "description": "DNAscent is a software for detecting contiguous regions of base analogues incorporated in Oxford Nanopore reads. It is able to detect replication forks in Nanopore sequencing data with deep learning.",
+    "homepage": "https://github.com/MBoemo/DNAscent",
+    "biotoolsID": "dnascent",
+    "biotoolsCURIE": "biotools:dnascent",
+    "version": [
+      "2"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0749",
+        "term": "Transcription factors and regulatory sites"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "C++",
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://dnascent.readthedocs.io/en/latest/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2020.11.04.368225",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Michael A. Boemo",
+        "email": "mb915@cam.ac.uk",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Kigaard",
+    "additionDate": "2021-01-18T11:52:34Z",
+    "lastUpdate": "2021-03-01T19:15:49Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  }
+]

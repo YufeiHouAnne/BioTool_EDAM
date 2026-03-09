@@ -1,0 +1,6181 @@
+[
+  {
+    "name": "rocrate-validator",
+    "description": "rocrate-validator is a tool and Python package to validate RO-Crates against different profiles, including the base RO-Crate profile and various extensions.",
+    "homepage": "https://rocrate-validator.readthedocs.io/",
+    "biotoolsID": "rocrate-validator",
+    "biotoolsCURIE": "biotools:rocrate-validator",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "lifemonitor",
+        "type": "usedBy"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0336",
+            "term": "Format validation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": "Validate compliance of RO-Crate objects with specifications",
+        "cmd": "`rocrate-validator validate <path_to_rocrate>`"
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3572",
+        "term": "Data quality management"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4012",
+        "term": "FAIR data"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Data management"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Italy"
+    ],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/crs4/rocrate-validator",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/crs4/rocrate-validator/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/crs4/rocrate-validator/releases",
+        "type": "Downloads page",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://pypi.org/project/roc-validator/#files",
+        "type": "Downloads page",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://rocrate-validator.readthedocs.io/",
+        "type": [
+          "API documentation",
+          "Command-line options",
+          "Installation instructions",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Marco Enrico Piras",
+        "email": "marcoenrico.piras@crs4.it",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-5207-0030",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Maintainer",
+          "Primary contact",
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Simone Leo",
+        "email": "simone.leo@crs4.it",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-8271-5429",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor",
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Luca Pireddu",
+        "email": "luca.pireddu@crs4.it",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4663-5613",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor",
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "CRS4",
+        "email": null,
+        "url": "https://www.crs4.it",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "mep",
+    "additionDate": "2025-03-25T09:59:44.309666Z",
+    "lastUpdate": "2025-03-25T12:19:18.196376Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "mep",
+        "ilveroluca"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "LifeMonitor",
+    "description": "LifeMonitor is a service to support the sustainability and reusability of published computational workflows. It provides:\n* periodic testing;\n* test monitoring and notification;\n* automated checks and templates for workflow best practices.",
+    "homepage": "https://lifemonitor.eu",
+    "biotoolsID": "lifemonitor",
+    "biotoolsCURIE": "biotools:lifemonitor",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "rocrate-validator",
+        "type": "uses"
+      }
+    ],
+    "function": [],
+    "toolType": [
+      "Web application",
+      "Web API",
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3372",
+        "term": "Software engineering"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4010",
+        "term": "Open science"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python",
+      "JavaScript"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Italy"
+    ],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/crs4/life_monitor",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://api.lifemonitor.eu",
+        "type": [
+          "Service"
+        ],
+        "note": "REST API (production instance)"
+      },
+      {
+        "url": "https://api.dev/lifemonitor.eu",
+        "type": [
+          "Service"
+        ],
+        "note": "REST API (dev instance)"
+      },
+      {
+        "url": "https://app.lifemonitor.eu",
+        "type": [
+          "Service"
+        ],
+        "note": "Web App (production instance)"
+      },
+      {
+        "url": "https://app.dev.lifemonitor.eu",
+        "type": [
+          "Service"
+        ],
+        "note": "Web App (dev instance)"
+      },
+      {
+        "url": "https://github.com/crs4/life_monitor/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/apps/lifemonitor",
+        "type": [
+          "Service"
+        ],
+        "note": "GitHub App"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://lifemonitor.eu",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://api.lifemonitor.eu/openapi.html",
+        "type": [
+          "API documentation"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Marco Enrico Piras",
+        "email": "marcoenrico.piras@crs4.it",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-5207-0030",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Developer",
+          "Maintainer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Simone Leo",
+        "email": "simone.leo@crs4.it",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-8271-5429",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor",
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Luca Pireddu",
+        "email": "luca.pireddu@crs4.it",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-4663-5613",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor",
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "CRS4",
+        "email": null,
+        "url": "https://www.crs4.it",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "EOSC-Life",
+        "email": null,
+        "url": "https://www.eosc-life.eu/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Consortium",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "mep",
+    "additionDate": "2025-03-25T12:17:42.278603Z",
+    "lastUpdate": "2025-03-25T12:17:42.289116Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "mep",
+        "ilveroluca"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "DeepAnnotation",
+    "description": "The python package 'DeepAnnotation' can be used to perform genomic selection (GS), which is a promising breeding strategy for agricultural breeding. DeepAnnotation predicts phenotypes from comprehensive multi-omics functional annotations with interpretable deep learning framework.",
+    "homepage": "https://github.com/mawenlong2016/DeepAnnotation",
+    "biotoolsID": "deepannotation",
+    "biotoolsCURIE": "biotools:deepannotation",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Command-line tool",
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/mawenlong2016/DeepAnnotation",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/mawenlong2016/DeepAnnotation",
+        "type": "Downloads page",
+        "note": "GitHub repository",
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "mawenlong2025",
+    "additionDate": "2025-03-22T00:35:21.183948Z",
+    "lastUpdate": "2025-03-22T00:35:21.186342Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PPAI",
+    "description": "PPAI is a web server for predicting protein-aptamer interactions.\n\nThe interactions between proteins and aptamers are prevalent in organisms and play an important role in various life activities. Thanks to the rapid accumulation of protein-aptamer interaction data, it is very important and feasible to construct an accurate computational model to predict protein-aptamer interactions, which is benefit for understanding mechanisms of protein-aptamer interactions and improving aptamer-based therapies.\n\nPPAI is a novel web-server to predict aptamers and protein-aptamer interactions with sequence features of proteins/aptamers and machine learning framework which integrated Adaboost and Random Forest. PPAI not only provides more accurate prediction functions, but also provides the protein aptamer information to the user for query.",
+    "homepage": "http://39.96.85.9/PPAI",
+    "biotoolsID": "ppai",
+    "biotoolsCURIE": "biotools:ppai",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3092",
+            "term": "Protein feature detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2492",
+            "term": "Protein interaction prediction"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0253",
+            "term": "Sequence feature detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0224",
+            "term": "Query and retrieval"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0128",
+        "term": "Protein interactions"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0659",
+        "term": "Functional, regulatory and non-coding RNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3168",
+        "term": "Sequencing"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1186/S12859-020-03574-7",
+        "pmid": "32517696",
+        "pmcid": "PMC7285591",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "PPAI: A web server for predicting protein-aptamer interactions",
+          "abstract": "Background: The interactions between proteins and aptamers are prevalent in organisms and play an important role in various life activities. Thanks to the rapid accumulation of protein-aptamer interaction data, it is necessary and feasible to construct an accurate and effective computational model to predict aptamers binding to certain interested proteins and protein-aptamer interactions, which is beneficial for understanding mechanisms of protein-aptamer interactions and improving aptamer-based therapies. Results: In this study, a novel web server named PPAI is developed to predict aptamers and protein-aptamer interactions with key sequence features of proteins/aptamers and a machine learning framework integrated adaboost and random forest. A new method for extracting several key sequence features of both proteins and aptamers is presented, where the features for proteins are extracted from amino acid composition, pseudo-amino acid composition, grouped amino acid composition, C/T/D composition and sequence-order-coupling number, while the features for aptamers are extracted from nucleotide composition, pseudo-nucleotide composition (PseKNC) and normalized Moreau-Broto autocorrelation coefficient. On the basis of these feature sets and balanced the samples with SMOTE algorithm, we validate the performance of PPAI by the independent test set. The results demonstrate that the Area Under Curve (AUC) is 0.907 for prediction of aptamer, while the AUC reaches 0.871 for prediction of protein-aptamer interactions. Conclusion: These results indicate that PPAI can query aptamers and proteins, predict aptamers and predict protein-aptamer interactions in batch mode precisely and efficiently, which would be a novel bioinformatics tool for the research of protein-aptamer interactions. PPAI web-server is freely available at http://39.96.85.9/PPAI.",
+          "date": "2020-06-09T00:00:00Z",
+          "citationCount": 14,
+          "authors": [
+            {
+              "name": "Li J."
+            },
+            {
+              "name": "Ma X."
+            },
+            {
+              "name": "Li X."
+            },
+            {
+              "name": "Gu J."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      },
+      {
+        "doi": "10.21203/RS.3.RS-27174/V2",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Jianwei Li",
+        "email": "lijianwei@hebut.edu.cn",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-9795-2635",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zsmag19",
+    "additionDate": "2021-01-18T09:26:31Z",
+    "lastUpdate": "2025-03-20T07:27:32.204279Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "chewBBaca",
+    "description": "chewBBACA is a software suite for the creation and evaluation of core genome and whole genome MultiLocus Sequence Typing (cg/wgMLST) schemas and results.",
+    "homepage": "https://github.com/B-UMMI/chewBBACA",
+    "biotoolsID": "chewbbaca",
+    "biotoolsCURIE": "biotools:chewbbaca",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3840",
+            "term": "Multilocus sequence typing"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://chewbbaca.readthedocs.io/en/latest/index.html",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1099/MGEN.0.000166",
+        "pmid": "29543149",
+        "pmcid": "PMC5885018",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "chewBBACA: A complete suite for gene-by-gene schema creation and strain identification",
+          "abstract": "Gene-by-gene approaches are becoming increasingly popular in bacterial genomic epidemiology and outbreak detection. However, there is a lack of open-source scalable software for schema definition and allele calling for these methodologies. The chewBBACA suite was designed to assist users in the creation and evaluation of novel whole-genome or core-genome gene-by-gene typing schemas and subsequent allele calling in bacterial strains of interest. chewBBACA performs the schema creation and allele calls on complete or draft genomes resulting from de novo assemblers. The chewBBACA software uses Python 3.4 or higher and can run on a laptop or in high performance clusters making it useful for both small laboratories and large reference centers. ChewBBACA is available at https://github.com/B-UMMI/chewBBACA.",
+          "date": "2018-03-01T00:00:00Z",
+          "citationCount": 276,
+          "authors": [
+            {
+              "name": "Silva M."
+            },
+            {
+              "name": "Machado M.P."
+            },
+            {
+              "name": "Silva D.N."
+            },
+            {
+              "name": "Rossi M."
+            },
+            {
+              "name": "Moran-Gilad J."
+            },
+            {
+              "name": "Santos S."
+            },
+            {
+              "name": "Ramirez M."
+            },
+            {
+              "name": "Carrico J.A."
+            }
+          ],
+          "journal": "Microbial genomics"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "EngyNasr",
+    "additionDate": "2025-03-17T15:56:34.552871Z",
+    "lastUpdate": "2025-03-19T14:47:22.843193Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "pyMLST",
+    "description": "A Python Mlst Local Search Tool. The input can be (i) an assembler-generated draft genome, (ii) the direct raw data, or (iii) other genomes stored in the sequence database.",
+    "homepage": "https://github.com/bvalot/pyMLST",
+    "biotoolsID": "pymlst",
+    "biotoolsCURIE": "biotools:pymlst",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3840",
+            "term": "Multilocus sequence typing"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0625",
+        "term": "Genotype and phenotype"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://pymlst.readthedocs.io/en/latest/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1099/mgen.0.001126",
+        "pmid": "37966168",
+        "pmcid": "PMC10711306",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Introduction and benchmarking of pyMLST: open-source software for assessing bacterial clonality using core genome MLST",
+          "abstract": "Core genome multilocus sequence typing (cgMLST) has gained in popularity for bacterial typing since whole-genome sequencing (WGS) has become affordable. We introduce here pyMLST, a new complete, stand-alone, free and open source pipeline for cgMLST analysis. pyMLST can create or import a core genome database. For each gene, the first allele is aligned against the bacterial genome of interest using BLAT. Incomplete genes are aligned using MAFT. All data are stored in a SQLite database. pyMLST accepts assembly genomes or raw data (with the option pyMLST-KMA) as input. To evaluate our new tool, we selected three genome collections of major bacterial pathogens (Escherichia coli, Pseudomonas aeruginosa and Staphylococcus aureus) and compared them with pyMLST, pyMLST-KMA, ChewBBACA, SeqSphere and the variant calling approach. We compared the sensitivity, precision and false-positive rate for each method with those of the variant calling approach. Minimal spanning trees were generated with each type of software to evaluate their interest in the context of a bacterial outbreak. We found that pyMLST-KMA is a convenient screening method to avoid assembling large bacterial collections. Our data showed that pyMLST (free, open source, available in Galaxy and pipeline ready) performed similarly to the commercial SeqSphere and performed better than ChewBBACA and pyMLST-KMA.",
+          "date": "2023-11-01T00:00:00Z",
+          "citationCount": 7,
+          "authors": [
+            {
+              "name": "Biguenet A."
+            },
+            {
+              "name": "Bordy A."
+            },
+            {
+              "name": "Atchon A."
+            },
+            {
+              "name": "Hocquet D."
+            },
+            {
+              "name": "Valot B."
+            }
+          ],
+          "journal": "Microbial Genomics"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "EngyNasr",
+    "additionDate": "2025-03-17T16:13:12.338060Z",
+    "lastUpdate": "2025-03-19T14:40:54.280165Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Phinch",
+    "description": "Data visualization framework aimed at promoting novel explorations of large biological datasets (microbiomes, metagenomes, etc.).",
+    "homepage": "https://phinch.org/",
+    "biotoolsID": "phinch",
+    "biotoolsCURIE": "biotools:phinch",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Desktop application",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0092",
+        "term": "Data visualisation"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/009944",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "EngyNasr",
+    "additionDate": "2025-03-17T16:24:23.278579Z",
+    "lastUpdate": "2025-03-19T14:31:46.591915Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "pisad",
+    "description": "Phsaed Intraspecies Sample Anomalies Detection tool",
+    "homepage": "https://github.com/ZhantianXu/PISAD",
+    "biotoolsID": "pisad",
+    "biotoolsCURIE": "biotools:pisad",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "zhantianxu",
+    "additionDate": "2025-03-18T13:10:47.976399Z",
+    "lastUpdate": "2025-03-19T14:27:51.531329Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "emmtyper",
+    "description": "emmtyper is a command line tool for emm-typing of Streptococcus pyogenes using a de novo or complete assembly.\n\nBy default, we use the U.S. Centers for Disease Control and Prevention trimmed emm subtype database, which can be found here (https://www2a.cdc.gov/ncidod/biotech/strepblast.asp). The database is curated by Dr. Velusamy Srinivasan. \n\nInner workings\nThe difficulty in performing M-typing is that there is a single gene of interest (emm), but two other homologue genes (enn and mrp), often referred to as emm-like. The homologue genes may or may not occur in the isolate of interest. When performing emm-typing from an assembly, we can distinguish betweeen one or more clusters of matches on the contigs. The best match for each of the clusters identified is then parsed from the BLAST results. Where possible, we try to distinguish between matches to the emm gene, and matches to one of the emm-like genes.",
+    "homepage": "https://github.com/MDU-PHL/emmtyper",
+    "biotoolsID": "emmtyper",
+    "biotoolsCURIE": "biotools:emmtyper",
+    "version": [
+      "0.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "maxlcummins",
+    "additionDate": "2025-03-13T03:39:14.949353Z",
+    "lastUpdate": "2025-03-13T03:45:42.872847Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "GTestimate",
+    "description": "GTestimate is a scRNA-seq normalization method. In contrast to other methods it uses the Simple Good-Turing estimator for the per cell relative gene expression estimation.",
+    "homepage": "https://github.com/Martin-Fahrenberger/GTestimate",
+    "biotoolsID": "gtestimate",
+    "biotoolsCURIE": "biotools:gtestimate",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3435",
+            "term": "Standardisation and normalisation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3917",
+              "term": "Count matrix"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3112",
+              "term": "Gene expression matrix"
+            },
+            "format": []
+          }
+        ],
+        "note": "GTestimate is provided as an R-package containing the GTestimate() function.",
+        "cmd": "GTestimate()"
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3308",
+        "term": "Transcriptomics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/Martin-Fahrenberger/GTestimate",
+        "type": [
+          "Issue tracker",
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/Martin-Fahrenberger/GTestimate",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2024.07.02.601501",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Method"
+        ],
+        "version": "2",
+        "note": "preprint version 2",
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "martin_fahrenberger",
+    "additionDate": "2025-03-12T15:38:32.218141Z",
+    "lastUpdate": "2025-03-12T15:38:32.221353Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MS2LDA 2.0",
+    "description": "Updated version of MS2LDA for Substructure finding in MS/MS data",
+    "homepage": "https://github.com/vdhooftcompmet/MS2LDA",
+    "biotoolsID": "ms2lda_2.0",
+    "biotoolsCURIE": "biotools:ms2lda_2.0",
+    "version": [
+      "2.0.0",
+      "2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3370",
+        "term": "Analytical chemistry"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": "Freeware",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": null,
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "rosina_to",
+    "additionDate": "2025-03-11T10:18:23.285192Z",
+    "lastUpdate": "2025-03-11T10:18:23.287500Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "NetworkDataCompanion",
+    "description": "An R library of utilities for performing analyses on TCGA and GTEx data using the Network Zoo.",
+    "homepage": "https://github.com/QuackenbushLab/NetworkDataCompanion",
+    "biotoolsID": "NetworkDataCompanion",
+    "biotoolsCURIE": "biotools:NetworkDataCompanion",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2024.11.05.622163",
+        "pmid": "39574772",
+        "pmcid": "PMC11580957",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "kshutta",
+    "additionDate": "2025-03-05T18:39:41.473327Z",
+    "lastUpdate": "2025-03-05T18:45:38.640013Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PEP-FOLD4",
+    "description": "PEP-FOLD4 is a fast and accurate structure prediction tool for peptides of up to 40 amino acids in aqueous solutions. Unlike many machine-learning approaches (e.g., AlphaFold2, TrRosetta, RaptorX), it integrates the Debye-H\u00fcckel formalism for charged side-chain interactions with a Mie potential for intramolecular forces. Based on a coarse-grained representation, PEP-FOLD4 performs competitively on well-structured peptides and shows significant improvements for poly-charged peptides, making it particularly useful for studying pH- and salt-dependent conformations.",
+    "homepage": "https://bioserv.rpbs.univ-paris-diderot.fr/services/PEP-FOLD4",
+    "biotoolsID": "pep-fold4",
+    "biotoolsCURIE": "biotools:pep-fold4",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0476",
+            "term": "Ab initio structure prediction"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2976",
+              "term": "Protein sequence"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2884",
+              "term": "Plot"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1475",
+                "term": "PDB database entry format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2275",
+        "term": "Molecular modelling"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3332",
+        "term": "Computational chemistry"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "France"
+    ],
+    "elixirCommunity": [
+      "3D-BioInfo"
+    ],
+    "link": [
+      {
+        "url": "https://mobyle2.rpbs.univ-paris-diderot.fr/cgi-bin/portal.py#forms::PEP-FOLD4",
+        "type": [
+          "Service"
+        ],
+        "note": "Link to the PEP-FOLD4 web page service"
+      }
+    ],
+    "download": [
+      {
+        "url": "https://owncloud.rpbs.univ-paris-diderot.fr/owncloud/index.php/s/7NHDSJXiQA0V2zy",
+        "type": "Source code",
+        "note": "Source code and recipe for docker images allowing to run PEP-FOLD4 locally. All repository content is covered by a non-commercial license agreement and may be used for non-commercial and internal research purposes only.",
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://bioserv.rpbs.univ-paris-diderot.fr/services/PEP-FOLD4/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkad376",
+        "pmid": "37166962",
+        "pmcid": "PMC10320157",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "PEP-FOLD4: A pH-dependent force field for peptide structure prediction in aqueous solution",
+          "abstract": "Accurate and fast structure prediction of peptides of less 40 amino acids in aqueous solution has many biological applications, but their conformations are pH-and salt concentration-dependent. In this work, we present PEP-FOLD4 which goes one step beyond many machine-learning approaches, such as AlphaFold2, TrRosetta and RaptorX. Adding the Debye-Hueckel formalism for charged-charged side chain interactions to a Mie formalism for all intramolecular (backbone and side chain) interactions, PEP-FOLD4, based on a coarse-grained representation of the peptides, performs as well as machine-learning methods on well-structured peptides, but displays significant improvements for poly-charged peptides. PEP-FOLD4 is available at http://bioserv.rpbs.univ-paris-diderot.fr/services/PEP-FOLD4. This server is free and there is no login requirement.",
+          "date": "2023-07-05T00:00:00Z",
+          "citationCount": 39,
+          "authors": [
+            {
+              "name": "Rey J."
+            },
+            {
+              "name": "Murail S."
+            },
+            {
+              "name": "De Vries S."
+            },
+            {
+              "name": "Derreumaux P."
+            },
+            {
+              "name": "Tuffery P."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Julien Rey",
+        "email": "julien.rey@u-paris.fr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-3050-511X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Support",
+          "Developer",
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Samuel Murail",
+        "email": "samuel.muriail@u-paris.fr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-3842-5333",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Sjoerd de Vries",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-7701-3454",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Philippe Derreumaux",
+        "email": "philippe.derreumaux@ibpc.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      },
+      {
+        "name": "Pierre Tuff\u00e9ry",
+        "email": "pierre.tuffery@inserm.fr",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-1033-9895",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "nchevrollier",
+    "additionDate": "2025-03-04T16:25:28.372680Z",
+    "lastUpdate": "2025-03-05T16:21:19.399517Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "vcztools",
+    "description": "Partial reimplementation of bcftools for VCF Zarr.",
+    "homepage": "https://sgkit-dev.github.io/vcztools",
+    "biotoolsID": "vcztools",
+    "biotoolsCURIE": "biotools:vcztools",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "bcftools",
+        "type": "isNewVersionOf"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3434",
+            "term": "Conversion"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [],
+    "operatingSystem": [
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://pypi.org/project/vcztools/",
+        "type": "Software package",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://sgkit-dev.github.io/vcztools",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2024.06.11.598241",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "jeromekelleher",
+    "additionDate": "2025-03-05T12:29:30.574691Z",
+    "lastUpdate": "2025-03-05T12:29:30.686051Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "bio2zarr",
+    "description": "Converts bioinformatics formats to Zarr.",
+    "homepage": "https://sgkit-dev.github.io/bio2zarr/",
+    "biotoolsID": "bio2zarr",
+    "biotoolsCURIE": "biotools:bio2zarr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3434",
+            "term": "Conversion"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3071",
+        "term": "Data management"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://pypi.org/project/bio2zarr/",
+        "type": "Software package",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://sgkit-dev.github.io/bio2zarr/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2024.06.11.598241",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "jeromekelleher",
+    "additionDate": "2025-03-05T12:15:13.884547Z",
+    "lastUpdate": "2025-03-05T12:15:13.898661Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "LipidOne 2.2",
+    "description": "User-friendly lipidomic data analysis tool for a deeper interpretation in a systems biology scenario",
+    "homepage": "https://lipidone.eu/",
+    "biotoolsID": "lipidone_2.2",
+    "biotoolsCURIE": "biotools:lipidone_2.2",
+    "version": [
+      "2.2"
+    ],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "lipidone",
+        "type": "isNewVersionOf"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3926",
+            "term": "Pathway visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2939",
+            "term": "Principal component visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0153",
+        "term": "Lipidomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3473",
+        "term": "Data mining"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3360",
+        "term": "Biomarkers"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": "Freeware",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [
+      "Metabolomics"
+    ],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1002/cpz1.70009",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "LipidOne 2.0: A Web Tool for Discovering Biological Meanings Hidden in Lipidomic Data",
+          "abstract": "LipidOne 2.0 (https://lipidone.eu) is a new web bioinformatic tool for the analysis of lipidomic data. It facilitates the exploration of the three structural levels of lipids: classes, molecular species, and lipid building blocks (acyl, alkyl, or alkenes chains). The tool's flexibility empowers users to seamlessly include or exclude experimental groups and lipid classes at any stage of the analysis. LipidOne 2.0 offers a range of mono- and multivariate statistical analyses, specifically tailored to each structural level. This includes a novel lipid biomarker identification function, integrating four diverse statistical parameters. LipidOne 2.0 incorporates Lipid Pathway analysis across all three structural levels of lipids. Users can identify lipid-involved reactions through case-control comparisons, generating lists of genes/enzymes and their activation states based on Z scores. Accessible without the need for registration, LipidOne 2.0 provides a user-friendly and efficient platform for exploring and analyzing lipidomic data. \u00a9 2024 The Author(s). Current Protocols published by Wiley Periodicals LLC. Basic Protocol 1: Dataset preparation for LipidOne 2.0. Support Protocol: Lipid nomenclature from spectrometric experiments. Basic Protocol 2: Uploading a dataset into LipidOne 2.0. Basic Protocol 3: Data mining of lipidomic dataset by LipidOne 2.0.",
+          "date": "2024-09-01T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Alabed H.B.R."
+            },
+            {
+              "name": "Mancini D.F."
+            },
+            {
+              "name": "Buratta S."
+            },
+            {
+              "name": "Calzoni E."
+            },
+            {
+              "name": "Giacomo D.D."
+            },
+            {
+              "name": "Emiliani C."
+            },
+            {
+              "name": "Martino S."
+            },
+            {
+              "name": "Urbanelli L."
+            },
+            {
+              "name": "Pellegrino R.M."
+            }
+          ],
+          "journal": "Current Protocols"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Roberto Maria Pellegrino",
+        "email": "roberto.pellegrino@unipg.it",
+        "url": "https://lipidone.eu/",
+        "orcidid": "https://orcid.org/0000-0001-5594-383X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "RobertoMaria",
+    "additionDate": "2025-03-05T11:34:50.555785Z",
+    "lastUpdate": "2025-03-05T11:34:50.558190Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "AutoBIGS.CLI",
+    "description": "A command-line interface (CLI) based program that allows quickly batched requests for obtaining MLST profiles on multiple FASTA sequences and exporting it as a convenient CSV. Capable of querying a variety of MLST databases from both Institut Pasteur and PubMLST.",
+    "homepage": "https://pypi.org/project/autoBIGS.cli/",
+    "biotoolsID": "autobigs.cli",
+    "biotoolsCURIE": "biotools:autobigs.cli",
+    "version": [
+      "0.3.1",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4",
+      "0.5.0",
+      "0.6.0",
+      "0.6.1",
+      "0.6.2"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/RealYHD/autoBIGS.cli",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "RealYHD",
+    "additionDate": "2025-02-07T18:01:50.963394Z",
+    "lastUpdate": "2025-03-04T20:00:40.298949Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Coxmos",
+    "description": "The Coxmos (Cox MultiBlock Survival) R package is an end-to-end pipeline designed for the study of survival analysis for high dimensional data. Updating classical methods and adding new ones based on sPLS technologies. Furthermore, includes multiblock functions to work with multiple sets of information to improve survival accuracy.",
+    "homepage": "https://CRAN.R-project.org/package=Coxmos",
+    "biotoolsID": "coxmos",
+    "biotoolsCURIE": "biotools:coxmos",
+    "version": [
+      "1.1.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_4021",
+        "term": "Multiomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "CC-BY-4.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/BiostatOmics/Coxmos/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/BiostatOmics/Coxmos",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://cran.r-project.org/web/packages/Coxmos/Coxmos.pdf",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://cran.r-project.org/web/packages/Coxmos/vignettes/Coxmos-pipeline.html",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": "Single-Omic Analysis"
+      },
+      {
+        "url": "https://cran.r-project.org/web/packages/Coxmos/vignettes/Coxmos-MO-pipeline.html",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": "Multi-Omic Analysis"
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Pedro Salguero Garc\u00eda",
+        "email": "pedrosalguerog@gmail.com",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-1879-3374",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Maintainer",
+          "Developer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "biostatomics1",
+    "additionDate": "2025-03-03T14:20:54.340271Z",
+    "lastUpdate": "2025-03-04T15:20:02.818403Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MORE",
+    "description": "MORE (Multi-Omics REgulation) is an R package for the application of Partial Least Squares (PLS) or Multiple Linear Regression (MLR) models with Elastic Net or Iterative Sparse Group Lasso (ISGL) regularizations to multi-omics data. The MORE method applies MLRs or PLS to model a target omic expression as a function of experimental variables, such as diseases or treatments, and the potential regulators of that given target feature. The aim is to obtain specific candidate regulators for the biological system under study.",
+    "homepage": "https://github.com/BiostatOmics/MORE",
+    "biotoolsID": "more",
+    "biotoolsCURIE": "biotools:more",
+    "version": [
+      "1.0.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3927",
+            "term": "Network analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_4021",
+        "term": "Multiomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Other",
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/BiostatOmics/MORE",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2024.01.25.577162",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": "This is a preprint available at bioRxiv. When the paper is published the link wil be updated.",
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Maider Aguerralde Martin",
+        "email": "magumar2@posgrado.upv.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-9266-8689",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Maintainer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "biostatomics1",
+    "additionDate": "2025-03-03T11:35:43.315630Z",
+    "lastUpdate": "2025-03-04T15:19:11.815695Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MultiPower",
+    "description": "The MultiPower R method performs statistical power studies for multi-omics experiments, and is designed to assist users in experimental design as well as in the evaluation of already-generated multi-omics datasets.",
+    "homepage": "https://github.com/ConesaLab/MultiPower",
+    "biotoolsID": "multipower",
+    "biotoolsCURIE": "biotools:multipower",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_4031",
+            "term": "Power test"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_4021",
+        "term": "Multiomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-2.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/ConesaLab/MultiPower",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/ConesaLab/MultiPower/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/ConesaLab/MultiPower/blob/master/MultiPowerUsersGuide_v2.pdf",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1038/s41467-020-16937-8",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "Harmonization of quality metrics and power calculation in multi-omic studies",
+          "abstract": "Multi-omic studies combine measurements at different molecular levels to build comprehensive models of cellular systems. The success of a multi-omic data analysis strategy depends largely on the adoption of adequate experimental designs, and on the quality of the measurements provided by the different omic platforms. However, the field lacks a comparative description of performance parameters across omic technologies and a formulation for experimental design in multi-omic data scenarios. Here, we propose a set of harmonized Figures of Merit (FoM) as quality descriptors applicable to different omic data types. Employing this information, we formulate the MultiPower method to estimate and assess the optimal sample size in a multi-omics experiment. MultiPower supports different experimental settings, data types and sample sizes, and includes graphical for experimental design decision-making. MultiPower is complemented with MultiML, an algorithm to estimate sample size for machine learning classification problems based on multi-omic data.",
+          "date": "2020-12-01T00:00:00Z",
+          "citationCount": 54,
+          "authors": [
+            {
+              "name": "Tarazona S."
+            },
+            {
+              "name": "Balzano-Nogueira L."
+            },
+            {
+              "name": "Gomez-Cabrero D."
+            },
+            {
+              "name": "Schmidt A."
+            },
+            {
+              "name": "Imhof A."
+            },
+            {
+              "name": "Hankemeier T."
+            },
+            {
+              "name": "Tegner J."
+            },
+            {
+              "name": "Westerhuis J.A."
+            },
+            {
+              "name": "Conesa A."
+            }
+          ],
+          "journal": "Nature Communications"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Sonia Tarazona",
+        "email": "sotacam@eio.upv.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-5346-1407",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Maintainer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "biostatomics1",
+    "additionDate": "2025-03-03T15:06:10.867996Z",
+    "lastUpdate": "2025-03-04T15:16:47.048391Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MOSim",
+    "description": "MOSim (Multi-Omics Simulation) package simulates multi-omic experiments that mimic regulatory mechanisms within the cell, allowing flexible experimental design including time course and multiple groups.",
+    "homepage": "https://bioconductor.org/packages/release/bioc/html/MOSim.html",
+    "biotoolsID": "mosim",
+    "biotoolsCURIE": "biotools:mosim",
+    "version": [
+      "2.2.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2426",
+            "term": "Modelling and simulation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_4021",
+        "term": "Multiomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3524",
+        "term": "Simulation experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_2269",
+        "term": "Statistics and probability"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/ConesaLab/MOSim",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/ConesaLab/MOSim/issues",
+        "type": [
+          "Issue tracker"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/421834",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": "This is a preprint accesible at bioRxiv. When the paper is published it will be updated",
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Sonia Tarazona",
+        "email": "sotacam@eio.upv.es",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-5346-1407",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Primary contact",
+          "Maintainer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "biostatomics1",
+    "additionDate": "2025-03-03T13:46:56.613465Z",
+    "lastUpdate": "2025-03-04T15:12:34.696650Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Attune",
+    "description": "Attune offers a versatile framework for integrating gene expression and chromatin accessibility, enabling the inference of regulatory mechanisms and the prediction of gene expression from cross-modal data.",
+    "homepage": "https://github.com/melobio/Attune",
+    "biotoolsID": "attune",
+    "biotoolsCURIE": "biotools:attune",
+    "version": [
+      "1.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "admin",
+    "additionDate": "2025-03-03T08:03:47.168169Z",
+    "lastUpdate": "2025-03-03T08:08:06.816312Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MetIDfyR",
+    "description": "Open-Source R Package to Decipher Small-Molecule Drugs Metabolism Through High Resolution Mass Spectrometry.\n\nMetIDfyR is an open-source, cross-platform and versatile R script to predict and detect metabolites in mass spectrometry data (mzML) based on the raw formula of the drug of interest.",
+    "homepage": "https://github.com/agnesbrnb/MetIDfyR",
+    "biotoolsID": "metidfyr",
+    "biotoolsCURIE": "biotools:metidfyr",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3803",
+            "term": "Natural product identification"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3454",
+            "term": "Phasing"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2536",
+              "term": "Mass spectrometry data"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3244",
+                "term": "mzML"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0846",
+              "term": "Chemical formula"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2048",
+              "term": "Report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2884",
+              "term": "Plot"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3604",
+                "term": "SVG"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3172",
+        "term": "Metabolomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3375",
+        "term": "Drug metabolism"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3370",
+        "term": "Analytical chemistry"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/agnesbrnb/MetIDfyR",
+        "type": [
+          "Quick start guide",
+          "Installation instructions",
+          "Citation instructions"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1021/acs.analchem.0c02281",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MetIDfyR: An Open-Source R Package to Decipher Small-Molecule Drug Metabolism through High-Resolution Mass Spectrometry",
+          "abstract": "With recent advances in analytical chemistry, liquid chromatography high-resolution tandem mass spectrometry (LC-HRMS/MS) has become an essential tool for metabolite discovery and detection. Even if most of the common drug transformations have already been extensively described, manual search of drug metabolites in LC-HRMS/MS datasets is still a common practice in toxicology laboratories, complicating metabolite discovery. Furthermore, the availability of free open-source software for metabolite discovery is still limited. In this article, we present MetIDfyR, an open-source and cross-platform R package for in silico drug phase I/II biotransformation prediction and mass-spectrometric data mining. MetIDfyR has proven its efficacy for advanced metabolite identification in semi-complex and complex mixtures in in vitro or in vivo drug studies and is freely available at github.com/agnesblch/MetIDfyR.",
+          "date": "2020-10-06T00:00:00Z",
+          "citationCount": 10,
+          "authors": [
+            {
+              "name": "Delcourt V."
+            },
+            {
+              "name": "Barnabe A."
+            },
+            {
+              "name": "Loup B."
+            },
+            {
+              "name": "Garcia P."
+            },
+            {
+              "name": "Andre F."
+            },
+            {
+              "name": "Chabot B."
+            },
+            {
+              "name": "Trevisiol S."
+            },
+            {
+              "name": "Moulard Y."
+            },
+            {
+              "name": "Popot M.-A."
+            },
+            {
+              "name": "Bailly-Chouriberry L."
+            }
+          ],
+          "journal": "Analytical Chemistry"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "agnesbarnabe",
+    "additionDate": "2021-01-18T09:08:27Z",
+    "lastUpdate": "2025-02-27T15:46:01.807140Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "GreedyFHist",
+    "description": "GreedyFHist - Registration of stained histology images.",
+    "homepage": "https://github.com/mwess/GreedyFHist",
+    "biotoolsID": "greedyfhist",
+    "biotoolsCURIE": "biotools:greedyfhist",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3443",
+            "term": "Image analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [
+      {
+        "url": "https://github.com/mwess/GreedyFHist",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://hub.docker.com/r/mwess89/greedyfhist",
+        "type": "Other",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/mwess/GreedyFHist",
+        "type": [
+          "Quick start guide",
+          "Installation instructions"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://greedyfhist.readthedocs.io/en/latest/",
+        "type": [
+          "API documentation"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2024.06.11.598306",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "mwess",
+    "additionDate": "2025-02-27T08:06:39.387454Z",
+    "lastUpdate": "2025-02-27T08:08:15.778610Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MIIT",
+    "description": "MIIT is a Python framework for integrating spatially resolved multi-omics data. The main spatial-omics technologies that we focus on are Spatial Transcriptomics (through Visium) and MSI (ImzML). There is additional_data support for various types of annotations (pointset valued data, geojson data, and masks).",
+    "homepage": "https://github.com/mwess/miit",
+    "biotoolsID": "miit",
+    "biotoolsCURIE": "biotools:miit",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0091",
+        "term": "Bioinformatics"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/mwess/miit",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/mwess/miit",
+        "type": "Source code",
+        "note": null,
+        "version": "0.0.3"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/mwess/miit",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://miit.readthedocs.io/en/latest/",
+        "type": [
+          "API documentation"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2024.06.11.598306",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": "This DOI refers to the preprint of the paper.",
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "mwess",
+    "additionDate": "2025-02-27T07:41:05.658201Z",
+    "lastUpdate": "2025-02-27T07:58:51.295521Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "BoostNano",
+    "description": "BOOSTNANO is a deep learning tool for preprocessing ONT-Nanopore RNA sequencing reads(before basecalling), it segments/trims the adapter, polyA stall, and the transcription from the raw signal before the basecalling.",
+    "homepage": "https://github.com/haotianteng/BoostNano",
+    "biotoolsID": "boostnano",
+    "biotoolsCURIE": "biotools:boostnano",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0428",
+            "term": "PolyA signal detection"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": "python boostnano_eval.py -i INPUT_FAST5_FOLDER -o OUTPUT_FOLDER -m MODEL_FOLDER"
+      }
+    ],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1101/2024.10.25.620206",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Benchmarking study"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "lachlancoin",
+    "additionDate": "2025-02-25T00:05:17.250645Z",
+    "lastUpdate": "2025-02-25T00:09:03.040941Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MAGNETO",
+    "description": "An automated workflow for genome-resolved metagenomics",
+    "homepage": "https://gitlab.univ-nantes.fr/bird_pipeline_registry/magneto",
+    "biotoolsID": "magneto",
+    "biotoolsCURIE": "biotools:magneto",
+    "version": [
+      "1.2"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0310",
+            "term": "Sequence assembly"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3192",
+            "term": "Sequence trimming"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3219",
+            "term": "Read pre-processing"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0362",
+            "term": "Genome annotation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2454",
+            "term": "Gene prediction"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3494",
+              "term": "DNA sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1930",
+                "term": "FASTQ"
+              },
+              {
+                "uri": "http://edamontology.org/format_3989",
+                "term": "GZIP format"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1872",
+              "term": "Taxonomic classification"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0916",
+              "term": "Gene report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": "magneto run all --profile config/slurm/ --config target=single_assembly --rerun-incomplete"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0196",
+        "term": "Sequence assembly"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3697",
+        "term": "Microbial ecology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0769",
+        "term": "Workflows"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3050",
+        "term": "Biodiversity"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://gitlab.univ-nantes.fr/bird_pipeline_registry/magneto",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://gitlab.univ-nantes.fr/bird_pipeline_registry/magneto/-/releases/1.2",
+        "type": "Source code",
+        "note": null,
+        "version": "1.2"
+      },
+      {
+        "url": "https://anaconda.org/bioconda/magneto",
+        "type": "Software package",
+        "note": null,
+        "version": "1.2"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://gitlab.univ-nantes.fr/bird_pipeline_registry/magneto/-/wikis/home",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1128/msystems.00432-22",
+        "pmid": "35703559",
+        "pmcid": "PMC9426564",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "MAGNETO: An Automated Workflow for Genome-Resolved Metagenomics",
+          "abstract": "Metagenome-assembled genomes (MAGs) represent individual genomes recovered from metagenomic data. MAGs are extremely useful to analyze uncultured microbial genomic diversity, as well as to characterize associated functional and metabolic potential in natural environments. Recent computational developments have considerably improved MAG reconstruction but also emphasized several limitations, such as the nonbinning of sequence regions with repetitions or distinct nucleotidic composition. Different assembly and binning strategies are often used; however, it still remains unclear which assembly strategy, in combination with which binning approach, offers the best performance for MAG recovery. Several workflows have been proposed in order to reconstruct MAGs, but users are usually limited to single-metagenome assembly or need to manually define sets of metagenomes to coassemble prior to genome binning. Here, we present MAGNETO, an automated workflow dedicated to MAG reconstruction, which includes a fully-automated coassembly step informed by optimal clustering of metagenomic distances, and implements complementary genome binning strategies, for improving MAG recovery. MAGNETO is implemented as a Snakemake workflow and is available at: https://gitlab.univ-nantes.fr/bird_pipeline_registry/magneto. IMPORTANCE Genome-resolved metagenomics has led to the discovery of previously untapped biodiversity within the microbial world. As the development of computational methods for the recovery of genomes from metagenomes continues, existing strategies need to be evaluated and compared to eventually lead to standardized computational workflows. In this study, we compared commonly used assembly and binning strategies and assessed their performance using both simulated and real metagenomic data sets. We propose a novel approach to automate coassembly, avoiding the requirement for a priori knowledge to combine metagenomic information. The comparison against a previous coassembly approach demonstrates a strong impact of this step on genome binning results, but also the benefits of informing coassembly for improving the quality of recovered genomes. MAGNETO integrates complementary assembly-binning strategies to optimize genome reconstruction and provides a complete reads-to-genomes workflow for the growing microbiome research community.",
+          "date": "2022-08-01T00:00:00Z",
+          "citationCount": 8,
+          "authors": [
+            {
+              "name": "Churcheward B."
+            },
+            {
+              "name": "Millet M."
+            },
+            {
+              "name": "Bihouee A."
+            },
+            {
+              "name": "Fertin G."
+            },
+            {
+              "name": "Chaffron S."
+            }
+          ],
+          "journal": "mSystems"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Samuel Chaffron",
+        "email": "samuel.chaffron@ls2n.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Benjamin Churcheward",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Audrey Bihou\u00e9e",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Guillaume Fertin",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Hugo Lefeuvre",
+        "email": "hugo.lefeuvre@univ-nantes.fr",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "Jennifer",
+    "additionDate": "2022-08-28T00:23:42.459646Z",
+    "lastUpdate": "2025-02-24T16:29:20.503951Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "hugo-lefeuvre"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "Overture",
+    "description": "Overture is a collection of open-source software used to create platforms where researchers manage, share and access scientific data.",
+    "homepage": "https://www.overture.bio/",
+    "biotoolsID": "overture",
+    "biotoolsCURIE": "biotools:overture",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": "AGPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/overture-stack/",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/overture-stack/docs/discussions",
+        "type": [
+          "Discussion forum"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://docs.overture.bio/",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "OICR Genome Informatics",
+        "email": "contact@overture.bio",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Division",
+        "typeRole": [
+          "Maintainer",
+          "Developer",
+          "Documentor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mshiell",
+    "additionDate": "2025-02-21T16:00:47.354370Z",
+    "lastUpdate": "2025-02-21T17:12:16.791279Z",
+    "editPermission": {
+      "type": "group",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PeptideMiner",
+    "description": "PeptideMiner is a pipeline that uses profile hidden Markov models (profile-HMMs) of neuropeptide families to search query datasets for neuropeptide homologues.",
+    "homepage": "https://github.com/muttenthalerlab/PeptideMiner",
+    "biotoolsID": "peptideminer",
+    "biotoolsCURIE": "biotools:peptideminer",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "muttenthaler_lab",
+    "additionDate": "2025-02-21T03:13:54.641454Z",
+    "lastUpdate": "2025-02-21T03:14:15.804651Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Binette",
+    "description": "Binette is a fast and accurate binning refinement tool to constructs high quality MAGs from the output of multiple binning tools.",
+    "homepage": "https://github.com/genotoul-bioinfo/Binette",
+    "biotoolsID": "binette",
+    "biotoolsCURIE": "biotools:binette",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3798",
+            "term": "Read binning"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "bebatut",
+    "additionDate": "2025-02-17T09:38:38.556898Z",
+    "lastUpdate": "2025-02-17T09:38:38.559904Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Sequali",
+    "description": "Fast sequencing data quality metrics",
+    "homepage": "https://github.com/rhpvorderman/sequali",
+    "biotoolsID": "sequali",
+    "biotoolsCURIE": "biotools:sequali",
+    "version": [
+      "0.12.0"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3218",
+            "term": "Sequencing quality control"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3494",
+              "term": "DNA sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2182",
+                "term": "FASTQ-like format (text)"
+              },
+              {
+                "uri": "http://edamontology.org/format_2572",
+                "term": "BAM"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3914",
+              "term": "Quality control report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              },
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3572",
+        "term": "Data quality management"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/bioadv/vbaf010",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "agnesbarnabe",
+    "additionDate": "2025-02-14T14:25:37.282808Z",
+    "lastUpdate": "2025-02-14T14:25:37.285085Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "CODARFE",
+    "description": "COmpositional Data Analysis with Recursive Feature Elimination.",
+    "homepage": "https://github.com/alerpaschoal/CODARFE",
+    "biotoolsID": "codarfe",
+    "biotoolsCURIE": "biotools:codarfe",
+    "version": [
+      "1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Script",
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3474",
+        "term": "Machine learning"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "CC-BY-4.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/alerpaschoal/CODARFE",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://github.com/alerpaschoal/CODARFE",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2024.07.18.604052",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": "1",
+        "note": "This doi will take you to the BioRxiv publication",
+        "metadata": null
+      }
+    ],
+    "credit": [],
+    "owner": "MBarbosa",
+    "additionDate": "2025-02-14T13:45:26.612737Z",
+    "lastUpdate": "2025-02-14T13:45:48.480129Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ENQUIRE",
+    "description": "ENQUIRE (Expanding Networks by Querying Unexpectedly Inter-Related Entities) offers an alternative to manual literature curation and database mining to study complex biomedical phenomena. ENQUIRE generates a co-occurrence network of genes and biomedical ontologies (MeSH) using a corpus of publications as input. The algorithm iteratively reconstructs and expands the network by generating PubMed queries from significant interrelations, until it obtains an interconnected network of genes and MeSH relevant to the input corpus.",
+    "homepage": "https://zenodo.org/records/12734778",
+    "biotoolsID": "enquire",
+    "biotoolsCURIE": "biotools:enquire",
+    "version": [
+      "1.0.0",
+      "2.0.0",
+      "3.0.1"
+    ],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3280",
+            "term": "Named-entity and concept recognition"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3927",
+            "term": "Network analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3625",
+            "term": "Relation extraction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3925",
+            "term": "Network visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2436",
+            "term": "Gene-set enrichment analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3928",
+            "term": "Pathway analysis"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3779",
+              "term": "Annotated text"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1964",
+                "term": "plain text format (unformatted)"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3779",
+              "term": "Annotated text"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2600",
+              "term": "Pathway or network"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0951",
+              "term": "Statistical estimate score"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3475",
+                "term": "TSV"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2884",
+              "term": "Plot"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              },
+              {
+                "uri": "http://edamontology.org/format_3603",
+                "term": "PNG"
+              }
+            ]
+          }
+        ],
+        "note": "Run one of the scripts contained in the ENQUIRE suite via the Apptainer/Singularity Image File (SIF).",
+        "cmd": "`apptainer run ENQUIRE.sif <script_name> [options]`"
+      }
+    ],
+    "toolType": [
+      "Command-line tool"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0218",
+        "term": "Natural language processing"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3473",
+        "term": "Data mining"
+      }
+    ],
+    "operatingSystem": [
+      "Linux"
+    ],
+    "language": [
+      "Bash",
+      "Python",
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/Muszeb/ENQUIRE",
+        "type": [
+          "Repository"
+        ],
+        "note": "Github Repository."
+      },
+      {
+        "url": "https://figshare.com/articles/software/ENQUIRE/24434845?file=48081496",
+        "type": [
+          "Repository"
+        ],
+        "note": "SIF image (Apptainer/Singularity)."
+      },
+      {
+        "url": "https://hub.docker.com/r/muszeb/enquire",
+        "type": [
+          "Repository"
+        ],
+        "note": "Docker Image."
+      }
+    ],
+    "download": [
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.24434845.v10",
+        "type": "Downloads page",
+        "note": null,
+        "version": "3.0.1"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/Muszeb/ENQUIRE#readme",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1101/2023.09.10.556351",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Method"
+        ],
+        "version": null,
+        "note": "BioRxiv preprint",
+        "metadata": null
+      },
+      {
+        "doi": "10.1371/journal.pcbi.1012745",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Method"
+        ],
+        "version": "3.0.1",
+        "note": "Publication in PLOS Computational Biology.",
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Luca Musella",
+        "email": "luca.musella@uk-erlangen.de",
+        "url": "http://sysbiomed-erlangen.weebly.com/",
+        "orcidid": "https://orcid.org/0009-0008-1870-5670",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer",
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Max Widmann",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Developer"
+        ],
+        "note": null
+      },
+      {
+        "name": "Julio Vera",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-3076-5122",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [
+          "Contributor"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "LucaMusella",
+    "additionDate": "2023-11-09T14:07:47.020033Z",
+    "lastUpdate": "2025-02-12T11:17:06.811354Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "anndata2ri",
+    "description": "RPy2 converter from AnnData to SingleCellExperiment and back.",
+    "homepage": "https://github.com/theislab/anndata2ri",
+    "biotoolsID": "anndata2ri",
+    "biotoolsCURIE": "biotools:anndata2ri",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "anndata",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "singlecellexperiment",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2409",
+            "term": "Data handling"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library"
+    ],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [
+      "Python",
+      "R"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/theislab/anndata2ri",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://icb-anndata2ri.readthedocs-hosted.com/en/latest/",
+        "type": [
+          "API documentation"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [],
+    "owner": "pavanvidem",
+    "additionDate": "2025-02-12T09:09:36.042710Z",
+    "lastUpdate": "2025-02-12T09:09:40.845206Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "QuickTree",
+    "description": "QuickTree is an efficient implementation of the Neighbor-Joining algorithm (PMID: 3447015), capable of reconstructing phylogenies from huge alignments in time less than the age of the universe.",
+    "homepage": "https://github.com/khowe/quicktree",
+    "biotoolsID": "quicktree",
+    "biotoolsCURIE": "biotools:quicktree",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0540",
+            "term": "Phylogenetic inference (from molecular sequences)"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3293",
+        "term": "Phylogenetics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "bebatut",
+    "additionDate": "2025-02-11T09:58:21.064035Z",
+    "lastUpdate": "2025-02-11T10:00:21.140455Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "squirrel",
+    "description": "Some QUIck Reconstruction to Resolve Evolutionary Links\n\nSquirrel provides a rapid way of producing reliable alignments for MPXV and also enable maximum-likelihood phylogenetics pipeline tree estimation.",
+    "homepage": "https://github.com/aineniamh/squirrel",
+    "biotoolsID": "squirrel",
+    "biotoolsCURIE": "biotools:squirrel",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0324",
+            "term": "Phylogenetic analysis"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3218",
+            "term": "Sequencing quality control"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0781",
+        "term": "Virology"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "bebatut",
+    "additionDate": "2025-02-11T09:37:43.628346Z",
+    "lastUpdate": "2025-02-11T09:37:43.630861Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PVGA",
+    "description": "PVGA is a novel viral genome assembler that seamlessly integrates assembly and polishing into a unified workflow. Its design prioritizes high accuracy, enabling the detection of subtle genomic variations that can significantly impact viral function and pathogenicity. By addressing the unique challenges of viral genome assembly, PVGA provides a reliable and precise solution for advancing our understanding of viral evolution and behavior.",
+    "homepage": "https://github.com/SoSongzhi/PVGA",
+    "biotoolsID": "pvga",
+    "biotoolsCURIE": "biotools:pvga",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "blasr",
+        "type": "uses"
+      }
+    ],
+    "function": [],
+    "toolType": [
+      "Bioinformatics portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_4019",
+        "term": "Biosciences"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3316",
+        "term": "Computer science"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "MIT",
+    "collectionID": [
+      "COVID-19"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/SoSongzhi/PVGA",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/SoSongzhi/PVGA",
+        "type": "Downloads page",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/SoSongzhi/PVGA",
+        "type": [
+          "Code of conduct"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [
+      {
+        "name": "Zhi Song",
+        "email": "zhisong3-c@my.cityu.edu.hk",
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-9720-1084",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "zhisong",
+    "additionDate": "2025-02-11T08:17:30.706907Z",
+    "lastUpdate": "2025-02-11T08:17:30.709291Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "EnsembleFlex",
+    "description": "EnsembleFlex: Protein Structure Ensemble Analysis made easy \n- \nEnsembleFlex is a tool designed to perform dual-scale flexibility analysis of protein structure ensembles, encompassing both backbone and side-chain dynamics, in an easy, streamlined and reproducible way. It offers a user-friendly, no-coding graphical interface as well as a code-based option. It  complements experimental ensemble data analysis with predictive methods based on elastic network models.",
+    "homepage": "https://github.com/chembl/EnsembleFlex",
+    "biotoolsID": "ensembleflex",
+    "biotoolsCURIE": "biotools:ensembleflex",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "bio3d",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "biopython",
+        "type": "uses"
+      },
+      {
+        "biotoolsID": "prody",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2480",
+            "term": "Structure analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2406",
+            "term": "Protein structure analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2487",
+            "term": "Protein structure comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2844",
+            "term": "Structure clustering"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2476",
+            "term": "Molecular dynamics"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3935",
+            "term": "Dimensionality reduction"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3960",
+            "term": "Principal component analysis"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0384",
+            "term": "Accessible surface calculation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0570",
+            "term": "Structure visualisation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3890",
+            "term": "Trajectory visualization"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0295",
+            "term": "Structure alignment"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1460",
+              "term": "Protein structure"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1476",
+                "term": "PDB"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1461",
+              "term": "Protein-ligand complex"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1476",
+                "term": "PDB"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2884",
+              "term": "Plot"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3905",
+              "term": "Histogram"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0883",
+              "term": "Structure"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1481",
+              "term": "Protein structure alignment"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1636",
+              "term": "Heat map"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3842",
+              "term": "Molecular simulation data"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1537",
+              "term": "Protein structure report"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2087",
+              "term": "Molecular property"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1542",
+              "term": "Protein solvent accessibility"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0906",
+              "term": "Protein interaction data"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1566",
+              "term": "Protein-ligand interaction report"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Desktop application",
+      "Web application",
+      "Command-line tool",
+      "Workflow"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_2814",
+        "term": "Protein structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3336",
+        "term": "Drug discovery"
+      },
+      {
+        "uri": "http://edamontology.org/topic_1317",
+        "term": "Structural biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0154",
+        "term": "Small molecules"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0081",
+        "term": "Structure analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python",
+      "R"
+    ],
+    "license": "MIT",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [
+      "3D-BioInfo"
+    ],
+    "link": [
+      {
+        "url": "https://github.com/chembl/EnsembleFlex",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://gitlab.ebi.ac.uk/melanie/ensembleflex",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/chembl/EnsembleFlex",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://gitlab.ebi.ac.uk/melanie/ensembleflex",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://github.com/chembl/EnsembleFlex/blob/master/Dockerfile",
+        "type": "Container file",
+        "note": null,
+        "version": null
+      },
+      {
+        "url": "https://gitlab.ebi.ac.uk/melanie/ensembleflex/-/blob/master/Dockerfile",
+        "type": "Container file",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/chembl/EnsembleFlex",
+        "type": [
+          "General",
+          "Quick start guide"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://github.com/chembl/EnsembleFlex/blob/master/documentation/user_guide.md",
+        "type": [
+          "Quick start guide",
+          "User manual"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://gitlab.ebi.ac.uk/melanie/ensembleflex",
+        "type": [
+          "General",
+          "Quick start guide"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [],
+    "credit": [],
+    "owner": "MelanieS",
+    "additionDate": "2024-09-27T14:20:23.943662Z",
+    "lastUpdate": "2025-02-10T16:23:46.060188Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  },
+  {
+    "name": "fairy",
+    "description": "fast approximate contig coverage for metagenomic binning\n\nFairy computes multi-sample contig coverage for metagenome-assembled genome (MAG) binning.\n\nFairy is used after metagenomic assembly and before binning. It can\n\n- Calculate coverage 100x-1000x faster than read alignment (e.g. BWA)\n- Give comparable bins for multi-sample binning (short read or nanopore reads)\n- Output formats that are compatible with MetaBAT2, MaxBin2, SemiBin2, and more",
+    "homepage": "https://github.com/bluenote-1577/fairy",
+    "biotoolsID": "fairy",
+    "biotoolsCURIE": "biotools:fairy",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3798",
+            "term": "Read binning"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3180",
+            "term": "Sequence assembly validation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "bebatut",
+    "additionDate": "2025-02-10T14:23:45.565712Z",
+    "lastUpdate": "2025-02-10T14:23:45.567998Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "AMBER",
+    "description": "AMBER is an evaluation package for the comparative assessment of genome reconstructions and taxonomic assignments from metagenome benchmark datasets. It provides performance metrics, results rankings, and comparative visualizations for assessing multiple programs or parameter effects. The provided metrics were used in the first community benchmarking challenge of the initiative for the Critical Assessment of Metagenomic Interpretation.",
+    "homepage": "https://github.com/CAMI-challenge/AMBER",
+    "biotoolsID": "cami-amber",
+    "biotoolsCURIE": "biotools:cami-amber",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3798",
+            "term": "Read binning"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3174",
+        "term": "Metagenomics"
+      }
+    ],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "bebatut",
+    "additionDate": "2025-02-10T14:16:46.040005Z",
+    "lastUpdate": "2025-02-10T14:17:20.305119Z",
+    "editPermission": {
+      "type": "public",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "SpheroidSegDeDeb",
+    "description": "A minimal tool for the segmentation of irradiated tumor spheroids using optimized U-Net.",
+    "homepage": "https://igit.informatik.htw-dresden.de/aagef650/spheroidsegdedeb",
+    "biotoolsID": "spheroidsegdedeb",
+    "biotoolsCURIE": "biotools:spheroidsegdedeb",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "langes",
+    "additionDate": "2025-02-10T10:44:37.484168Z",
+    "lastUpdate": "2025-02-10T10:44:37.486364Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Weighted Graph Anomalous Node Detection (WGAND)",
+    "description": "Weighted Graph Anomalous Node Detection (WGAND) is a machine learning algorithm designed to identify anomalous nodes in weighted graphs. By estimating expected edge weights and analyzing deviations, WGAND scores nodes to detect anomalies.",
+    "homepage": "https://github.com/data4goodlab/wgand",
+    "biotoolsID": "weighted_graph_anomalous_node_detection_wgand",
+    "biotoolsCURIE": "biotools:weighted_graph_anomalous_node_detection_wgand",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [],
+    "topic": [],
+    "operatingSystem": [],
+    "language": [],
+    "license": null,
+    "collectionID": [],
+    "maturity": null,
+    "cost": null,
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "mickyfi",
+    "additionDate": "2025-02-09T19:11:54.373361Z",
+    "lastUpdate": "2025-02-09T19:11:54.375586Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "Prokaryotic Nomenclature up-to-date (PNU)",
+    "description": "Compilation of all names of Bacteria and Archaea which have been validly published according to the Bacteriological Code since 1 January 1980, and nomenclatural proposals that have been validly published since then. Was merged with LPSN and replaced by the new LPSN when LPSN was taken over by DSMZ.",
+    "homepage": "https://lpsn.dsmz.de/",
+    "biotoolsID": "pnu",
+    "biotoolsCURIE": "biotools:pnu",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "lpsn",
+        "type": "hasNewVersion"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_2422",
+            "term": "Data retrieval"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1045",
+              "term": "Species name"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1870",
+              "term": "Genus name"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2732",
+              "term": "Family name"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1868",
+              "term": "Taxon"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2912",
+              "term": "Strain accession"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1872",
+              "term": "Taxonomic classification"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1872",
+              "term": "Taxonomic classification"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2332",
+                "term": "XML"
+              },
+              {
+                "uri": "http://edamontology.org/format_3464",
+                "term": "JSON"
+              },
+              {
+                "uri": "http://edamontology.org/format_2331",
+                "term": "HTML"
+              }
+            ]
+          }
+        ],
+        "note": "class culture collection number reclassified taxonomy",
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0637",
+        "term": "Taxonomy"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3301",
+        "term": "Microbiology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3050",
+        "term": "Biodiversity"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Mac"
+    ],
+    "language": [
+      "R",
+      "Python"
+    ],
+    "license": null,
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": null,
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://lpsn.dsmz.de/text/faq",
+        "type": [
+          "FAQ"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1099/ijsem.0.004332",
+        "pmid": "32701423",
+        "pmcid": "PMC7723251",
+        "type": [
+          "Other"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "List of prokaryotic names with standing in nomenclature (LPSN) moves to the DSMZ",
+          "abstract": "The List of Prokaryotic names with Standing in Nomenclature (LPSN) was acquired in November 2019 by the DSMZ and was relaunched using an entirely new production system in February 2020. This article describes in detail the structure of the new site, navigation, page layout, search facilities and new features.",
+          "date": "2020-01-01T00:00:00Z",
+          "citationCount": 1192,
+          "authors": [
+            {
+              "name": "Parte A.C."
+            },
+            {
+              "name": "Carbasse J.S."
+            },
+            {
+              "name": "Meier-Kolthoff J.P."
+            },
+            {
+              "name": "Reimer L.C."
+            },
+            {
+              "name": "Goker M."
+            }
+          ],
+          "journal": "International Journal of Systematic and Evolutionary Microbiology"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Leibniz Institute DSMZ - German Collection of Microorganisms and Cell Cultures",
+        "email": null,
+        "url": "https://www.dsmz.de",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Provider"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "mgoeker",
+    "additionDate": "2016-02-05T06:57:46Z",
+    "lastUpdate": "2025-02-03T19:54:19.762596Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "mgoeker"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ProteoMaker",
+    "description": "ProteoMaker is a platform for the generation of an in-silico bottom-up proteomics data set with a ground truth on the level of proteoforms.",
+    "homepage": "https://github.com/computproteomics/ProteoMaker",
+    "biotoolsID": "proteomaker",
+    "biotoolsCURIE": "biotools:proteomaker",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3566",
+            "term": "Simulated gene expression data generation"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2238",
+            "term": "Statistical calculation"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2976",
+              "term": "Protein sequence"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1929",
+                "term": "FASTA"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3112",
+              "term": "Gene expression matrix"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1238",
+              "term": "Proteolytic digest"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_3914",
+              "term": "Quality control report"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3750",
+                "term": "YAML"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0951",
+              "term": "Statistical estimate score"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_3752",
+                "term": "CSV"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Library",
+      "Web application"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0121",
+        "term": "Proteomics"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3520",
+        "term": "Proteomics experiment"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3524",
+        "term": "Simulation experiment"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "R"
+    ],
+    "license": "MIT",
+    "collectionID": [
+      "Proteomics"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://computproteomics.bmb.sdu.dk/app_direct/ProteoMaker",
+        "type": [
+          "Service"
+        ],
+        "note": "Web application"
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/computproteomics/ProteoMaker",
+        "type": "Source code",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [],
+    "publication": [],
+    "credit": [],
+    "owner": "veitveit11",
+    "additionDate": "2025-01-31T17:19:47.094256Z",
+    "lastUpdate": "2025-01-31T17:19:47.096981Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "EnzymeDetector",
+    "description": "The EnzymeDetector database offers a comparative and integrative approach to find enzymatic annotations. The most comprehensive databases for protein and genome annotation, namely manually annotated data and text mining data from BRENDA, UniProt, KEGG, PATRIC, and NCBI's RefSeq, are integrated to have a vast view on the organism of interest. The data are complemented with self-performed annotation methods, i.e. BLAST vs. all enzyme annotations from Swiss-Prot and BrEPS enzyme pattern recognition.",
+    "homepage": "https://ed.brenda-enzymes.org/help.php",
+    "biotoolsID": "enzymedetector",
+    "biotoolsCURIE": "biotools:enzymedetector",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0821",
+        "term": "Enzymes"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0080",
+        "term": "Sequence analysis"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [],
+    "license": "CC-BY-4.0",
+    "collectionID": [],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [
+      "Data",
+      "Tools"
+    ],
+    "elixirNode": [
+      "Germany"
+    ],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.brenda-enzymes.org/",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://hub.dsmz.de/#/",
+        "type": [
+          "Service"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://www.brenda-enzymes.org/information/tutorial_training/BRENDA_Tutorial_EnzymeDetector.pdf",
+        "type": [
+          "Training material"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1471-2105-12-376",
+        "pmid": "21943292",
+        "pmcid": "PMC3224133",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "EnzymeDetector: An integrated enzyme function prediction tool and database",
+          "abstract": "Background: The ability to accurately predict enzymatic functions is an essential prerequisite for the interpretation of cellular functions, and the reconstruction and analysis of metabolic models. Several biological databases exist that provide such information. However, in many cases these databases provide partly different and inconsistent genome annotations.Description: We analysed nine prokaryotic genomes and found about 70% inconsistencies in the enzyme predictions of the main annotation resources. Therefore, we implemented the annotation pipeline EnzymeDetector. This tool automatically compares and evaluates the assigned enzyme functions from the main annotation databases and supplements them with its own function prediction. This is based on a sequence similarity analysis, on manually created organism-specific enzyme information from BRENDA (Braunschweig Enzyme Database), and on sequence pattern searches.Conclusions: EnzymeDetector provides a fast and comprehensive overview of the available enzyme function annotations for a genome of interest. The web interface allows the user to work with customisable weighting schemes and cut-offs for the different prediction methods. These customised quality criteria can easily be applied, and the resulting annotation can be downloaded. The summarised view of all used annotation sources provides up-to-date information. Annotation errors that occur in only one of the databases can be recognised (because of their low relevance score). The results are stored in a database and can be accessed at http://enzymedetector.tu-bs.de. \u00a9 2011 Quester and Schomburg; licensee BioMed Central Ltd.",
+          "date": "2011-09-23T00:00:00Z",
+          "citationCount": 49,
+          "authors": [
+            {
+              "name": "Quester S."
+            },
+            {
+              "name": "Schomburg D."
+            }
+          ],
+          "journal": "BMC Bioinformatics"
+        }
+      },
+      {
+        "doi": "10.1093/nar/gkaa1025",
+        "pmid": "33211880",
+        "pmcid": "PMC7779020",
+        "type": [
+          "Review"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "BRENDA, the ELIXIR core data resource in 2021: New developments and updates",
+          "abstract": "The BRENDA enzyme database (https://www.brendaenzymes.org), established in 1987, has evolved into the main collection of functional enzyme and metabolism data. In 2018, BRENDA was selected as an ELIXIR Core Data Resource. BRENDA provides reliable data, continuous curation and updates of classified enzymes, and the integration of newly discovered enzymes. The main part contains >5 million data for \u223c90 000 enzymes from \u223c13 000 organisms, manually extracted from \u223c157 000 primary literature references, combined with information of text and data mining, data integration, and prediction algorithms. Supplements comprise disease-related data, protein sequences, 3D structures, genome annotations, lig- and information, taxonomic, bibliographic, and kinetic data. BRENDA offers an easy access to enzyme information from quick to advanced searches, text- and structured-based queries for enzyme-ligand interactions, word maps, and visualization of enzyme data. The BRENDA Pathway Maps are completely revised and updated for an enhanced interactive and intuitive usability. The new design of the Enzyme Summary Page provides an improved access to each individual enzyme. A new protein structure 3D viewer was integrated. The prediction of the intracellular localization of eukaryotic enzymes has been implemented. The new EnzymeDetector combines BRENDA enzyme annotations with protein and genome databases for the detection of eukaryotic and prokaryotic enzymes.",
+          "date": "2021-01-08T00:00:00Z",
+          "citationCount": 392,
+          "authors": [
+            {
+              "name": "Chang A."
+            },
+            {
+              "name": "Jeske L."
+            },
+            {
+              "name": "Ulbrich S."
+            },
+            {
+              "name": "Hofmann J."
+            },
+            {
+              "name": "Koblitz J."
+            },
+            {
+              "name": "Schomburg I."
+            },
+            {
+              "name": "Neumann-Schaal M."
+            },
+            {
+              "name": "Jahn D."
+            },
+            {
+              "name": "Schomburg D."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [],
+    "owner": "lje",
+    "additionDate": "2025-01-22T09:30:44.090073Z",
+    "lastUpdate": "2025-01-30T16:15:27.318809Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "matkrull",
+        "juh22"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "ARTEMIS",
+    "description": "a method for topology-independent superposition of RNA 3D structures and structure-based sequence alignment",
+    "homepage": "https://github.com/david-bogdan-r/ARTEMIS",
+    "biotoolsID": "artemis3D",
+    "biotoolsCURIE": "biotools:artemis3D",
+    "version": [
+      "version 1.51"
+    ],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "artem",
+        "type": "uses"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_0503",
+            "term": "Pairwise structure alignment"
+          },
+          {
+            "uri": "http://edamontology.org/operation_2518",
+            "term": "Nucleic acid structure comparison"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1459",
+              "term": "Nucleic acid structure"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1477",
+                "term": "mmCIF"
+              },
+              {
+                "uri": "http://edamontology.org/format_1476",
+                "term": "PDB"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1459",
+              "term": "Nucleic acid structure"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1477",
+                "term": "mmCIF"
+              },
+              {
+                "uri": "http://edamontology.org/format_1476",
+                "term": "PDB"
+              }
+            ]
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1482",
+              "term": "Nucleic acid structure alignment"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0888",
+              "term": "Structure similarity score"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_2330",
+                "term": "Textual format"
+              }
+            ]
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1459",
+              "term": "Nucleic acid structure"
+            },
+            "format": [
+              {
+                "uri": "http://edamontology.org/format_1477",
+                "term": "mmCIF"
+              },
+              {
+                "uri": "http://edamontology.org/format_1476",
+                "term": "PDB"
+              }
+            ]
+          }
+        ],
+        "note": null,
+        "cmd": "python3 artemis.py r=FILENAME q=FILENAME [OPTIONS]"
+      }
+    ],
+    "toolType": [
+      "Command-line tool",
+      "Script"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3307",
+        "term": "Computational biology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0077",
+        "term": "Nucleic acids"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0097",
+        "term": "Nucleic acid structure analysis"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0102",
+        "term": "Mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3511",
+        "term": "Nucleic acid sites, features and motifs"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0654",
+        "term": "DNA"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0099",
+        "term": "RNA"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "Apache-2.0",
+    "collectionID": [
+      "3D-BioInfo-Structure-Function"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://github.com/david-bogdan-r/ARTEMIS",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://github.com/david-bogdan-r/ARTEMIS",
+        "type": "Source code",
+        "note": null,
+        "version": "version 1.5"
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://github.com/david-bogdan-r/ARTEMIS/blob/main/README.md",
+        "type": [
+          "Quick start guide"
+        ],
+        "note": "README file"
+      },
+      {
+        "url": "https://github.com/david-bogdan-r/ARTEMIS/blob/main/ARTEMIS_TUTORIAL_v1.51.pdf",
+        "type": [
+          "User manual"
+        ],
+        "note": "Tutorial in pdf"
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkae758",
+        "pmid": "39258540",
+        "pmcid": "PMC11472068",
+        "type": [
+          "Primary"
+        ],
+        "version": "version 1.5",
+        "note": null,
+        "metadata": {
+          "title": "ARTEMIS: a method for topology-independent superposition of RNA 3D structures and structure-based sequence alignment",
+          "abstract": "Non-coding RNAs play a major role in diverse processes in living cells with their sequence and spatial structure serving as the principal determinants of their function. Superposition of RNA 3D structures is the most accurate method for comparative analysis of RNA molecules and for inferring structure-based sequence alignments. Topology-independent superposition is particularly relevant, as evidenced by structurally similar RNAs with sequence permutations such as tRNA and Y RNA. To date, state-of-the-art methods for RNA 3D structure superposition rely on intricate heuristics, and the potential for topology-independent superposition has not been exhausted. Recently, we introduced the ARTEM method for unrestrained pairwise superposition of RNA 3D modules and now we developed it further to solve the global RNA 3D structure alignment problem. Our new tool ARTEMIS significantly outperforms state-of-the-art tools in both sequentially-ordered and topology-independent RNA 3D structure superposition. Using ARTEMIS we discovered a helical packing motif to be preserved within different backbone topology contexts across various non-coding RNAs, including multiple ribozymes and riboswitches. We anticipate that ARTEMIS will be essential for elucidating the landscape of RNA 3D folds and motifs featuring sequence permutations that thus far remained unexplored due to limitations in previous computational approaches.",
+          "date": "2024-10-14T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Bohdan D.R."
+            },
+            {
+              "name": "Bujnicki J.M."
+            },
+            {
+              "name": "Baulin E.F."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      },
+      {
+        "doi": "10.1101/2024.04.06.588371",
+        "pmid": null,
+        "pmcid": null,
+        "type": [],
+        "version": "version 1.0",
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Davyd Bohdan",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-6456-6658",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Janusz Bujnicki",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-6633-165X",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Eugene Baulin",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0003-4694-9783",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "febos",
+    "additionDate": "2024-09-09T07:49:35.385723Z",
+    "lastUpdate": "2025-01-30T09:07:50.841042Z",
+    "editPermission": {
+      "type": "private",
+      "authors": [
+        "febos"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "MyGOD : Manipulate your Genomic Observatory Data",
+    "description": "MyGOD is a Web-based visual exploration tool. It has been designed to enable scientists to easily build dynamic and composite graphical representations of biodiversity data supplemented with environmental data (ex.: physico-chemical measurements). Anonymous visitors have access to all data and all types of graphical representations offered by MyGOD. Authenticated users benefit for additional feautures: they can save all the settings of the dashboards they have composed for later reuse, they can promote their dashboards as gallery entries which makes them publicly accessible; and, if they have the appropriate permissions, they can directly import new datasets into MyGOD. Developement of MyGOD has been funded by the BioGenOuest network, and the Institut Fran\u00e7ais de Bioinformatique, and been carried out by personnel of the ABiMS platform, with contributions from the Service de Bioinformatique de l'IFREMER and the Mediterranean Institute of Oceanography.",
+    "homepage": "https://mygod.sb-roscoff.fr/",
+    "biotoolsID": "mygod",
+    "biotoolsCURIE": "biotools:mygod",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Web application",
+      "Bioinformatics portal",
+      "Workbench"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3050",
+        "term": "Biodiversity"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0610",
+        "term": "Ecology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_4038",
+        "term": "Metabarcoding"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3387",
+        "term": "Marine biology"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [
+      "Python"
+    ],
+    "license": "GPL-3.0",
+    "collectionID": [],
+    "maturity": "Emerging",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [
+      "Tools"
+    ],
+    "elixirNode": [
+      "France"
+    ],
+    "elixirCommunity": [
+      "Marine Metagenomics"
+    ],
+    "link": [
+      {
+        "url": "https://gitlab.com/mygod-biodiv",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://mygod.sb-roscoff.fr/public/",
+        "type": [
+          "Service"
+        ],
+        "note": null
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "https://mygod.sb-roscoff.fr/public/doc/",
+        "type": [
+          "User manual"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.5281/zenodo.6451438",
+        "pmid": null,
+        "pmcid": null,
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": null
+      }
+    ],
+    "credit": [
+      {
+        "name": "Charlotte Andre",
+        "email": null,
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Mark HOEBEKE",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-6311-9752",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Person",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Nicolas HENRY",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-7702-1382",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Cyril NOEL",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-7139-4073",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Patrick DURAND",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0002-5597-4457",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": "Erwan CORRE",
+        "email": null,
+        "url": null,
+        "orcidid": "https://orcid.org/0000-0001-6354-2278",
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": null,
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "corre_erwan",
+    "additionDate": "2025-01-30T06:22:50.776690Z",
+    "lastUpdate": "2025-01-30T06:22:50.779377Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "PhageDive",
+    "description": "PhageDive is a specific database for bacteriophages and archaeal viruses. Built on the BacDive model, it gathers and links all the experimental data and metadata of the viruses present in different culture collections. Its implementation aims to facilitate access to all viruses information for the scientific community. The database covers taxonomy, host strain, phage morphology, life cycle, origin and genomic data.",
+    "homepage": "https://phagedive.dsmz.de/",
+    "biotoolsID": "phagedive",
+    "biotoolsCURIE": "biotools:phagedive",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3301",
+        "term": "Microbiology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0781",
+        "term": "Virology"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [],
+    "license": "CC-BY-4.0",
+    "collectionID": [
+      "DSMZ Digital Diversity"
+    ],
+    "maturity": "Mature",
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [
+      "Data"
+    ],
+    "elixirNode": [
+      "Germany"
+    ],
+    "elixirCommunity": [],
+    "link": [],
+    "download": [],
+    "documentation": [],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkae878",
+        "pmid": "39373542",
+        "pmcid": "PMC11701545",
+        "type": [
+          "Primary"
+        ],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "PhageDive: the comprehensive strain database of prokaryotic viral diversity",
+          "abstract": "Prokaryotic viruses represent the most diverse and abundant biological entities on Earth. So far, data on bacteriophages are not standardized, not readily available for comparative analyses and cannot be linked to the rapidly growing (meta)genomic data. We developed PhageDive (https://phagedive.dsmz.de), a comprehensive database for prokaryotic viruses gathering all existing data dispersed across multiple sources, like scientific publications, specialized databases or internal files of culture collections. PhageDive allows to link own research data to the existing information through an easy and central access, providing fields for various experimental data (host range, genomic data, etc.) and available metadata (e.g. geographical origin, isolation source). An important feature is the link between experimental data, the culture collection number and the repository of the corresponding physical bioresource. To date, PhageDive covers 1167 phages from three different world-renowned public collections (DSMZ, F\u00e9lix d\u2019H\u00e9relle Reference Center for Bacterial Viruses and NCTC) and features an advanced search function using all data fields from the sections like taxonomy or morphology by controlled vocabulary and ontologies. PhageDive is fully interoperable with other resources including NCBI, the Viral Host Range database (VHRdb) of Institute Pasteur or the BacDive and MediaDive databases of DSMZ.",
+          "date": "2025-01-06T00:00:00Z",
+          "citationCount": 1,
+          "authors": [
+            {
+              "name": "Rolland C."
+            },
+            {
+              "name": "Wittmann J."
+            },
+            {
+              "name": "Reimer L.C."
+            },
+            {
+              "name": "Carbasse J.S."
+            },
+            {
+              "name": "Schober I."
+            },
+            {
+              "name": "Dudek C.-A."
+            },
+            {
+              "name": "Ebeling C."
+            },
+            {
+              "name": "Koblitz J."
+            },
+            {
+              "name": "Bunk B."
+            },
+            {
+              "name": "Overmann J."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Leibniz-Institut DSMZ-Deutsche Sammlung von Mikroorganismen und Zellkulturen GmbH",
+        "email": null,
+        "url": "https://www.dsmz.de/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": "02tyer376",
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [
+          "Maintainer"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "isabelschober",
+    "additionDate": "2025-01-29T09:17:22.793965Z",
+    "lastUpdate": "2025-01-29T09:24:11.296689Z",
+    "editPermission": {
+      "type": "private",
+      "authors": []
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "BKMS-react",
+    "description": "BKMS-react is an integrated and non-redundant biochemical reaction database containing known enzyme-catalyzed and spontaneous reactions. Biochemical reactions collected from BRENDA, KEGG, MetaCyc and SABIO-RK were matched and integrated by aligning substrates and products.",
+    "homepage": "https://bkms.brenda-enzymes.org/",
+    "biotoolsID": "bkmsreact",
+    "biotoolsCURIE": "biotools:bkmsreact",
+    "version": [],
+    "otherID": [],
+    "relation": [
+      {
+        "biotoolsID": "brenda",
+        "type": "includedIn"
+      }
+    ],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3561",
+            "term": "Database comparison"
+          }
+        ],
+        "input": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2978",
+              "term": "Reaction data"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0842",
+              "term": "Identifier"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2105",
+              "term": "Compound ID (BioCyc)"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0990",
+              "term": "Compound name"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2605",
+              "term": "Compound ID (KEGG)"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1011",
+              "term": "EC number"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1012",
+              "term": "Enzyme name"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2342",
+              "term": "Pathway or network name"
+            },
+            "format": []
+          }
+        ],
+        "output": [
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2978",
+              "term": "Reaction data"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_0842",
+              "term": "Identifier"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2600",
+              "term": "Pathway or network"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1011",
+              "term": "EC number"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2106",
+              "term": "Reaction ID (BioCyc)"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2608",
+              "term": "Reaction ID (KEGG)"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_2309",
+              "term": "Reaction ID (SABIO-RK)"
+            },
+            "format": []
+          },
+          {
+            "data": {
+              "uri": "http://edamontology.org/data_1012",
+              "term": "Enzyme name"
+            },
+            "format": []
+          }
+        ],
+        "note": null,
+        "cmd": null
+      },
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3282",
+            "term": "ID mapping"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Web service"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_3345",
+        "term": "Data identity and mapping"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0602",
+        "term": "Molecular interactions, pathways and networks"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0821",
+        "term": "Enzymes"
+      }
+    ],
+    "operatingSystem": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "language": [],
+    "license": "CC-BY-4.0",
+    "collectionID": [
+      "DSMZ Digital Diversity",
+      "de.NBI"
+    ],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Germany"
+    ],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.dsmz.de/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://hub.dsmz.de/#/",
+        "type": [
+          "Service"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.brenda-enzymes.org/index.php",
+        "type": [
+          "Repository"
+        ],
+        "note": null
+      }
+    ],
+    "download": [
+      {
+        "url": "https://bkms.brenda-enzymes.org/download.php",
+        "type": "Downloads page",
+        "note": null,
+        "version": null
+      }
+    ],
+    "documentation": [
+      {
+        "url": "https://bkms.brenda-enzymes.org/readme.php",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1186/1471-2091-12-42",
+        "pmid": "21824409",
+        "pmcid": "PMC3167764",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "BKM-react, an integrated biochemical reaction database",
+          "abstract": "Background: The systematic, complete and correct reconstruction of genome-scale metabolic networks or metabolic pathways is one of the most challenging tasks in systems biology research. An essential requirement is the access to the complete biochemical knowledge - especially on the biochemical reactions. This knowledge is extracted from the scientific literature and collected in biological databases. Since the available databases differ in the number of biochemical reactions and the annotation of the reactions, an integrated knowledge resource would be of great value. Results: We developed a comprehensive non-redundant reaction database containing known enzyme-catalyzed and spontaneous reactions. Currently, it comprises 18,172 unique biochemical reactions. As source databases the biochemical databases BRENDA, KEGG, and MetaCyc were used. Reactions of these databases were matched and integrated by aligning substrates and products. For the latter a two-step comparison using their structures (via InChIs) and names was performed. Each biochemical reaction given as a reaction equation occurring in at least one of the databases was included. Conclusions: An integrated non-redundant reaction database has been developed and is made available to users. The database can significantly facilitate and accelerate the construction of accurate biochemical models. \u00a9 2011 Lang et al; licensee BioMed Central Ltd.",
+          "date": "2011-08-10T00:00:00Z",
+          "citationCount": 56,
+          "authors": [
+            {
+              "name": "Lang M."
+            },
+            {
+              "name": "Stelzer M."
+            },
+            {
+              "name": "Schomburg D."
+            }
+          ],
+          "journal": "BMC Biochemistry"
+        }
+      },
+      {
+        "doi": "10.1093/nar/gky1048",
+        "pmid": "30395242",
+        "pmcid": "PMC6323942",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "BRENDA in 2019: A European ELIXIR core data resource",
+          "abstract": "The BRENDA enzyme database (www.brenda-enzymes.org), recently appointed ELIXIR Core Data Resource, is the main enzyme and enzyme-ligand information system. The core database provides a comprehensive overview on enzymes. A collection of 4.3 million data for \u223c84 000 enzymes manually evaluated and extracted from \u223c140 000 primary literature references is combined with information obtained by text and data mining, data integration and prediction algorithms. Supplements comprise disease-related data, protein sequences, 3D structures, predicted enzyme locations and genome annotations. Major developments are a revised ligand summary page and the structure search now including a similarity and isomer search. BKMS-react, an integrated database containing known enzyme-catalyzed reactions, is supplemented with further reactions and improved access to pathway connections. In addition to existing enzyme word maps with graphical information of enzyme specific terms, plant word maps have been developed. They show a graphical overview of terms, e.g. enzyme or plant pathogen information, connected to specific plants. An organism summary page showing all relevant information, e.g. taxonomy and synonyms linked to enzyme data, was implemented. Based on a decision by the IUBMB enzyme task force the enzyme class EC 7 has been established for 'translocases-, enzymes that catalyze a transport of ions or metabolites across cellular membranes.",
+          "date": "2019-01-08T00:00:00Z",
+          "citationCount": 297,
+          "authors": [
+            {
+              "name": "Jeske L."
+            },
+            {
+              "name": "Placzek S."
+            },
+            {
+              "name": "Schomburg I."
+            },
+            {
+              "name": "Chang A."
+            },
+            {
+              "name": "Schomburg D."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": "Leibniz Institute DSMZ-German Collection of Microorganisms and Cell Cultures",
+        "email": null,
+        "url": "https://www.dsmz.de/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": "02tyer376",
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      },
+      {
+        "name": null,
+        "email": "contact@brenda-enzymes.org",
+        "url": "https://brenda-enzymes.org/support.php",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      }
+    ],
+    "owner": "juh22",
+    "additionDate": "2025-01-22T10:04:16.284330Z",
+    "lastUpdate": "2025-01-28T11:34:26.685306Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "juh22",
+        "matkrull",
+        "AJaede",
+        "lje"
+      ]
+    },
+    "validated": 0,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": null
+  },
+  {
+    "name": "The BRENDA Tissue Ontology (BTO)",
+    "description": "BRENDA Tissue Ontology is a structured encyclopedia of tissue terms. BTO contains different anatomical structures, tissues, cell types and cell lines, classified under generic categories corresponding to the rules and formats of the Gene Ontology Consortium and organized as a directed acyclic graph (DAG). A versatile web interface with several search and navigation functionalities allows convenient online access to the BTO and to the enzymes isolated from the tissues.",
+    "homepage": "http://www.BTO.brenda-enzymes.org",
+    "biotoolsID": "bto",
+    "biotoolsCURIE": "biotools:bto",
+    "version": [],
+    "otherID": [],
+    "relation": [],
+    "function": [
+      {
+        "operation": [
+          {
+            "uri": "http://edamontology.org/operation_3352",
+            "term": "Ontology comparison"
+          },
+          {
+            "uri": "http://edamontology.org/operation_0314",
+            "term": "Gene expression profiling"
+          },
+          {
+            "uri": "http://edamontology.org/operation_3559",
+            "term": "Ontology visualisation"
+          }
+        ],
+        "input": [],
+        "output": [],
+        "note": null,
+        "cmd": null
+      }
+    ],
+    "toolType": [
+      "Database portal"
+    ],
+    "topic": [
+      {
+        "uri": "http://edamontology.org/topic_0089",
+        "term": "Ontology and terminology"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0821",
+        "term": "Enzymes"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0621",
+        "term": "Model organisms"
+      },
+      {
+        "uri": "http://edamontology.org/topic_3337",
+        "term": "Biobank"
+      },
+      {
+        "uri": "http://edamontology.org/topic_0140",
+        "term": "Protein targeting and localisation"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "language": [
+      "Java"
+    ],
+    "license": "CC-BY-4.0",
+    "collectionID": [
+      "DSMZ Digital Diversity",
+      "de.NBI-biodata"
+    ],
+    "maturity": null,
+    "cost": "Free of charge",
+    "accessibility": "Open access",
+    "elixirPlatform": [],
+    "elixirNode": [
+      "Germany"
+    ],
+    "elixirCommunity": [],
+    "link": [
+      {
+        "url": "https://www.dsmz.de/",
+        "type": [
+          "Other"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://hub.dsmz.de/#/",
+        "type": [
+          "Service"
+        ],
+        "note": null
+      },
+      {
+        "url": "https://www.brenda-enzymes.org/",
+        "type": [
+          "Repository"
+        ],
+        "note": "BRENDA enzyme  database"
+      }
+    ],
+    "download": [],
+    "documentation": [
+      {
+        "url": "http://www.bto.brenda-enzymes.org/tutorial.php",
+        "type": [
+          "General"
+        ],
+        "note": null
+      }
+    ],
+    "publication": [
+      {
+        "doi": "10.1093/nar/gkq968",
+        "pmid": "21030441",
+        "pmcid": "PMC3013802",
+        "type": [],
+        "version": null,
+        "note": null,
+        "metadata": {
+          "title": "The BRENDA Tissue Ontology (BTO): The first all-integrating ontology of all organisms for enzyme sources",
+          "abstract": "BTO, the BRENDA Tissue Ontology (http://www.BTO.brenda-enzymes.org) represents a comprehensive structured encyclopedia of tissue terms. The project started in 2003 to create a connection between the enzyme data collection of the BRENDA enzyme database and a structured network of source tissues and cell types. Currently, BTO contains more than 4600 different anatomical structures, tissues, cell types and cell lines, classified under generic categories corresponding to the rules and formats of the Gene Ontology Consortium and organized as a directed acyclic graph (DAG). Most of the terms are endowed with comments on their derivation or definitions. The content of the ontology is constantly curated with \u03031000 new terms each year. Four different types of relationships between the terms are implemented. A versatile web interface with several search and navigation functionalities allows convenient online access to the BTO and to the enzymes isolated from the tissues. Important areas of applications of the BTO terms are the detection of enzymes in tissues and the provision of a solid basis for text-mining approaches in this field. It is widely used by lab scientists, curators of genomic and biochemical databases and bioinformaticians. The BTO is freely available at http://www.obofoundry.org. \u00a9 The Author(s) 2010.",
+          "date": "2011-01-01T00:00:00Z",
+          "citationCount": 141,
+          "authors": [
+            {
+              "name": "Gremse M."
+            },
+            {
+              "name": "Chang A."
+            },
+            {
+              "name": "Schomburg I."
+            },
+            {
+              "name": "Grote A."
+            },
+            {
+              "name": "Scheer M."
+            },
+            {
+              "name": "Ebeling C."
+            },
+            {
+              "name": "Schomburg D."
+            }
+          ],
+          "journal": "Nucleic Acids Research"
+        }
+      }
+    ],
+    "credit": [
+      {
+        "name": null,
+        "email": "contact@brenda-enzymes.org",
+        "url": null,
+        "orcidid": null,
+        "gridid": null,
+        "rorid": null,
+        "fundrefid": null,
+        "typeEntity": "Project",
+        "typeRole": [
+          "Primary contact"
+        ],
+        "note": null
+      },
+      {
+        "name": "Leibniz Institute DSMZ-German Collection of Microorganisms and Cell Cultures",
+        "email": null,
+        "url": "https://www.dsmz.de/",
+        "orcidid": null,
+        "gridid": null,
+        "rorid": "02tyer376",
+        "fundrefid": null,
+        "typeEntity": "Institute",
+        "typeRole": [],
+        "note": null
+      }
+    ],
+    "owner": "AJaede",
+    "additionDate": "2017-04-22T18:19:39Z",
+    "lastUpdate": "2025-01-28T08:45:24.895767Z",
+    "editPermission": {
+      "type": "group",
+      "authors": [
+        "AJaede",
+        "juh22"
+      ]
+    },
+    "validated": 1,
+    "homepage_status": 0,
+    "elixir_badge": 0,
+    "confidence_flag": "tool"
+  }
+]
